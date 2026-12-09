@@ -1,0 +1,17 @@
+{
+  "file": "output/the_memory_you_must_sell_part_1.mp4",
+  "duration_seconds": 44.87,
+  "frames": 1346,
+  "resolution": "1080x1920",
+  "fps": 30,
+  "video_codec": "h264",
+  "audio_codec": "aac",
+  "integrated_lufs": -14.18,
+  "true_peak_dbtp": -0.89,
+  "audio_sync_lag_ms": 0.0,
+  "srt_cues": 44,
+  "thumbnail": "1080x1920",
+  "full_decode": "passed",
+  "required_ending": "passed",
+  "caption_emphasis_terms": "passed"
+}
