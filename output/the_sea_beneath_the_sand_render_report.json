@@ -1,0 +1,31 @@
+{
+  "title": "The Sea Beneath the Sand",
+  "duration_seconds": 250.0,
+  "frame_count": 6000,
+  "source_resolution": "1280x720",
+  "output_resolution": "1920x1080",
+  "fps": 24.0,
+  "video_codec": "h264",
+  "pixel_format": "yuv420p",
+  "audio_codec": "aac",
+  "audio_sample_rate": 44100,
+  "audio_channels": "stereo",
+  "integrated_loudness_lufs": -14.03,
+  "true_peak_dbtp": -1.2,
+  "loudness_range_lu": 11.2,
+  "full_decode_passed": true,
+  "caption_cues": 90,
+  "caption_token_match": true,
+  "caption_timing_monotonic": true,
+  "final_spoken_cue_end_seconds": 248.623,
+  "audio_video_lag_ms": 0,
+  "sha256": "f2d13d8de25a4be85324458409d7a531ea10525a11886658e8fac868fa7ef763",
+  "files": {
+    "video": "output/the_sea_beneath_the_sand.mp4",
+    "subtitles": "output/the_sea_beneath_the_sand.srt",
+    "thumbnail": "output/the_sea_beneath_the_sand_thumbnail.png"
+  },
+  "notes": "Rendered from a 1280x720/24fps master and Lanczos-upscaled to a 1920x1080 delivery file. Captions are burned in and also supplied as SRT.",
+  "file_size_bytes": 77239955,
+  "visual_spot_check_passed": true
+}

@@ -1,0 +1,1288 @@
+{
+ "fps": 24,
+ "frames": 6000,
+ "duration": 250,
+ "width": 1280,
+ "height": 720,
+ "renderWidth": 320,
+ "renderHeight": 180,
+ "timing": "scene-retimed energy alignment",
+ "shots": [
+  {
+   "i": 0,
+   "start": 0,
+   "end": 3.486,
+   "set": "desert",
+   "lines": [
+    "Nobody in Namar believed",
+    "there had ever been an ocean here."
+   ]
+  },
+  {
+   "i": 1,
+   "start": 3.486,
+   "end": 6.643,
+   "set": "workshop",
+   "lines": [
+    "But Kavi had found something",
+    "that made no sense."
+   ]
+  },
+  {
+   "i": 2,
+   "start": 6.643,
+   "end": 11.407,
+   "set": "workshop",
+   "lines": [
+    "A coastline.",
+    "Drawn on a map of a desert",
+    "that had never seen water."
+   ]
+  },
+  {
+   "i": 3,
+   "start": 11.407,
+   "end": 15.643,
+   "set": "workshop",
+   "lines": [
+    "Most people laughed at him.",
+    "But Kavi noticed something strange."
+   ]
+  },
+  {
+   "i": 4,
+   "start": 15.643,
+   "end": 18.957,
+   "set": "workshop",
+   "lines": [
+    "The map showed a tiny symbol",
+    "beside the coastline."
+   ]
+  },
+  {
+   "i": 5,
+   "start": 18.957,
+   "end": 19.921,
+   "set": "workshop",
+   "lines": [
+    "A well."
+   ]
+  },
+  {
+   "i": 6,
+   "start": 19.921,
+   "end": 25.29,
+   "set": "workshop",
+   "lines": [
+    "And unlike every other well in the desert…",
+    "this one had never been filled with sand."
+   ]
+  },
+  {
+   "i": 7,
+   "start": 25.29,
+   "end": 29.26,
+   "set": "namar",
+   "lines": [
+    "That night, he followed the map",
+    "beyond the city."
+   ]
+  },
+  {
+   "i": 8,
+   "start": 29.26,
+   "end": 33.45,
+   "set": "desert",
+   "lines": [
+    "Behind a wall of ancient ruins,",
+    "he found it."
+   ]
+  },
+  {
+   "i": 9,
+   "start": 33.45,
+   "end": 35.93,
+   "set": "well",
+   "lines": [
+    "An enormous stone well."
+   ]
+  },
+  {
+   "i": 10,
+   "start": 35.93,
+   "end": 40.6,
+   "set": "well",
+   "lines": [
+    "He lowered a rope, climbed down,",
+    "and kept going."
+   ]
+  },
+  {
+   "i": 11,
+   "start": 40.6,
+   "end": 43.62,
+   "set": "cavern",
+   "lines": [
+    "Deeper than any well",
+    "should have gone."
+   ]
+  },
+  {
+   "i": 12,
+   "start": 43.62,
+   "end": 49.12,
+   "set": "cavern",
+   "lines": []
+  },
+  {
+   "i": 13,
+   "start": 49.12,
+   "end": 55.24,
+   "set": "cavern",
+   "lines": []
+  },
+  {
+   "i": 14,
+   "start": 55.24,
+   "end": 57.97,
+   "set": "cavern",
+   "lines": [
+    "Until the darkness opened."
+   ]
+  },
+  {
+   "i": 15,
+   "start": 57.97,
+   "end": 60.22,
+   "set": "cavern",
+   "lines": [
+    "And beneath the desert…"
+   ]
+  },
+  {
+   "i": 16,
+   "start": 60.22,
+   "end": 61.79,
+   "set": "ocean",
+   "lines": [
+    "Was an ocean."
+   ]
+  },
+  {
+   "i": 17,
+   "start": 61.79,
+   "end": 67.79,
+   "set": "ocean",
+   "lines": []
+  },
+  {
+   "i": 18,
+   "start": 67.79,
+   "end": 68.79,
+   "set": "ocean",
+   "lines": []
+  },
+  {
+   "i": 19,
+   "start": 68.79,
+   "end": 75.28,
+   "set": "ocean",
+   "lines": []
+  },
+  {
+   "i": 20,
+   "start": 75.28,
+   "end": 81.06,
+   "set": "ocean",
+   "lines": [
+    "An entire ocean.",
+    "Hidden beneath thousands of miles of sand."
+   ]
+  },
+  {
+   "i": 21,
+   "start": 81.06,
+   "end": 87.45,
+   "set": "drowned_city",
+   "lines": [
+    "Ancient towers rose from the water.",
+    "Ships rested between ruined buildings."
+   ]
+  },
+  {
+   "i": 22,
+   "start": 87.45,
+   "end": 93.37,
+   "set": "drowned_city",
+   "lines": [
+    "Glowing plants illuminated streets",
+    "that nobody had walked for centuries."
+   ]
+  },
+  {
+   "i": 23,
+   "start": 93.37,
+   "end": 97.37,
+   "set": "drowned_city",
+   "lines": [
+    "Kavi wasn't the first person",
+    "to discover this place."
+   ]
+  },
+  {
+   "i": 24,
+   "start": 97.37,
+   "end": 100.59,
+   "set": "drowned_city",
+   "lines": [
+    "He was simply the first to return."
+   ]
+  },
+  {
+   "i": 25,
+   "start": 100.59,
+   "end": 105.242,
+   "set": "drowned_city",
+   "lines": []
+  },
+  {
+   "i": 26,
+   "start": 105.242,
+   "end": 106.9,
+   "set": "sura_chamber",
+   "lines": [
+    "Then he heard something."
+   ]
+  },
+  {
+   "i": 27,
+   "start": 106.9,
+   "end": 110.967,
+   "set": "sura_chamber",
+   "lines": [
+    "A song.",
+    "It came from somewhere beyond the ruins."
+   ]
+  },
+  {
+   "i": 28,
+   "start": 110.967,
+   "end": 118.033,
+   "set": "sura_chamber",
+   "lines": [
+    "He followed it",
+    "until he saw a creature",
+    "larger than anything he had ever imagined."
+   ]
+  },
+  {
+   "i": 29,
+   "start": 118.033,
+   "end": 119.508,
+   "set": "sura_chamber",
+   "lines": [
+    "Its body glowed like the stars."
+   ]
+  },
+  {
+   "i": 30,
+   "start": 119.508,
+   "end": 123.108,
+   "set": "sura_chamber",
+   "lines": [
+    "It was blind.",
+    "But somehow… it knew he was there."
+   ]
+  },
+  {
+   "i": 31,
+   "start": 123.108,
+   "end": 125.883,
+   "set": "drowned_city",
+   "lines": [
+    "Then Kavi found a stone tablet."
+   ]
+  },
+  {
+   "i": 32,
+   "start": 125.883,
+   "end": 129.408,
+   "set": "drowned_city",
+   "lines": [
+    "The carvings showed the creature",
+    "surrounded by waves."
+   ]
+  },
+  {
+   "i": 33,
+   "start": 129.408,
+   "end": 132.317,
+   "set": "drowned_city",
+   "lines": [
+    "And beneath it,",
+    "an enormous machine."
+   ]
+  },
+  {
+   "i": 34,
+   "start": 132.317,
+   "end": 135.076,
+   "set": "drowned_city",
+   "lines": [
+    "The tablet revealed something terrifying."
+   ]
+  },
+  {
+   "i": 35,
+   "start": 135.076,
+   "end": 137.622,
+   "set": "machine",
+   "lines": [
+    "The ocean wasn't disappearing naturally."
+   ]
+  },
+  {
+   "i": 36,
+   "start": 137.622,
+   "end": 139.807,
+   "set": "machine",
+   "lines": [
+    "An ancient machine was draining it."
+   ]
+  },
+  {
+   "i": 37,
+   "start": 139.807,
+   "end": 143.983,
+   "set": "machine",
+   "lines": [
+    "And the creature's song",
+    "was the only thing keeping the water alive."
+   ]
+  },
+  {
+   "i": 38,
+   "start": 143.983,
+   "end": 146.462,
+   "set": "machine",
+   "lines": [
+    "Suddenly, the ground shook."
+   ]
+  },
+  {
+   "i": 39,
+   "start": 146.462,
+   "end": 148.429,
+   "set": "machine",
+   "lines": [
+    "The machine had awakened."
+   ]
+  },
+  {
+   "i": 40,
+   "start": 148.429,
+   "end": 153.412,
+   "set": "machine",
+   "lines": [
+    "The water began rushing",
+    "toward a gigantic opening beneath the ruins."
+   ]
+  },
+  {
+   "i": 41,
+   "start": 153.412,
+   "end": 159.202,
+   "set": "drowned_city",
+   "lines": [
+    "Stone towers collapsed.",
+    "The current pulled Kavi into the darkness."
+   ]
+  },
+  {
+   "i": 42,
+   "start": 159.202,
+   "end": 165.38,
+   "set": "sura_chamber",
+   "lines": [
+    "Sura charged through the water",
+    "and caught him just before he disappeared."
+   ]
+  },
+  {
+   "i": 43,
+   "start": 165.38,
+   "end": 166.7,
+   "set": "sura_chamber",
+   "lines": [
+    "But the creature was weakening."
+   ]
+  },
+  {
+   "i": 44,
+   "start": 166.7,
+   "end": 170.23,
+   "set": "sura_chamber",
+   "lines": [
+    "Its glowing markings began to fade."
+   ]
+  },
+  {
+   "i": 45,
+   "start": 170.23,
+   "end": 172.81,
+   "set": "sura_chamber",
+   "lines": [
+    "Kavi remembered the tablet."
+   ]
+  },
+  {
+   "i": 46,
+   "start": 172.81,
+   "end": 175.42,
+   "set": "machine",
+   "lines": [
+    "The machine responded to sound."
+   ]
+  },
+  {
+   "i": 47,
+   "start": 175.42,
+   "end": 179.05,
+   "set": "machine",
+   "lines": [
+    "He pulled the ancient seashell",
+    "from his backpack."
+   ]
+  },
+  {
+   "i": 48,
+   "start": 179.05,
+   "end": 182.38,
+   "set": "machine",
+   "lines": [
+    "And suddenly… he understood."
+   ]
+  },
+  {
+   "i": 49,
+   "start": 182.38,
+   "end": 187.27,
+   "set": "machine",
+   "lines": [
+    "He placed the shell against",
+    "the ancient stone structure and struck it."
+   ]
+  },
+  {
+   "i": 50,
+   "start": 187.27,
+   "end": 191.03,
+   "set": "machine",
+   "lines": [
+    "A powerful sound echoed through the ruins."
+   ]
+  },
+  {
+   "i": 51,
+   "start": 191.03,
+   "end": 195.2,
+   "set": "sura_chamber",
+   "lines": [
+    "Sura answered."
+   ]
+  },
+  {
+   "i": 52,
+   "start": 195.2,
+   "end": 199.17,
+   "set": "ocean",
+   "lines": [
+    "Its song travelled through the entire ocean."
+   ]
+  },
+  {
+   "i": 53,
+   "start": 199.17,
+   "end": 201.84,
+   "set": "machine",
+   "lines": [
+    "The machine began to shake."
+   ]
+  },
+  {
+   "i": 54,
+   "start": 201.84,
+   "end": 205.13,
+   "set": "machine",
+   "lines": [
+    "The ancient gates slowly closed."
+   ]
+  },
+  {
+   "i": 55,
+   "start": 205.13,
+   "end": 207.75,
+   "set": "machine",
+   "lines": [
+    "The water stopped falling."
+   ]
+  },
+  {
+   "i": 56,
+   "start": 207.75,
+   "end": 211.58,
+   "set": "ocean",
+   "lines": [
+    "And for the first time in thousands of years…"
+   ]
+  },
+  {
+   "i": 57,
+   "start": 211.58,
+   "end": 213.42,
+   "set": "ocean",
+   "lines": [
+    "The ocean became still."
+   ]
+  },
+  {
+   "i": 58,
+   "start": 213.42,
+   "end": 225.358,
+   "set": "ocean",
+   "lines": []
+  },
+  {
+   "i": 59,
+   "start": 225.358,
+   "end": 228.236,
+   "set": "drowned_city",
+   "lines": [
+    "But Kavi noticed something."
+   ]
+  },
+  {
+   "i": 60,
+   "start": 228.236,
+   "end": 232.67,
+   "set": "drowned_city",
+   "lines": [
+    "The compass in his hand",
+    "was no longer pointing toward the desert."
+   ]
+  },
+  {
+   "i": 61,
+   "start": 232.67,
+   "end": 234.736,
+   "set": "abyss",
+   "lines": [
+    "It was pointing down."
+   ]
+  },
+  {
+   "i": 62,
+   "start": 234.736,
+   "end": 237.066,
+   "set": "abyss",
+   "lines": [
+    "Far beneath the ocean floor."
+   ]
+  },
+  {
+   "i": 63,
+   "start": 237.066,
+   "end": 241.792,
+   "set": "abyss",
+   "lines": [
+    "Toward something even older",
+    "than the lost civilisation."
+   ]
+  },
+  {
+   "i": 64,
+   "start": 241.792,
+   "end": 245.132,
+   "set": "abyss",
+   "lines": [
+    "Something that had been sleeping",
+    "beneath the sea."
+   ]
+  },
+  {
+   "i": 65,
+   "start": 245.132,
+   "end": 246.274,
+   "set": "abyss",
+   "lines": [
+    "And then…"
+   ]
+  },
+  {
+   "i": 66,
+   "start": 246.274,
+   "end": 250,
+   "set": "abyss",
+   "lines": [
+    "It opened its eyes."
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "text": "Nobody in Namar believed",
+   "start": 0.329,
+   "end": 1.713
+  },
+  {
+   "text": "there had ever been an ocean here.",
+   "start": 1.713,
+   "end": 3.129
+  },
+  {
+   "text": "But Kavi had found something",
+   "start": 3.486,
+   "end": 4.95
+  },
+  {
+   "text": "that made no sense.",
+   "start": 5.164,
+   "end": 6.25
+  },
+  {
+   "text": "A coastline.",
+   "start": 6.643,
+   "end": 7.55
+  },
+  {
+   "text": "Drawn on a map of a desert",
+   "start": 7.836,
+   "end": 9.379
+  },
+  {
+   "text": "that had never seen water.",
+   "start": 9.629,
+   "end": 11.057
+  },
+  {
+   "text": "Most people laughed at him.",
+   "start": 11.407,
+   "end": 12.664
+  },
+  {
+   "text": "But Kavi noticed something strange.",
+   "start": 13.214,
+   "end": 15.15
+  },
+  {
+   "text": "The map showed a tiny symbol",
+   "start": 15.643,
+   "end": 17.543
+  },
+  {
+   "text": "beside the coastline.",
+   "start": 17.543,
+   "end": 18.636
+  },
+  {
+   "text": "A well.",
+   "start": 18.957,
+   "end": 19.536
+  },
+  {
+   "text": "And unlike every other well in the desert…",
+   "start": 19.921,
+   "end": 21.914
+  },
+  {
+   "text": "this one had never been filled with sand.",
+   "start": 22.45,
+   "end": 24.829
+  },
+  {
+   "text": "That night, he followed the map",
+   "start": 25.29,
+   "end": 27.6
+  },
+  {
+   "text": "beyond the city.",
+   "start": 27.69,
+   "end": 28.72
+  },
+  {
+   "text": "Behind a wall of ancient ruins,",
+   "start": 29.26,
+   "end": 31.49
+  },
+  {
+   "text": "he found it.",
+   "start": 31.96,
+   "end": 32.83
+  },
+  {
+   "text": "An enormous stone well.",
+   "start": 33.45,
+   "end": 35.44
+  },
+  {
+   "text": "He lowered a rope, climbed down,",
+   "start": 35.93,
+   "end": 38.54
+  },
+  {
+   "text": "and kept going.",
+   "start": 39.07,
+   "end": 40.15
+  },
+  {
+   "text": "Deeper than any well",
+   "start": 40.6,
+   "end": 42.246
+  },
+  {
+   "text": "should have gone.",
+   "start": 42.246,
+   "end": 43.12
+  },
+  {
+   "text": "Until the darkness opened.",
+   "start": 55.24,
+   "end": 57.43
+  },
+  {
+   "text": "And beneath the desert…",
+   "start": 57.97,
+   "end": 59.69
+  },
+  {
+   "text": "Was an ocean.",
+   "start": 60.22,
+   "end": 61.29
+  },
+  {
+   "text": "An entire ocean.",
+   "start": 75.28,
+   "end": 76.97
+  },
+  {
+   "text": "Hidden beneath thousands of miles of sand.",
+   "start": 77.4,
+   "end": 80.55
+  },
+  {
+   "text": "Ancient towers rose from the water.",
+   "start": 81.06,
+   "end": 83.67
+  },
+  {
+   "text": "Ships rested between ruined buildings.",
+   "start": 84.18,
+   "end": 86.94
+  },
+  {
+   "text": "Glowing plants illuminated streets",
+   "start": 87.45,
+   "end": 90.19
+  },
+  {
+   "text": "that nobody had walked for centuries.",
+   "start": 90.54,
+   "end": 92.91
+  },
+  {
+   "text": "Kavi wasn't the first person",
+   "start": 93.37,
+   "end": 95.28
+  },
+  {
+   "text": "to discover this place.",
+   "start": 95.28,
+   "end": 96.91
+  },
+  {
+   "text": "He was simply the first to return.",
+   "start": 97.37,
+   "end": 100.09
+  },
+  {
+   "text": "Then he heard something.",
+   "start": 105.242,
+   "end": 106.533
+  },
+  {
+   "text": "A song.",
+   "start": 106.9,
+   "end": 107.508
+  },
+  {
+   "text": "It came from somewhere beyond the ruins.",
+   "start": 107.917,
+   "end": 110.483
+  },
+  {
+   "text": "He followed it",
+   "start": 110.967,
+   "end": 113.542
+  },
+  {
+   "text": "until he saw a creature",
+   "start": 113.617,
+   "end": 115.183
+  },
+  {
+   "text": "larger than anything he had ever imagined.",
+   "start": 115.583,
+   "end": 117.617
+  },
+  {
+   "text": "Its body glowed like the stars.",
+   "start": 118.033,
+   "end": 119.075
+  },
+  {
+   "text": "It was blind.",
+   "start": 119.508,
+   "end": 120.358
+  },
+  {
+   "text": "But somehow… it knew he was there.",
+   "start": 120.942,
+   "end": 122.692
+  },
+  {
+   "text": "Then Kavi found a stone tablet.",
+   "start": 123.108,
+   "end": 125.317
+  },
+  {
+   "text": "The carvings showed the creature",
+   "start": 125.883,
+   "end": 127.657
+  },
+  {
+   "text": "surrounded by waves.",
+   "start": 127.657,
+   "end": 128.958
+  },
+  {
+   "text": "And beneath it,",
+   "start": 129.408,
+   "end": 130.15
+  },
+  {
+   "text": "an enormous machine.",
+   "start": 130.35,
+   "end": 131.917
+  },
+  {
+   "text": "The tablet revealed something terrifying.",
+   "start": 132.317,
+   "end": 134.692
+  },
+  {
+   "text": "The ocean wasn't disappearing naturally.",
+   "start": 135.076,
+   "end": 137.21
+  },
+  {
+   "text": "An ancient machine was draining it.",
+   "start": 137.622,
+   "end": 139.361
+  },
+  {
+   "text": "And the creature's song",
+   "start": 139.807,
+   "end": 141.071
+  },
+  {
+   "text": "was the only thing keeping the water alive.",
+   "start": 141.071,
+   "end": 143.58
+  },
+  {
+   "text": "Suddenly, the ground shook.",
+   "start": 143.983,
+   "end": 146.118
+  },
+  {
+   "text": "The machine had awakened.",
+   "start": 146.462,
+   "end": 147.983
+  },
+  {
+   "text": "The water began rushing",
+   "start": 148.429,
+   "end": 149.076
+  },
+  {
+   "text": "toward a gigantic opening beneath the ruins.",
+   "start": 149.151,
+   "end": 152.857
+  },
+  {
+   "text": "Stone towers collapsed.",
+   "start": 153.412,
+   "end": 155.16
+  },
+  {
+   "text": "The current pulled Kavi into the darkness.",
+   "start": 155.849,
+   "end": 158.706
+  },
+  {
+   "text": "Sura charged through the water",
+   "start": 159.202,
+   "end": 163.387
+  },
+  {
+   "text": "and caught him just before he disappeared.",
+   "start": 163.832,
+   "end": 164.697
+  },
+  {
+   "text": "But the creature was weakening.",
+   "start": 165.38,
+   "end": 166.32
+  },
+  {
+   "text": "Its glowing markings began to fade.",
+   "start": 166.7,
+   "end": 169.85
+  },
+  {
+   "text": "Kavi remembered the tablet.",
+   "start": 170.23,
+   "end": 172.24
+  },
+  {
+   "text": "The machine responded to sound.",
+   "start": 172.81,
+   "end": 174.97
+  },
+  {
+   "text": "He pulled the ancient seashell",
+   "start": 175.42,
+   "end": 177.548
+  },
+  {
+   "text": "from his backpack.",
+   "start": 177.548,
+   "end": 178.63
+  },
+  {
+   "text": "And suddenly… he understood.",
+   "start": 179.05,
+   "end": 181.88
+  },
+  {
+   "text": "He placed the shell against",
+   "start": 182.38,
+   "end": 184.288
+  },
+  {
+   "text": "the ancient stone structure and struck it.",
+   "start": 184.288,
+   "end": 186.79
+  },
+  {
+   "text": "A powerful sound echoed through the ruins.",
+   "start": 187.27,
+   "end": 190.54
+  },
+  {
+   "text": "Sura answered.",
+   "start": 191.03,
+   "end": 192.18
+  },
+  {
+   "text": "Its song travelled through the entire ocean.",
+   "start": 195.2,
+   "end": 198.56
+  },
+  {
+   "text": "The machine began to shake.",
+   "start": 199.17,
+   "end": 201.31
+  },
+  {
+   "text": "The ancient gates slowly closed.",
+   "start": 201.84,
+   "end": 204.58
+  },
+  {
+   "text": "The water stopped falling.",
+   "start": 205.13,
+   "end": 207.27
+  },
+  {
+   "text": "And for the first time in thousands of years…",
+   "start": 207.75,
+   "end": 211.03
+  },
+  {
+   "text": "The ocean became still.",
+   "start": 211.58,
+   "end": 213.42
+  },
+  {
+   "text": "But Kavi noticed something.",
+   "start": 225.358,
+   "end": 227.774
+  },
+  {
+   "text": "The compass in his hand",
+   "start": 228.236,
+   "end": 229.637
+  },
+  {
+   "text": "was no longer pointing toward the desert.",
+   "start": 229.637,
+   "end": 232.198
+  },
+  {
+   "text": "It was pointing down.",
+   "start": 232.67,
+   "end": 234.387
+  },
+  {
+   "text": "Far beneath the ocean floor.",
+   "start": 234.736,
+   "end": 236.651
+  },
+  {
+   "text": "Toward something even older",
+   "start": 237.066,
+   "end": 239.425
+  },
+  {
+   "text": "than the lost civilisation.",
+   "start": 239.736,
+   "end": 241.302
+  },
+  {
+   "text": "Something that had been sleeping",
+   "start": 241.792,
+   "end": 243.925
+  },
+  {
+   "text": "beneath the sea.",
+   "start": 244,
+   "end": 244.651
+  },
+  {
+   "text": "And then…",
+   "start": 245.132,
+   "end": 245.858
+  },
+  {
+   "text": "It opened its eyes.",
+   "start": 246.274,
+   "end": 248.623
+  }
+ ],
+ "warnings": [],
+ "library": {
+  "sets": [
+   "plaza",
+   "street",
+   "living_room",
+   "bedroom",
+   "classroom",
+   "office",
+   "farm",
+   "clinic",
+   "kitchen_dining",
+   "garage",
+   "studio",
+   "desert",
+   "workshop",
+   "namar",
+   "well",
+   "cavern",
+   "ocean",
+   "drowned_city",
+   "sura_chamber",
+   "machine",
+   "abyss"
+  ],
+  "props": [
+   "bulb",
+   "phone",
+   "book",
+   "paper",
+   "cup",
+   "pizza",
+   "trophy",
+   "money",
+   "gavel",
+   "mic",
+   "balloon",
+   "cake",
+   "alarm",
+   "laptop",
+   "sign",
+   "box",
+   "ball",
+   "car",
+   "chicken",
+   "rooster",
+   "dog",
+   "cat",
+   "tv",
+   "table",
+   "chair",
+   "podium",
+   "bed",
+   "controller",
+   "plate",
+   "breakfast",
+   "pan",
+   "spatula",
+   "spray",
+   "broom",
+   "laundry",
+   "power_switch",
+   "frame",
+   "tree",
+   "rock",
+   "sword",
+   "staff",
+   "compass",
+   "map",
+   "tablet",
+   "shell",
+   "sura",
+   "fish_school"
+  ],
+  "actions": [
+   "clap",
+   "wave",
+   "point",
+   "cheer",
+   "jump",
+   "dance",
+   "bow",
+   "slam",
+   "facepalm",
+   "shrug",
+   "think",
+   "yawn",
+   "stretch",
+   "tremble",
+   "shake",
+   "scared",
+   "cry",
+   "laugh",
+   "nod",
+   "headshake",
+   "look",
+   "talk",
+   "hold",
+   "show",
+   "fall",
+   "faint",
+   "spin",
+   "panic",
+   "salute",
+   "flex",
+   "type",
+   "eat",
+   "sneak",
+   "kneel",
+   "hug",
+   "sleepstand",
+   "clean",
+   "cook",
+   "flip",
+   "thumb",
+   "press",
+   "whisper",
+   "pose"
+  ],
+  "expressions": [
+   "smile",
+   "curious",
+   "grin",
+   "happy",
+   "laugh",
+   "smirk",
+   "surprised",
+   "shock",
+   "scared",
+   "sad",
+   "cry",
+   "angry",
+   "furious",
+   "sleepy",
+   "asleep",
+   "yawn",
+   "strain",
+   "sus",
+   "love",
+   "dead",
+   "wink",
+   "nervous",
+   "blank",
+   "evil",
+   "cool",
+   "disgust",
+   "proud",
+   "dizzy",
+   "cringe",
+   "talk",
+   "innocent",
+   "worried",
+   "roboticHappy"
+  ],
+  "presets": [
+   "kid",
+   "girl",
+   "boy",
+   "dad",
+   "mom",
+   "grandma",
+   "grandpa",
+   "teacher",
+   "mayor",
+   "boss",
+   "worker",
+   "chef",
+   "doctor",
+   "dentist",
+   "cop",
+   "farmer",
+   "gamer",
+   "noob",
+   "king",
+   "robot",
+   "villain"
+  ],
+  "icons": [
+   "exclaim",
+   "question",
+   "interrobang",
+   "zzz",
+   "anger",
+   "heart",
+   "sweat",
+   "dots",
+   "note",
+   "dollar",
+   "star",
+   "skull",
+   "check",
+   "cross",
+   "fire",
+   "bulb",
+   "clap",
+   "sleep",
+   "yawn",
+   "sneeze",
+   "laugh",
+   "face",
+   "phone",
+   "clock",
+   "stop"
+  ]
+ }
+}

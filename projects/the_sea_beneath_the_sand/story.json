@@ -1,0 +1,3238 @@
+{
+  "title": "The Sea Beneath the Sand",
+  "logline": "A young mapmaker follows an impossible coastline into a drowned world and discovers what sleeps beneath it.",
+  "fps": 24,
+  "width": 1280,
+  "height": 720,
+  "lead": 0,
+  "tail": 0.35,
+  "seed": 17,
+  "style": {
+    "captions": true,
+    "directRender": true,
+    "shadows": false,
+    "caption": {
+      "size": 31,
+      "y": 0.855,
+      "anim": "none",
+      "uppercase": false,
+      "color": "#ffffff",
+      "highlight": "#8ff7f2",
+      "stroke": 7,
+      "shadow": true
+    },
+    "saturate": 1.12,
+    "contrast": 1.05,
+    "brightness": 1.0,
+    "vignette": 0.34,
+    "progress": false,
+    "cutSfx": false,
+    "blurSamples": 6
+  },
+  "cast": {
+    "kavi": {
+      "preset": "boy",
+      "skin": "#e7b58b",
+      "shirt": "#b83b32",
+      "shirtDesign": "hoodie",
+      "accent": "#7f2522",
+      "pants": "#303846",
+      "shoes": "#171b20",
+      "sleeves": "long",
+      "hair": "spiky",
+      "hairColor": "#171717",
+      "backpack": "#6b452c",
+      "bedroll": "#b99a68",
+      "hoodDown": true,
+      "scale": 1.0,
+      "expr": "curious"
+    },
+    "elder": {
+      "preset": "grandpa",
+      "skin": "#d9ab82",
+      "shirt": "#d8c6a2",
+      "pants": "#6b5b45",
+      "shoes": "#4a3526",
+      "sleeves": "long",
+      "hair": "bald",
+      "beard": "#e5ddca",
+      "hat": "turban",
+      "hatColor": "#e3d4b2",
+      "extras": [],
+      "scale": 1.02
+    },
+    "scarf_girl": {
+      "preset": "girl",
+      "skin": "#d9a87e",
+      "shirt": "#4f7f8e",
+      "shirtDesign": "plain",
+      "pants": "#66513d",
+      "shoes": "#4a3526",
+      "sleeves": "long",
+      "hair": "bob",
+      "hairColor": "#2a1b14",
+      "hat": "headscarf",
+      "hatColor": "#3f6f86",
+      "extras": [],
+      "scale": 0.97
+    },
+    "young_man": {
+      "preset": "boy",
+      "skin": "#c58c5c",
+      "shirt": "#b88b54",
+      "shirtDesign": "vest",
+      "pants": "#5c4937",
+      "shoes": "#3b2b20",
+      "sleeves": "none",
+      "hair": "short",
+      "hairColor": "#251a12",
+      "extras": [],
+      "scale": 1.04
+    },
+    "turban_man": {
+      "preset": "dad",
+      "skin": "#b97c50",
+      "shirt": "#d3bd92",
+      "pants": "#6f573d",
+      "shoes": "#43301f",
+      "sleeves": "long",
+      "hair": "short",
+      "hairColor": "#2b1c12",
+      "hat": "turban",
+      "hatColor": "#b64736",
+      "extras": [
+        "stache"
+      ],
+      "scale": 1.05
+    },
+    "grandmother": {
+      "preset": "grandma",
+      "skin": "#d7a47b",
+      "shirt": "#7d6a58",
+      "pants": "#55483e",
+      "shoes": "#3d3028",
+      "sleeves": "long",
+      "hair": "bun",
+      "hairColor": "#d7d0bf",
+      "hat": "headscarf",
+      "hatColor": "#8f7b64",
+      "extras": [],
+      "scale": 0.98
+    }
+  },
+  "shots": [
+    {
+      "set": "desert",
+      "mood": "desert",
+      "lines": [
+        "Nobody in Namar believed",
+        "there had ever been an ocean here."
+      ],
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [
+              0,
+              34,
+              62
+            ],
+            "look": [
+              0,
+              0,
+              -35
+            ],
+            "fov": 50
+          },
+          "to": {
+            "pos": [
+              8,
+              27,
+              52
+            ],
+            "look": [
+              0,
+              2,
+              -30
+            ],
+            "fov": 50
+          }
+        },
+        "ease": "out"
+      },
+      "fx": [
+        {
+          "sfx": "wind",
+          "at": 0,
+          "gain": 0.25
+        }
+      ]
+    },
+    {
+      "set": "workshop",
+      "mood": "workshop",
+      "lines": [
+        "But Kavi had found something",
+        "that made no sense."
+      ],
+      "camera": {
+        "on": "kavi",
+        "shot": "medium",
+        "angle": "eye",
+        "from": "front-left",
+        "move": "push",
+        "amount": 0.12
+      },
+      "cast": {
+        "kavi": {
+          "spot": "kavi",
+          "face": "front",
+          "expr": "curious",
+          "do": [
+            {
+              "do": "look",
+              "at": 0,
+              "dur": 2,
+              "down": 0.25,
+              "yaw": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "set": "workshop",
+      "mood": "workshop",
+      "lines": [
+        "A coastline.",
+        "Drawn on a map of a desert",
+        "that had never seen water."
+      ],
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [
+              0,
+              7.2,
+              4.8
+            ],
+            "look": [
+              0,
+              2.75,
+              1.5
+            ],
+            "fov": 50
+          },
+          "to": {
+            "pos": [
+              1.5,
+              6.2,
+              3.8
+            ],
+            "look": [
+              0,
+              2.75,
+              1.5
+            ],
+            "fov": 50
+          }
+        },
+        "ease": "out"
+      },
+      "props": [
+        {
+          "type": "map",
+          "at": [
+            0,
+            2.78,
+            1.5
+          ],
+          "yaw": 0
+        }
+      ],
+      "fx": [
+        {
+          "glint": "map",
+          "at": "A coastline.",
+          "gain": 0.2
+        }
+      ]
+    },
+    {
+      "set": "workshop",
+      "mood": "workshop",
+      "lines": [
+        "Most people laughed at him.",
+        "But Kavi noticed something strange."
+      ],
+      "camera": {
+        "on": "kavi",
+        "shot": "medium",
+        "angle": "eye",
+        "from": "front-right",
+        "move": "push",
+        "amount": 0.1
+      },
+      "cast": {
+        "kavi": {
+          "spot": "kavi",
+          "face": "front",
+          "expr": "surprised",
+          "do": [
+            {
+              "do": "point",
+              "at": "noticed",
+              "dur": 1.1,
+              "dir": "forward"
+            }
+          ]
+        },
+        "elder": {
+          "spot": "window",
+          "face": "front",
+          "expr": "smile",
+          "do": [
+            {
+              "do": "laugh",
+              "at": 0,
+              "dur": 1.2
+            }
+          ]
+        }
+      },
+      "props": [
+        {
+          "type": "compass",
+          "at": [
+            0,
+            2.85,
+            1.5
+          ],
+          "yaw": 0
+        }
+      ]
+    },
+    {
+      "set": "workshop",
+      "mood": "workshop",
+      "lines": [
+        "The map showed a tiny symbol",
+        "beside the coastline."
+      ],
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [
+              0,
+              6.5,
+              4
+            ],
+            "look": [
+              0,
+              2.78,
+              1.5
+            ],
+            "fov": 50
+          },
+          "to": {
+            "pos": [
+              0,
+              5.6,
+              3.2
+            ],
+            "look": [
+              0,
+              2.78,
+              1.5
+            ],
+            "fov": 50
+          }
+        },
+        "ease": "in"
+      },
+      "props": [
+        {
+          "type": "map",
+          "at": [
+            0,
+            2.78,
+            1.5
+          ],
+          "yaw": 0
+        }
+      ],
+      "fx": [
+        {
+          "pulse": {
+            "at": "symbol",
+            "x": 0.54,
+            "y": 0.56,
+            "dur": 1.0
+          },
+          "at": "symbol",
+          "gain": 0.25
+        }
+      ]
+    },
+    {
+      "set": "workshop",
+      "mood": "workshop",
+      "lines": [
+        "A well."
+      ],
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [
+              0,
+              4.6,
+              3.7
+            ],
+            "look": [
+              0,
+              2.85,
+              1.5
+            ],
+            "fov": 50
+          },
+          "to": {
+            "pos": [
+              0,
+              4.2,
+              3.2
+            ],
+            "look": [
+              0,
+              2.85,
+              1.5
+            ],
+            "fov": 50
+          }
+        },
+        "ease": "in"
+      },
+      "props": [
+        {
+          "type": "map",
+          "at": [
+            0,
+            2.78,
+            1.5
+          ],
+          "yaw": 0
+        }
+      ]
+    },
+    {
+      "set": "workshop",
+      "mood": "workshop",
+      "lines": [
+        "And unlike every other well in the desert\u2026",
+        "this one had never been filled with sand."
+      ],
+      "camera": {
+        "on": "kavi",
+        "shot": "medium",
+        "angle": "eye",
+        "from": "front-left",
+        "move": "push",
+        "amount": 0.12
+      },
+      "cast": {
+        "kavi": {
+          "spot": "kavi",
+          "face": "front",
+          "expr": "curious",
+          "hold": {
+            "type": "compass",
+            "arm": "R"
+          },
+          "do": [
+            {
+              "do": "think",
+              "at": "never",
+              "dur": 2.2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "set": "namar",
+      "mood": "night",
+      "lines": [
+        "That night, he followed the map",
+        "beyond the city."
+      ],
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [
+              0,
+              8,
+              26
+            ],
+            "look": [
+              0,
+              4,
+              -20
+            ],
+            "fov": 50
+          },
+          "to": {
+            "pos": [
+              0,
+              6,
+              20
+            ],
+            "look": [
+              0,
+              4,
+              -28
+            ],
+            "fov": 50
+          }
+        },
+        "ease": "out"
+      },
+      "cast": {
+        "kavi": {
+          "spot": "gate",
+          "face": "front",
+          "expr": "curious",
+          "do": [
+            {
+              "do": "walk",
+              "at": 0,
+              "to": [
+                0,
+                0,
+                -8
+              ],
+              "dur": 5,
+              "face": "back"
+            }
+          ]
+        }
+      },
+      "fx": [
+        {
+          "sfx": "night_hit",
+          "at": 0,
+          "gain": 0.18
+        }
+      ]
+    },
+    {
+      "set": "desert",
+      "mood": "night",
+      "lines": [
+        "Behind a wall of ancient ruins,",
+        "he found it."
+      ],
+      "camera": {
+        "on": "kavi",
+        "shot": "full",
+        "angle": "eye",
+        "from": "front-right",
+        "move": "push",
+        "amount": 0.1
+      },
+      "cast": {
+        "kavi": {
+          "spot": "center",
+          "face": "front",
+          "expr": "surprised",
+          "do": [
+            {
+              "do": "walk",
+              "at": 0,
+              "to": [
+                0,
+                0,
+                4
+              ],
+              "dur": 3,
+              "face": "front"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "set": "well",
+      "mood": "night",
+      "lines": [
+        "An enormous stone well."
+      ],
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [
+              10,
+              7,
+              14
+            ],
+            "look": [
+              0,
+              2.2,
+              0
+            ],
+            "fov": 50
+          },
+          "to": {
+            "pos": [
+              7,
+              5.5,
+              11
+            ],
+            "look": [
+              0,
+              2.1,
+              0
+            ],
+            "fov": 50
+          }
+        },
+        "ease": "out"
+      },
+      "cast": {
+        "kavi": {
+          "spot": "center",
+          "face": "front",
+          "expr": "surprised"
+        }
+      },
+      "fx": [
+        {
+          "sfx": "impact",
+          "at": 0,
+          "gain": 0.25
+        }
+      ]
+    },
+    {
+      "set": "well",
+      "mood": "night",
+      "lines": [
+        "He lowered a rope, climbed down,",
+        "and kept going."
+      ],
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [
+              9,
+              7,
+              17
+            ],
+            "look": [
+              0,
+              2,
+              1
+            ],
+            "fov": 50
+          },
+          "to": {
+            "pos": [
+              6,
+              5,
+              13
+            ],
+            "look": [
+              0,
+              1.5,
+              1
+            ],
+            "fov": 50
+          }
+        },
+        "ease": "in"
+      },
+      "cast": {
+        "kavi": {
+          "spot": "rim",
+          "face": "front",
+          "expr": "curious",
+          "do": [
+            {
+              "do": "kneel",
+              "at": 0,
+              "dur": 1.5
+            },
+            {
+              "do": "walk",
+              "at": 1.5,
+              "to": [
+                0,
+                -3,
+                0
+              ],
+              "dur": 3,
+              "face": "back"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "set": "cavern",
+      "mood": "cavern",
+      "lines": [
+        "Deeper than any well",
+        "should have gone."
+      ],
+      "camera": {
+        "on": "kavi",
+        "shot": "full",
+        "angle": "eye",
+        "from": "front-right",
+        "move": "push",
+        "amount": 0.1
+      },
+      "cast": {
+        "kavi": {
+          "spot": "center",
+          "face": "front",
+          "expr": "nervous",
+          "do": [
+            {
+              "do": "sneak",
+              "at": 0,
+              "dur": 4
+            }
+          ]
+        }
+      },
+      "fx": [
+        {
+          "sfx": "drip",
+          "at": 0,
+          "gain": 0.3
+        }
+      ],
+      "hold": 0.5
+    },
+    {
+      "set": "cavern",
+      "mood": "cavern",
+      "lines": [],
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [
+              4,
+              2,
+              12
+            ],
+            "look": [
+              0,
+              0,
+              -10
+            ],
+            "fov": 50
+          },
+          "to": {
+            "pos": [
+              2,
+              0,
+              8
+            ],
+            "look": [
+              0,
+              -2,
+              -20
+            ],
+            "fov": 50
+          }
+        },
+        "ease": "out"
+      },
+      "dur": 5.5
+    },
+    {
+      "set": "cavern",
+      "mood": "cavern",
+      "lines": [],
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [
+              0,
+              0,
+              8
+            ],
+            "look": [
+              0,
+              0,
+              -25
+            ],
+            "fov": 50
+          },
+          "to": {
+            "pos": [
+              0,
+              2,
+              14
+            ],
+            "look": [
+              0,
+              0,
+              -35
+            ],
+            "fov": 50
+          }
+        },
+        "ease": "out"
+      }
+    },
+    {
+      "set": "cavern",
+      "mood": "cavern",
+      "lines": [
+        "Until the darkness opened."
+      ],
+      "camera": {
+        "on": "kavi",
+        "shot": "medium",
+        "angle": "low",
+        "from": "front",
+        "move": "push",
+        "amount": 0.12
+      },
+      "cast": {
+        "kavi": {
+          "spot": "center",
+          "face": "front",
+          "expr": "surprised",
+          "do": [
+            {
+              "do": "look",
+              "at": 0,
+              "dur": 2.5,
+              "down": -0.15,
+              "yaw": 0
+            }
+          ]
+        }
+      },
+      "fx": [
+        {
+          "sfx": "whoosh_long",
+          "at": "opened",
+          "gain": 0.3
+        }
+      ]
+    },
+    {
+      "set": "cavern",
+      "mood": "cavern",
+      "lines": [
+        "And beneath the desert\u2026"
+      ],
+      "camera": {
+        "on": "kavi",
+        "shot": "wide",
+        "angle": "eye",
+        "from": "front",
+        "move": "pull",
+        "amount": 0.12
+      },
+      "cast": {
+        "kavi": {
+          "spot": "ledge",
+          "face": "front",
+          "expr": "surprised"
+        }
+      }
+    },
+    {
+      "set": "ocean",
+      "mood": "ocean",
+      "lines": [
+        "Was an ocean."
+      ],
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [
+              0,
+              5,
+              20
+            ],
+            "look": [
+              0,
+              2,
+              -20
+            ],
+            "fov": 50
+          },
+          "to": {
+            "pos": [
+              0,
+              8,
+              30
+            ],
+            "look": [
+              0,
+              2,
+              -30
+            ],
+            "fov": 50
+          }
+        },
+        "ease": "out"
+      },
+      "cast": {
+        "kavi": {
+          "spot": "ledge",
+          "face": "front",
+          "expr": "surprised"
+        }
+      },
+      "fx": [
+        {
+          "sfx": "song_wave",
+          "at": 0,
+          "gain": 0.22
+        }
+      ],
+      "hold": 0.5
+    },
+    {
+      "set": "ocean",
+      "mood": "ocean",
+      "lines": [],
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [
+              0,
+              4,
+              18
+            ],
+            "look": [
+              0,
+              1,
+              -25
+            ],
+            "fov": 50
+          },
+          "to": {
+            "pos": [
+              0,
+              6,
+              26
+            ],
+            "look": [
+              0,
+              1,
+              -35
+            ],
+            "fov": 50
+          }
+        },
+        "ease": "out"
+      },
+      "dur": 6.0
+    },
+    {
+      "set": "ocean",
+      "mood": "ocean",
+      "lines": [],
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [
+              0,
+              7,
+              26
+            ],
+            "look": [
+              0,
+              1,
+              -34
+            ],
+            "fov": 50
+          },
+          "to": {
+            "pos": [
+              0,
+              9,
+              34
+            ],
+            "look": [
+              0,
+              1,
+              -40
+            ],
+            "fov": 50
+          }
+        },
+        "ease": "out"
+      },
+      "props": [
+        {
+          "type": "sura",
+          "at": [
+            0,
+            1,
+            -26
+          ],
+          "yaw": 0,
+          "scale": 1.1
+        }
+      ]
+    },
+    {
+      "set": "ocean",
+      "mood": "ocean",
+      "lines": [],
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [
+              0,
+              8,
+              30
+            ],
+            "look": [
+              0,
+              1,
+              -40
+            ],
+            "fov": 50
+          },
+          "to": {
+            "pos": [
+              0,
+              11,
+              38
+            ],
+            "look": [
+              0,
+              1,
+              -50
+            ],
+            "fov": 50
+          }
+        },
+        "ease": "out"
+      }
+    },
+    {
+      "set": "ocean",
+      "mood": "ocean",
+      "lines": [
+        "An entire ocean.",
+        "Hidden beneath thousands of miles of sand."
+      ],
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [
+              0,
+              6,
+              24
+            ],
+            "look": [
+              0,
+              2,
+              -30
+            ],
+            "fov": 50
+          },
+          "to": {
+            "pos": [
+              0,
+              12,
+              40
+            ],
+            "look": [
+              0,
+              2,
+              -45
+            ],
+            "fov": 50
+          }
+        },
+        "ease": "out"
+      },
+      "cast": {
+        "kavi": {
+          "spot": "ledge",
+          "face": "front",
+          "expr": "surprised"
+        }
+      },
+      "props": [
+        {
+          "type": "fish_school",
+          "at": [
+            0,
+            5,
+            -12
+          ],
+          "scale": 1.0,
+          "n": 22
+        }
+      ]
+    },
+    {
+      "set": "drowned_city",
+      "mood": "ocean",
+      "lines": [
+        "Ancient towers rose from the water.",
+        "Ships rested between ruined buildings."
+      ],
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [
+              16,
+              10,
+              20
+            ],
+            "look": [
+              0,
+              5,
+              -25
+            ],
+            "fov": 50
+          },
+          "to": {
+            "pos": [
+              7,
+              7,
+              12
+            ],
+            "look": [
+              0,
+              5,
+              -30
+            ],
+            "fov": 50
+          }
+        },
+        "ease": "out"
+      },
+      "props": [
+        {
+          "type": "fish_school",
+          "at": [
+            -5,
+            4,
+            -8
+          ],
+          "n": 16
+        }
+      ]
+    },
+    {
+      "set": "drowned_city",
+      "mood": "ocean",
+      "lines": [
+        "Glowing plants illuminated streets",
+        "that nobody had walked for centuries."
+      ],
+      "camera": {
+        "on": "kavi",
+        "shot": "wide",
+        "angle": "eye",
+        "from": "front-left",
+        "move": "track-right",
+        "amount": 0.12
+      },
+      "cast": {
+        "kavi": {
+          "spot": "street",
+          "face": "front",
+          "expr": "curious",
+          "do": [
+            {
+              "do": "walk",
+              "at": 0,
+              "to": [
+                0,
+                0,
+                -3
+              ],
+              "dur": 4
+            }
+          ]
+        }
+      }
+    },
+    {
+      "set": "drowned_city",
+      "mood": "ocean",
+      "lines": [
+        "Kavi wasn't the first person",
+        "to discover this place."
+      ],
+      "camera": {
+        "on": "kavi",
+        "shot": "medium",
+        "angle": "eye",
+        "from": "front-right",
+        "move": "push",
+        "amount": 0.1
+      },
+      "cast": {
+        "kavi": {
+          "spot": "tablet",
+          "face": "front",
+          "expr": "curious",
+          "do": [
+            {
+              "do": "look",
+              "at": 0,
+              "dur": 2.5,
+              "yaw": -0.4
+            }
+          ]
+        }
+      }
+    },
+    {
+      "set": "drowned_city",
+      "mood": "ocean",
+      "lines": [
+        "He was simply the first to return."
+      ],
+      "camera": {
+        "on": "kavi",
+        "shot": "medium",
+        "angle": "eye",
+        "from": "front-left",
+        "move": "orbit-right",
+        "amount": 0.08
+      },
+      "cast": {
+        "kavi": {
+          "spot": "tablet",
+          "face": "front",
+          "expr": "curious",
+          "hold": {
+            "type": "map",
+            "arm": "L"
+          }
+        }
+      },
+      "hold": 0.5
+    },
+    {
+      "set": "drowned_city",
+      "mood": "ocean",
+      "lines": [],
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [
+              8,
+              5,
+              14
+            ],
+            "look": [
+              0,
+              3,
+              -15
+            ],
+            "fov": 50
+          },
+          "to": {
+            "pos": [
+              5,
+              4,
+              10
+            ],
+            "look": [
+              0,
+              3,
+              -25
+            ],
+            "fov": 50
+          }
+        },
+        "ease": "out"
+      }
+    },
+    {
+      "set": "sura_chamber",
+      "mood": "ocean",
+      "lines": [
+        "Then he heard something."
+      ],
+      "camera": {
+        "on": "kavi",
+        "shot": "medium",
+        "angle": "eye",
+        "from": "front",
+        "move": "push",
+        "amount": 0.1
+      },
+      "cast": {
+        "kavi": {
+          "spot": "ledge",
+          "face": "front",
+          "expr": "curious",
+          "do": [
+            {
+              "do": "look",
+              "at": 0,
+              "dur": 2,
+              "yaw": -0.5,
+              "down": -0.1
+            }
+          ]
+        }
+      },
+      "fx": [
+        {
+          "sfx": "song_wave",
+          "at": 0,
+          "gain": 0.25
+        }
+      ]
+    },
+    {
+      "set": "sura_chamber",
+      "mood": "ocean",
+      "lines": [
+        "A song.",
+        "It came from somewhere beyond the ruins."
+      ],
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [
+              -8,
+              5,
+              8
+            ],
+            "look": [
+              0,
+              3,
+              -20
+            ],
+            "fov": 50
+          },
+          "to": {
+            "pos": [
+              -3,
+              5,
+              3
+            ],
+            "look": [
+              0,
+              3,
+              -28
+            ],
+            "fov": 50
+          }
+        },
+        "ease": "out"
+      },
+      "props": [
+        {
+          "type": "fish_school",
+          "at": [
+            0,
+            4,
+            -10
+          ],
+          "n": 18
+        }
+      ],
+      "fx": [
+        {
+          "song": {
+            "at": "A song.",
+            "dur": 3.2
+          },
+          "at": "A song.",
+          "gain": 0.3
+        }
+      ]
+    },
+    {
+      "set": "sura_chamber",
+      "mood": "ocean",
+      "lines": [
+        "He followed it",
+        "until he saw a creature",
+        "larger than anything he had ever imagined."
+      ],
+      "camera": {
+        "on": "kavi",
+        "shot": "wide",
+        "angle": "low",
+        "from": "front",
+        "move": "push",
+        "amount": 0.1
+      },
+      "cast": {
+        "kavi": {
+          "spot": "center",
+          "face": "front",
+          "expr": "surprised",
+          "do": [
+            {
+              "do": "walk",
+              "at": 0,
+              "to": [
+                0,
+                0,
+                3
+              ],
+              "dur": 3
+            }
+          ]
+        }
+      },
+      "props": [
+        {
+          "type": "sura",
+          "at": [
+            0,
+            1,
+            -14
+          ],
+          "yaw": 0,
+          "scale": 1.25
+        }
+      ]
+    },
+    {
+      "set": "sura_chamber",
+      "mood": "ocean",
+      "lines": [
+        "Its body glowed like the stars."
+      ],
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [
+              12,
+              5.5,
+              4
+            ],
+            "look": [
+              0,
+              3,
+              -13
+            ],
+            "fov": 50
+          },
+          "to": {
+            "pos": [
+              10,
+              5,
+              2
+            ],
+            "look": [
+              0,
+              3,
+              -13
+            ],
+            "fov": 50
+          }
+        },
+        "ease": "out"
+      },
+      "props": [
+        {
+          "type": "sura",
+          "at": [
+            0,
+            1,
+            -13
+          ],
+          "yaw": 0,
+          "scale": 1.45
+        }
+      ],
+      "fx": [
+        {
+          "pulse": {
+            "at": 0,
+            "x": 0.5,
+            "y": 0.48,
+            "dur": 2.4
+          },
+          "at": 0,
+          "gain": 0.22
+        }
+      ]
+    },
+    {
+      "set": "sura_chamber",
+      "mood": "ocean",
+      "lines": [
+        "It was blind.",
+        "But somehow\u2026 it knew he was there."
+      ],
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [
+              10,
+              5,
+              22
+            ],
+            "look": [
+              0,
+              3,
+              -13
+            ],
+            "fov": 50
+          },
+          "to": {
+            "pos": [
+              8,
+              4.5,
+              18
+            ],
+            "look": [
+              0,
+              3,
+              -13
+            ],
+            "fov": 50
+          }
+        },
+        "ease": "out"
+      },
+      "cast": {
+        "kavi": {
+          "spot": "center",
+          "face": "front",
+          "expr": "nervous"
+        }
+      },
+      "props": [
+        {
+          "type": "sura",
+          "at": [
+            0,
+            1,
+            -13
+          ],
+          "yaw": 0,
+          "scale": 1.45
+        }
+      ]
+    },
+    {
+      "set": "drowned_city",
+      "mood": "ocean",
+      "lines": [
+        "Then Kavi found a stone tablet."
+      ],
+      "camera": {
+        "on": "kavi",
+        "shot": "medium",
+        "angle": "high",
+        "from": "front-right",
+        "move": "push",
+        "amount": 0.1
+      },
+      "cast": {
+        "kavi": {
+          "spot": "tablet",
+          "face": "front",
+          "expr": "curious",
+          "do": [
+            {
+              "do": "kneel",
+              "at": 0,
+              "dur": 2.5
+            }
+          ]
+        }
+      },
+      "props": [
+        {
+          "type": "tablet",
+          "at": [
+            0,
+            0.15,
+            1
+          ],
+          "yaw": 0
+        }
+      ]
+    },
+    {
+      "set": "drowned_city",
+      "mood": "ocean",
+      "lines": [
+        "The carvings showed the creature",
+        "surrounded by waves."
+      ],
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [
+              0,
+              4.6,
+              5.5
+            ],
+            "look": [
+              0,
+              1.4,
+              1
+            ],
+            "fov": 50
+          },
+          "to": {
+            "pos": [
+              0,
+              4.1,
+              4.5
+            ],
+            "look": [
+              0,
+              1.4,
+              1
+            ],
+            "fov": 50
+          }
+        },
+        "ease": "in"
+      },
+      "props": [
+        {
+          "type": "tablet",
+          "at": [
+            0,
+            0.15,
+            1
+          ],
+          "yaw": 0
+        }
+      ]
+    },
+    {
+      "set": "drowned_city",
+      "mood": "ocean",
+      "lines": [
+        "And beneath it,",
+        "an enormous machine."
+      ],
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [
+              0,
+              4.5,
+              5
+            ],
+            "look": [
+              0,
+              1.4,
+              1
+            ],
+            "fov": 50
+          },
+          "to": {
+            "pos": [
+              0,
+              5.5,
+              7
+            ],
+            "look": [
+              0,
+              1.4,
+              -3
+            ],
+            "fov": 50
+          }
+        },
+        "ease": "out"
+      },
+      "props": [
+        {
+          "type": "tablet",
+          "at": [
+            0,
+            0.15,
+            1
+          ],
+          "yaw": 0
+        }
+      ]
+    },
+    {
+      "set": "drowned_city",
+      "mood": "ocean",
+      "lines": [
+        "The tablet revealed something terrifying."
+      ],
+      "camera": {
+        "on": "kavi",
+        "shot": "close",
+        "angle": "eye",
+        "from": "front-left",
+        "move": "push",
+        "amount": 0.08
+      },
+      "cast": {
+        "kavi": {
+          "spot": "tablet",
+          "face": "front",
+          "expr": "scared",
+          "do": [
+            {
+              "do": "tremble",
+              "at": "terrifying",
+              "dur": 1.5
+            }
+          ]
+        }
+      },
+      "props": [
+        {
+          "type": "tablet",
+          "at": [
+            0,
+            0.15,
+            1
+          ],
+          "yaw": 0
+        }
+      ]
+    },
+    {
+      "set": "machine",
+      "mood": "machine",
+      "lines": [
+        "The ocean wasn't disappearing naturally."
+      ],
+      "camera": {
+        "on": "kavi",
+        "shot": "wide",
+        "angle": "low",
+        "from": "front-right",
+        "move": "push",
+        "amount": 0.1
+      },
+      "cast": {
+        "kavi": {
+          "spot": "console",
+          "face": "front",
+          "expr": "scared"
+        }
+      }
+    },
+    {
+      "set": "machine",
+      "mood": "machine",
+      "lines": [
+        "An ancient machine was draining it."
+      ],
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [
+              0,
+              7,
+              14
+            ],
+            "look": [
+              0,
+              7,
+              -24
+            ],
+            "fov": 50
+          },
+          "to": {
+            "pos": [
+              0,
+              6,
+              11
+            ],
+            "look": [
+              0,
+              7,
+              -25
+            ],
+            "fov": 50
+          }
+        },
+        "ease": "in"
+      },
+      "cast": {
+        "kavi": {
+          "spot": "console",
+          "face": "front",
+          "expr": "scared"
+        }
+      },
+      "fx": [
+        {
+          "shake": 0.07,
+          "at": 0,
+          "dur": 2,
+          "gain": 0.5
+        }
+      ]
+    },
+    {
+      "set": "machine",
+      "mood": "machine",
+      "lines": [
+        "And the creature's song",
+        "was the only thing keeping the water alive."
+      ],
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [
+              9,
+              6,
+              8
+            ],
+            "look": [
+              0,
+              5,
+              -15
+            ],
+            "fov": 50
+          },
+          "to": {
+            "pos": [
+              5,
+              5,
+              5
+            ],
+            "look": [
+              0,
+              5,
+              -18
+            ],
+            "fov": 50
+          }
+        },
+        "ease": "out"
+      },
+      "props": [
+        {
+          "type": "sura",
+          "at": [
+            0,
+            1,
+            -18
+          ],
+          "yaw": 0,
+          "scale": 0.9
+        }
+      ]
+    },
+    {
+      "set": "machine",
+      "mood": "machine",
+      "lines": [
+        "Suddenly, the ground shook."
+      ],
+      "camera": {
+        "on": "kavi",
+        "shot": "medium",
+        "angle": "eye",
+        "from": "front",
+        "move": "push",
+        "amount": 0.12
+      },
+      "cast": {
+        "kavi": {
+          "spot": "console",
+          "face": "front",
+          "expr": "scared",
+          "do": [
+            {
+              "do": "tremble",
+              "at": 0,
+              "dur": 2
+            }
+          ]
+        }
+      },
+      "fx": [
+        {
+          "shake": 0.14,
+          "at": 0,
+          "dur": 1.2,
+          "gain": 0.8
+        },
+        {
+          "sfx": "impact",
+          "at": 0,
+          "gain": 0.7
+        }
+      ]
+    },
+    {
+      "set": "machine",
+      "mood": "machine",
+      "lines": [
+        "The machine had awakened."
+      ],
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [
+              0,
+              9,
+              8
+            ],
+            "look": [
+              0,
+              10,
+              -16
+            ],
+            "fov": 50
+          },
+          "to": {
+            "pos": [
+              0,
+              8,
+              5
+            ],
+            "look": [
+              0,
+              10,
+              -18
+            ],
+            "fov": 50
+          }
+        },
+        "ease": "in"
+      },
+      "fx": [
+        {
+          "sfx": "riser",
+          "at": 0,
+          "gain": 0.35
+        }
+      ]
+    },
+    {
+      "set": "machine",
+      "mood": "machine",
+      "lines": [
+        "The water began rushing",
+        "toward a gigantic opening beneath the ruins."
+      ],
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [
+              10,
+              6,
+              10
+            ],
+            "look": [
+              0,
+              4,
+              -23
+            ],
+            "fov": 50
+          },
+          "to": {
+            "pos": [
+              5,
+              5,
+              6
+            ],
+            "look": [
+              0,
+              5,
+              -25
+            ],
+            "fov": 50
+          }
+        },
+        "ease": "in"
+      },
+      "fx": [
+        {
+          "sfx": "whoosh_long",
+          "at": 0,
+          "gain": 0.55
+        }
+      ]
+    },
+    {
+      "set": "drowned_city",
+      "mood": "machine",
+      "lines": [
+        "Stone towers collapsed.",
+        "The current pulled Kavi into the darkness."
+      ],
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [
+              12,
+              8,
+              18
+            ],
+            "look": [
+              0,
+              4,
+              -15
+            ],
+            "fov": 50
+          },
+          "to": {
+            "pos": [
+              6,
+              4,
+              12
+            ],
+            "look": [
+              0,
+              2,
+              -12
+            ],
+            "fov": 50
+          }
+        },
+        "ease": "in"
+      },
+      "cast": {
+        "kavi": {
+          "spot": "street",
+          "face": "front",
+          "expr": "scared",
+          "base": "float",
+          "do": [
+            {
+              "do": "fall",
+              "at": "collapsed",
+              "dur": 1.6,
+              "dir": "forward"
+            },
+            {
+              "do": "move",
+              "at": "current",
+              "to": [
+                0,
+                -2,
+                -12
+              ],
+              "dur": 2.5
+            }
+          ]
+        }
+      },
+      "fx": [
+        {
+          "shake": 0.16,
+          "at": "collapsed",
+          "dur": 1.4,
+          "gain": 0.9
+        },
+        {
+          "sfx": "impact",
+          "at": "collapsed",
+          "gain": 0.8
+        }
+      ]
+    },
+    {
+      "set": "sura_chamber",
+      "mood": "ocean",
+      "lines": [
+        "Sura charged through the water",
+        "and caught him just before he disappeared."
+      ],
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [
+              14,
+              6,
+              22
+            ],
+            "look": [
+              0,
+              3,
+              -8
+            ],
+            "fov": 50
+          },
+          "to": {
+            "pos": [
+              9,
+              4.5,
+              18
+            ],
+            "look": [
+              0,
+              2,
+              -6
+            ],
+            "fov": 50
+          }
+        },
+        "ease": "out"
+      },
+      "cast": {
+        "kavi": {
+          "spot": "center",
+          "face": "front",
+          "expr": "scared",
+          "base": "float",
+          "do": [
+            {
+              "do": "move",
+              "at": 0,
+              "to": [
+                0,
+                1,
+                -2
+              ],
+              "dur": 2.5
+            }
+          ]
+        }
+      },
+      "props": [
+        {
+          "type": "sura",
+          "at": [
+            0,
+            1,
+            -10
+          ],
+          "yaw": 0,
+          "scale": 1.3,
+          "move": {
+            "at": 0,
+            "to": [
+              0,
+              1,
+              -2
+            ],
+            "dur": 2.5
+          }
+        }
+      ],
+      "fx": [
+        {
+          "sfx": "whoosh_long",
+          "at": 0,
+          "gain": 0.65
+        }
+      ]
+    },
+    {
+      "set": "sura_chamber",
+      "mood": "ocean",
+      "lines": [
+        "But the creature was weakening."
+      ],
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [
+              10,
+              5,
+              8
+            ],
+            "look": [
+              0,
+              3,
+              -10
+            ],
+            "fov": 50
+          },
+          "to": {
+            "pos": [
+              7,
+              4.5,
+              5
+            ],
+            "look": [
+              0,
+              3,
+              -10
+            ],
+            "fov": 50
+          }
+        },
+        "ease": "in"
+      },
+      "props": [
+        {
+          "type": "sura",
+          "at": [
+            0,
+            1,
+            -10
+          ],
+          "yaw": 0,
+          "scale": 1.4,
+          "fadeAt": 172
+        }
+      ]
+    },
+    {
+      "set": "sura_chamber",
+      "mood": "ocean",
+      "lines": [
+        "Its glowing markings began to fade."
+      ],
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [
+              8,
+              4,
+              4
+            ],
+            "look": [
+              0,
+              3,
+              -10
+            ],
+            "fov": 50
+          },
+          "to": {
+            "pos": [
+              6,
+              3.8,
+              2
+            ],
+            "look": [
+              0,
+              3,
+              -10
+            ],
+            "fov": 50
+          }
+        },
+        "ease": "in"
+      },
+      "props": [
+        {
+          "type": "sura",
+          "at": [
+            0,
+            1,
+            -10
+          ],
+          "yaw": 0,
+          "scale": 1.4,
+          "fadeAt": 172
+        }
+      ],
+      "fx": [
+        {
+          "pulse": {
+            "at": 0,
+            "x": 0.5,
+            "y": 0.5,
+            "dur": 2.2,
+            "color": "#4a8d9c"
+          },
+          "at": 0,
+          "gain": 0.15
+        }
+      ]
+    },
+    {
+      "set": "sura_chamber",
+      "mood": "ocean",
+      "lines": [
+        "Kavi remembered the tablet."
+      ],
+      "camera": {
+        "on": "kavi",
+        "shot": "medium",
+        "angle": "eye",
+        "from": "front-right",
+        "move": "push",
+        "amount": 0.1
+      },
+      "cast": {
+        "kavi": {
+          "spot": "center",
+          "face": "front",
+          "expr": "surprised",
+          "do": [
+            {
+              "do": "think",
+              "at": 0,
+              "dur": 2.2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "set": "machine",
+      "mood": "machine",
+      "lines": [
+        "The machine responded to sound."
+      ],
+      "camera": {
+        "on": "kavi",
+        "shot": "medium",
+        "angle": "eye",
+        "from": "front-left",
+        "move": "push",
+        "amount": 0.1
+      },
+      "cast": {
+        "kavi": {
+          "spot": "console",
+          "face": "front",
+          "expr": "curious",
+          "hold": {
+            "type": "shell",
+            "arm": "R"
+          }
+        }
+      },
+      "fx": [
+        {
+          "pulse": {
+            "at": "sound",
+            "dur": 1.5
+          },
+          "at": "sound",
+          "gain": 0.35
+        }
+      ]
+    },
+    {
+      "set": "machine",
+      "mood": "machine",
+      "lines": [
+        "He pulled the ancient seashell",
+        "from his backpack."
+      ],
+      "camera": {
+        "on": "kavi",
+        "shot": "close",
+        "angle": "eye",
+        "from": "front-right",
+        "move": "push",
+        "amount": 0.08
+      },
+      "cast": {
+        "kavi": {
+          "spot": "console",
+          "face": "front",
+          "expr": "curious",
+          "hold": {
+            "type": "shell",
+            "arm": "R"
+          },
+          "do": [
+            {
+              "do": "show",
+              "at": "seashell",
+              "dur": 2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "set": "machine",
+      "mood": "machine",
+      "lines": [
+        "And suddenly\u2026 he understood."
+      ],
+      "camera": {
+        "on": "kavi",
+        "shot": "close",
+        "angle": "eye",
+        "from": "front",
+        "move": "push",
+        "amount": 0.06
+      },
+      "cast": {
+        "kavi": {
+          "spot": "console",
+          "face": "front",
+          "expr": "surprised",
+          "hold": {
+            "type": "shell",
+            "arm": "R"
+          },
+          "do": [
+            {
+              "do": "look",
+              "at": "understood",
+              "dur": 1.5,
+              "down": -0.2,
+              "yaw": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "set": "machine",
+      "mood": "machine",
+      "lines": [
+        "He placed the shell against",
+        "the ancient stone structure and struck it."
+      ],
+      "camera": {
+        "on": "kavi",
+        "shot": "medium",
+        "angle": "high",
+        "from": "front-left",
+        "move": "push",
+        "amount": 0.08
+      },
+      "cast": {
+        "kavi": {
+          "spot": "console",
+          "face": "front",
+          "expr": "curious",
+          "hold": {
+            "type": "shell",
+            "arm": "R"
+          },
+          "do": [
+            {
+              "do": "kneel",
+              "at": 0,
+              "dur": 1.2
+            },
+            {
+              "do": "slam",
+              "at": "struck",
+              "dur": 0.8,
+              "arm": "R",
+              "times": 1
+            }
+          ]
+        }
+      },
+      "fx": [
+        {
+          "pulse": {
+            "at": "struck",
+            "dur": 2.4
+          },
+          "at": "struck",
+          "gain": 0.7
+        },
+        {
+          "sfx": "shell_ring",
+          "at": "struck",
+          "gain": 0.8
+        }
+      ]
+    },
+    {
+      "set": "machine",
+      "mood": "machine",
+      "lines": [
+        "A powerful sound echoed through the ruins."
+      ],
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [
+              0,
+              5,
+              9
+            ],
+            "look": [
+              0,
+              4,
+              -10
+            ],
+            "fov": 50
+          },
+          "to": {
+            "pos": [
+              0,
+              6,
+              15
+            ],
+            "look": [
+              0,
+              4,
+              -20
+            ],
+            "fov": 50
+          }
+        },
+        "ease": "out"
+      },
+      "fx": [
+        {
+          "song": {
+            "at": 0,
+            "dur": 3.4
+          },
+          "at": 0,
+          "gain": 0.65
+        }
+      ]
+    },
+    {
+      "set": "sura_chamber",
+      "mood": "ocean",
+      "lines": [
+        "Sura answered."
+      ],
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [
+              12,
+              6,
+              12
+            ],
+            "look": [
+              0,
+              3,
+              -12
+            ],
+            "fov": 50
+          },
+          "to": {
+            "pos": [
+              8,
+              5,
+              8
+            ],
+            "look": [
+              0,
+              3,
+              -12
+            ],
+            "fov": 50
+          }
+        },
+        "ease": "out"
+      },
+      "props": [
+        {
+          "type": "sura",
+          "at": [
+            0,
+            1,
+            -12
+          ],
+          "yaw": 0,
+          "scale": 1.4
+        }
+      ],
+      "fx": [
+        {
+          "song": {
+            "at": 0,
+            "dur": 3.2
+          },
+          "at": 0,
+          "gain": 0.75
+        }
+      ]
+    },
+    {
+      "set": "ocean",
+      "mood": "ocean",
+      "lines": [
+        "Its song travelled through the entire ocean."
+      ],
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [
+              0,
+              7,
+              20
+            ],
+            "look": [
+              0,
+              2,
+              -35
+            ],
+            "fov": 50
+          },
+          "to": {
+            "pos": [
+              0,
+              10,
+              32
+            ],
+            "look": [
+              0,
+              2,
+              -45
+            ],
+            "fov": 50
+          }
+        },
+        "ease": "out"
+      },
+      "props": [
+        {
+          "type": "sura",
+          "at": [
+            0,
+            1,
+            -24
+          ],
+          "yaw": 0,
+          "scale": 1.2
+        },
+        {
+          "type": "fish_school",
+          "at": [
+            0,
+            5,
+            -10
+          ],
+          "n": 24
+        }
+      ],
+      "fx": [
+        {
+          "song": {
+            "at": 0,
+            "dur": 4.0
+          },
+          "at": 0,
+          "gain": 0.7
+        }
+      ]
+    },
+    {
+      "set": "machine",
+      "mood": "machine",
+      "lines": [
+        "The machine began to shake."
+      ],
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [
+              0,
+              8,
+              10
+            ],
+            "look": [
+              0,
+              9,
+              -18
+            ],
+            "fov": 50
+          },
+          "to": {
+            "pos": [
+              1,
+              7,
+              7
+            ],
+            "look": [
+              0,
+              9,
+              -20
+            ],
+            "fov": 50
+          }
+        },
+        "ease": "out"
+      },
+      "fx": [
+        {
+          "shake": 0.12,
+          "at": 0,
+          "dur": 2.5,
+          "gain": 0.75
+        },
+        {
+          "sfx": "impact",
+          "at": 0,
+          "gain": 0.6
+        }
+      ]
+    },
+    {
+      "set": "machine",
+      "mood": "machine",
+      "lines": [
+        "The ancient gates slowly closed."
+      ],
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [
+              0,
+              7,
+              8
+            ],
+            "look": [
+              0,
+              7,
+              -25
+            ],
+            "fov": 50
+          },
+          "to": {
+            "pos": [
+              0,
+              7,
+              14
+            ],
+            "look": [
+              0,
+              7,
+              -25
+            ],
+            "fov": 50
+          }
+        },
+        "ease": "out"
+      },
+      "fx": [
+        {
+          "sfx": "riser",
+          "at": 0,
+          "gain": 0.25
+        }
+      ]
+    },
+    {
+      "set": "machine",
+      "mood": "machine",
+      "lines": [
+        "The water stopped falling."
+      ],
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [
+              0,
+              5,
+              7
+            ],
+            "look": [
+              0,
+              5,
+              -25
+            ],
+            "fov": 50
+          },
+          "to": {
+            "pos": [
+              0,
+              5,
+              11
+            ],
+            "look": [
+              0,
+              5,
+              -25
+            ],
+            "fov": 50
+          }
+        },
+        "ease": "out"
+      },
+      "fx": [
+        {
+          "sfx": "song_wave",
+          "at": 0,
+          "gain": 0.3
+        }
+      ]
+    },
+    {
+      "set": "ocean",
+      "mood": "ocean",
+      "lines": [
+        "And for the first time in thousands of years\u2026"
+      ],
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [
+              0,
+              6,
+              18
+            ],
+            "look": [
+              0,
+              2,
+              -30
+            ],
+            "fov": 50
+          },
+          "to": {
+            "pos": [
+              0,
+              8,
+              26
+            ],
+            "look": [
+              0,
+              2,
+              -38
+            ],
+            "fov": 50
+          }
+        },
+        "ease": "out"
+      },
+      "props": [
+        {
+          "type": "sura",
+          "at": [
+            0,
+            1,
+            -26
+          ],
+          "yaw": 0,
+          "scale": 1.1
+        }
+      ]
+    },
+    {
+      "set": "ocean",
+      "mood": "ocean",
+      "lines": [
+        "The ocean became still."
+      ],
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [
+              0,
+              5,
+              16
+            ],
+            "look": [
+              0,
+              1,
+              -25
+            ],
+            "fov": 50
+          },
+          "to": {
+            "pos": [
+              0,
+              6,
+              22
+            ],
+            "look": [
+              0,
+              1,
+              -32
+            ],
+            "fov": 50
+          }
+        },
+        "ease": "out"
+      },
+      "props": [
+        {
+          "type": "sura",
+          "at": [
+            0,
+            1,
+            -26
+          ],
+          "yaw": 0,
+          "scale": 1.1
+        }
+      ]
+    },
+    {
+      "set": "ocean",
+      "mood": "ocean",
+      "lines": [],
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [
+              0,
+              6,
+              22
+            ],
+            "look": [
+              0,
+              1,
+              -32
+            ],
+            "fov": 50
+          },
+          "to": {
+            "pos": [
+              0,
+              7,
+              28
+            ],
+            "look": [
+              0,
+              1,
+              -36
+            ],
+            "fov": 50
+          }
+        },
+        "ease": "out"
+      },
+      "props": [
+        {
+          "type": "sura",
+          "at": [
+            0,
+            1,
+            -30
+          ],
+          "yaw": 0,
+          "scale": 0.8
+        }
+      ],
+      "dur": 9.0
+    },
+    {
+      "set": "drowned_city",
+      "mood": "ocean",
+      "lines": [
+        "But Kavi noticed something."
+      ],
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [
+              3,
+              4,
+              7
+            ],
+            "look": [
+              0,
+              3,
+              0
+            ],
+            "fov": 50
+          },
+          "to": {
+            "pos": [
+              2,
+              3.8,
+              6
+            ],
+            "look": [
+              0,
+              3,
+              0
+            ],
+            "fov": 50
+          }
+        },
+        "ease": "inout"
+      },
+      "cast": {
+        "kavi": {
+          "spot": "tablet",
+          "face": "front",
+          "expr": "surprised",
+          "hold": {
+            "type": "compass",
+            "arm": "R",
+            "pointDown": true
+          },
+          "do": [
+            {
+              "do": "look",
+              "at": "noticed",
+              "dur": 1.5,
+              "down": 0.35,
+              "yaw": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "set": "drowned_city",
+      "mood": "ocean",
+      "lines": [
+        "The compass in his hand",
+        "was no longer pointing toward the desert."
+      ],
+      "camera": {
+        "on": "kavi",
+        "shot": "medium",
+        "angle": "eye",
+        "from": "front-right",
+        "move": "push",
+        "amount": 0.06
+      },
+      "cast": {
+        "kavi": {
+          "spot": "tablet",
+          "face": "front",
+          "expr": "surprised",
+          "hold": {
+            "type": "compass",
+            "arm": "R",
+            "pointDown": true
+          }
+        }
+      },
+      "fx": [
+        {
+          "glint": "kavi",
+          "at": "compass",
+          "gain": 0.25
+        }
+      ]
+    },
+    {
+      "set": "abyss",
+      "mood": "deep",
+      "lines": [
+        "It was pointing down."
+      ],
+      "camera": {
+        "on": "kavi",
+        "shot": "wide",
+        "angle": "low",
+        "from": "front",
+        "move": "crane-down",
+        "amount": 0.12
+      },
+      "cast": {
+        "kavi": {
+          "spot": "center",
+          "face": "front",
+          "expr": "surprised",
+          "base": "float",
+          "hold": {
+            "type": "compass",
+            "arm": "R",
+            "pointDown": true
+          }
+        }
+      }
+    },
+    {
+      "set": "abyss",
+      "mood": "deep",
+      "lines": [
+        "Far beneath the ocean floor."
+      ],
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [
+              0,
+              1,
+              4
+            ],
+            "look": [
+              0,
+              -2,
+              -30
+            ],
+            "fov": 50
+          },
+          "to": {
+            "pos": [
+              0,
+              -2,
+              -2
+            ],
+            "look": [
+              0,
+              -2,
+              -40
+            ],
+            "fov": 50
+          }
+        },
+        "ease": "in"
+      }
+    },
+    {
+      "set": "abyss",
+      "mood": "deep",
+      "lines": [
+        "Toward something even older",
+        "than the lost civilisation."
+      ],
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [
+              0,
+              -1,
+              -4
+            ],
+            "look": [
+              0,
+              1,
+              -38
+            ],
+            "fov": 50
+          },
+          "to": {
+            "pos": [
+              0,
+              0,
+              -10
+            ],
+            "look": [
+              0,
+              3,
+              -40
+            ],
+            "fov": 50
+          }
+        },
+        "ease": "out"
+      }
+    },
+    {
+      "set": "abyss",
+      "mood": "deep",
+      "lines": [
+        "Something that had been sleeping",
+        "beneath the sea."
+      ],
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [
+              0,
+              1,
+              -12
+            ],
+            "look": [
+              0,
+              4,
+              -38
+            ],
+            "fov": 50
+          },
+          "to": {
+            "pos": [
+              0,
+              2,
+              -18
+            ],
+            "look": [
+              0,
+              4,
+              -40
+            ],
+            "fov": 50
+          }
+        },
+        "ease": "in"
+      }
+    },
+    {
+      "set": "abyss",
+      "mood": "deep",
+      "lines": [
+        "And then\u2026"
+      ],
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [
+              0,
+              3,
+              -20
+            ],
+            "look": [
+              0,
+              4,
+              -40
+            ],
+            "fov": 50
+          },
+          "to": {
+            "pos": [
+              0,
+              3,
+              -24
+            ],
+            "look": [
+              0,
+              4,
+              -41
+            ],
+            "fov": 50
+          }
+        },
+        "ease": "in"
+      },
+      "fx": [
+        {
+          "sfx": "night_hit",
+          "at": 0,
+          "gain": 0.4
+        }
+      ]
+    },
+    {
+      "set": "abyss",
+      "mood": "deep",
+      "lines": [
+        "It opened its eyes."
+      ],
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [
+              0,
+              4,
+              -25
+            ],
+            "look": [
+              0,
+              4,
+              -40
+            ],
+            "fov": 50
+          },
+          "to": {
+            "pos": [
+              0,
+              4,
+              -29
+            ],
+            "look": [
+              0,
+              4,
+              -41
+            ],
+            "fov": 50
+          }
+        },
+        "ease": "in"
+      },
+      "fx": [
+        {
+          "eyeGlow": {
+            "at": "opened",
+            "x": 0.5,
+            "y": 0.5
+          },
+          "at": "opened",
+          "gain": 0.5
+        }
+      ],
+      "out": {
+        "type": "fade",
+        "dur": 0.22
+      }
+    }
+  ]
+}
