@@ -1,6 +1,6 @@
 # Zyro Tales — I Had 10 Seconds to Save the Multiverse
 
-A 30-second cinematic Roblox-style Short built with the repository's existing Three.js/headless-Chrome renderer.
+A 26.50-second cinematic Roblox-style Short built with the repository's existing Three.js/headless-Chrome renderer.
 
 ## Deliverables
 
@@ -15,7 +15,7 @@ The narration is the user-supplied repository file:
 
 `Roblx-2026-12-10-12-27-TEN-SECONDS.-ONE-UNIVERSE.-I-had-to-decide-who-d.mp3`
 
-It is preserved unchanged as `audio/vo.mp3`. No synthetic narration was generated. `audio/vo_timed.wav` is a 90%-speed working copy with a short lead-in and silent loop tail, totaling 30.00 seconds.
+It is preserved unchanged as `audio/vo.mp3`. No synthetic narration was generated. `audio/vo_timed.wav` is a 90%-speed working copy with no added lead-in and a minimal silent tail, totaling 26.50 seconds. The cut ends on the final spoken word and loops into the opening.
 
 ## Project structure
 

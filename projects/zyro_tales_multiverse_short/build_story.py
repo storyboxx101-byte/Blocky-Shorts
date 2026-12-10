@@ -42,25 +42,28 @@ cast = {
 shots = [
     {
         "set": "multiverse_city", "mood": "disaster", "in": "cut",
-        "lines": ["*TEN SECONDS.*", "*ONE UNIVERSE.*", "I had to decide", "who *disappeared.*"],
+        "lines": [{"text": "*TEN SECONDS.*", "capStart": -1}, "*ONE UNIVERSE.*", "I had to decide", "who *disappeared.*"],
         "cast": {
             "zyro": {
                 "spot": "center", "face": "front", "expr": "nervous",
                 "do": [
                     {"do": "look", "at": 0, "dur": 1.1, "yaw": 0, "down": -0.28, "sfx": False},
-                    {"do": "tremble", "at": "ONE UNIVERSE.", "dur": .8, "sfx": False},
+                    {"do": "tremble", "at": 0, "dur": .55, "sfx": False},
+                    {"do": "point", "at": "I had to decide", "dur": .75, "dir": "forward", "sfx": False},
+                    {"do": "tremble", "at": "who disappeared.", "dur": .55, "sfx": False},
                 ],
             },
         },
         "camera": {
             "raw": {
-                "from": {"pos": [0, 7, 26], "look": [0, 12, -15], "fov": 55},
-                "to": {"pos": [0, 6, 22], "look": [0, 12, -15], "fov": 55},
+                "from": {"pos": [0, 6.0, 26], "look": [0, 12, -18], "fov": 57},
+                "to": {"pos": [0, 6.5, 22], "look": [0, 12, -18], "fov": 53},
             },
-            "move": "static",
+            "ease": "out",
+            "handheld": True,
         },
         "fx": [
-            {"countdown": {"from": 10, "rate": 1, "label": "MULTIVERSE COLLAPSE"}},
+            {"countdown": {"from": 10, "zeroAt": 23.23, "global": True, "label": "MULTIVERSE COLLAPSE"}},
             {"sfx": "whoosh_long", "at": 0, "gain": .28},
             {"shake": .10, "at": "ONE UNIVERSE.", "dur": .30, "gain": .55},
         ],
@@ -77,7 +80,7 @@ shots = [
             "move": "static",
         },
         "fx": [
-            {"countdown": {"from": 7, "rate": .5}},
+            {"countdown": {"from": 10, "zeroAt": 23.23, "global": True, "label": "MULTIVERSE COLLAPSE"}},
             {"sfx": "riser", "at": 0, "gain": .20},
         ],
     },
@@ -93,7 +96,7 @@ shots = [
             "move": "static",
         },
         "fx": [
-            {"countdown": {"from": 6, "rate": .5}},
+            {"countdown": {"from": 10, "zeroAt": 23.23, "global": True, "label": "MULTIVERSE COLLAPSE"}},
             {"sfx": "sparkle", "at": "riches.", "gain": .20},
         ],
     },
@@ -108,7 +111,7 @@ shots = [
         "extras": {"crowd": {"n": 6, "rows": 1, "center": [0, 0, 1.5], "yaw": 180, "spacing": 2.6, "expr": "smile"}},
         "camera": {"on": ["mom", "dad", "mara"], "shot": "full", "angle": "eye", "from": "front", "move": "push", "amount": .18},
         "fx": [
-            {"countdown": {"from": 5, "rate": .5}},
+            {"countdown": {"from": 10, "zeroAt": 23.23, "global": True, "label": "MULTIVERSE COLLAPSE"}},
             {"sfx": "day_chime", "at": 0, "gain": .14},
         ],
     },
@@ -127,7 +130,7 @@ shots = [
             "move": "static",
         },
         "fx": [
-            {"countdown": {"from": 4, "rate": .5}},
+            {"countdown": {"from": 10, "zeroAt": 23.23, "global": True, "label": "MULTIVERSE COLLAPSE"}},
             {"sfx": "whoosh_long", "at": 0, "gain": .16},
         ],
     },
@@ -140,7 +143,7 @@ shots = [
         },
         "camera": {"on": "zyro", "shot": "medium", "angle": "eye", "from": "front-right", "move": "push", "amount": .20, "whip": {"to": "friend", "at": "him.", "dur": .28, "shot": "medium"}},
         "fx": [
-            {"countdown": {"from": 3, "rate": .5}},
+            {"countdown": {"from": 10, "zeroAt": 23.23, "global": True, "label": "MULTIVERSE COLLAPSE"}},
             {"sparkle": "friend", "at": "him.", "gain": .28},
         ],
     },
@@ -153,7 +156,7 @@ shots = [
         },
         "camera": {"on": "zyro", "shot": "close", "angle": "eye", "from": "front-left", "move": "orbit-right", "amount": .12},
         "fx": [
-            {"countdown": {"from": 2, "rate": .25}},
+            {"countdown": {"from": 10, "zeroAt": 23.23, "global": True, "label": "MULTIVERSE COLLAPSE"}},
             {"glint": "zyro", "at": "Roblox friend.", "gain": .22},
         ],
     },
@@ -166,7 +169,7 @@ shots = [
         },
         "camera": {"on": "friend", "shot": "close", "angle": "eye", "from": "front-right", "move": "push", "amount": .16},
         "fx": [
-            {"countdown": {"from": 2, "rate": .25}},
+            {"countdown": {"from": 10, "zeroAt": 23.23, "global": True, "label": "MULTIVERSE COLLAPSE"}},
             {"sfx": "night_hit", "at": "vanished", "gain": .12},
         ],
     },
@@ -179,7 +182,7 @@ shots = [
         "props": [{"type": "selection_console", "at": [0, 0, 1], "yaw": 0}],
         "camera": {"raw": {"from": {"pos": [4, 4.2, 13], "look": [0, 2.7, 0], "fov": 50}, "to": {"pos": [3.2, 4.0, 11], "look": [0, 2.6, 0], "fov": 50}}, "move": "static"},
         "fx": [
-            {"countdown": {"from": 2, "rate": .25}},
+            {"countdown": {"from": 10, "zeroAt": 23.23, "global": True, "label": "MULTIVERSE COLLAPSE"}},
             {"sfx": "alert", "at": "warned me:", "gain": .24},
         ],
     },
@@ -197,7 +200,7 @@ shots = [
         "camera": {"raw": {"from": {"pos": [0, 4.4, 13], "look": [0, 2.4, -1], "fov": 52}, "to": {"pos": [0, 4.1, 11], "look": [0, 2.4, -1], "fov": 52}}, "move": "static"},
         "fx": [
             {"warning": {"dur": 3.2}},
-            {"countdown": {"from": 2, "rate": .5}},
+            {"countdown": {"from": 10, "zeroAt": 23.23, "global": True, "label": "MULTIVERSE COLLAPSE"}},
             {"shake": .08, "at": "disappear.", "dur": .32, "gain": .45},
         ],
     },
@@ -209,7 +212,7 @@ shots = [
         },
         "camera": {"on": "zyro", "shot": "close", "angle": "low", "from": "front", "move": "push", "amount": .14},
         "fx": [
-            {"countdown": {"from": 1, "rate": .5}},
+            {"countdown": {"from": 10, "zeroAt": 23.23, "global": True, "label": "MULTIVERSE COLLAPSE"}},
             {"punch": .10, "at": "couldn't choose.", "gain": .28},
         ],
     },
@@ -222,7 +225,7 @@ shots = [
         "props": [{"type": "selection_console", "at": [0, 0, 3.2], "yaw": 0, "scale": .72}],
         "camera": {"on": [0, 2.0, 3.2], "shot": "close", "angle": "eye", "from": "front-right", "move": "push", "amount": .10},
         "fx": [
-            {"countdown": {"from": 1, "rate": 1}, "at": "hit zero.-0.9"},
+            {"countdown": {"from": 10, "zeroAt": 23.23, "global": True, "label": "MULTIVERSE COLLAPSE"}},
             {"shake": .14, "at": "zero.", "dur": .40, "gain": .75},
             {"fade": "out", "at": "zero.+0.12", "dur": .35},
         ],
@@ -247,12 +250,12 @@ shots = [
         "camera": {"raw": {"from": {"pos": [0, 4.4, 13], "look": [0, 2.4, 0], "fov": 52}, "to": {"pos": [0, 4.1, 11], "look": [0, 2.4, 0], "fov": 52}}, "move": "static"},
         "fx": [
             {"resetFlash": {"dur": .42}, "at": "reset."},
-            {"countdown": {"from": 10, "value": 10, "label": "CYCLE RESTARTED"}},
+            {"countdown": {"from": 10, "value": 10, "label": "CYCLE RESTARTED"}, "at": "reset."},
             {"sfx": "impact", "at": "reset.+0.08", "gain": .45},
         ],
     },
     {
-        "set": "multiverse_city", "mood": "disaster", "in": "cut",
+        "set": "multiverse_city", "mood": "disaster", "in": "glitch", "matchEnd": True,
         "lines": ["*TEN SECONDS.*"],
         "cast": {
             "zyro": {
@@ -262,10 +265,10 @@ shots = [
         },
         "camera": {
             "raw": {
-                "from": {"pos": [0, 7, 26], "look": [0, 12, -15], "fov": 55},
-                "to": {"pos": [0, 7, 26], "look": [0, 12, -15], "fov": 55},
+                "from": {"pos": [0, 6.0, 26], "look": [0, 12, -18], "fov": 57},
+                "to": {"pos": [0, 6.0, 26], "look": [0, 12, -18], "fov": 57},
             },
-            "move": "static",
+            "handheld": True,
         },
         "fx": [
             {"countdown": {"from": 10, "value": 10, "label": "MULTIVERSE COLLAPSE"}},

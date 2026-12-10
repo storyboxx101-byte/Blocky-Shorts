@@ -1,35 +1,37 @@
 {
   "file": "output/zyro_tales_multiverse_short.mp4",
-  "duration_seconds": 30.0,
-  "frames": 900,
+  "duration_seconds": 26.5,
+  "frames": 795,
   "resolution": "1080x1920",
   "fps": 30,
   "video_codec": "h264",
   "audio_codec": "aac",
-  "integrated_lufs": -14.07,
-  "true_peak_dbtp": -1.17,
+  "integrated_lufs": -13.97,
+  "true_peak_dbtp": -1.02,
   "audio_sync_lag_ms": 0.0,
   "scene_rms_db": [
-    -14.26,
-    -13.84,
-    -14.62,
+    -14.51,
     -13.9,
-    -12.73,
-    -18.98
+    -14.63,
+    -13.9,
+    -12.74,
+    -14.69
   ],
-  "scene_rms_spread_db": 6.25,
+  "scene_rms_spread_db": 1.95,
   "caption_highlight": "#ffd84d",
   "srt_cues": 31,
   "caption_emphasis_terms": "passed",
   "thumbnail": "1080x1920",
   "full_decode": "passed",
-  "loop_composition_rmse": 0.0643003,
+  "loop_composition_rmse": 0.0162008,
+  "countdown": "continuous 10-to-0 timeline; resets on the spoken reset cue",
+  "ending": "cuts on the final spoken TEN SECONDS with no silent tail",
   "narration": "user-supplied repository MP3; no synthetic voice",
   "music": "existing repository track, looped and dynamically scored",
-  "sfx_events": 50,
+  "sfx_events": 40,
   "remaining_limitations": [
     "Narration timing uses energy alignment because no timestamped transcript was supplied.",
-    "The supplied 24.16 s narration was slowed to 90% for a 30.00 s cinematic cut; the original file is preserved.",
-    "The loop is visually matched and the music bed is cross-looped, but player-specific loop behaviour may vary."
+    "The supplied 24.16 s narration was slowed to 90% for a 26.50 s cinematic cut; the original file is preserved.",
+    "The final composition matches the opening and the music bed is cross-looped, but player-specific loop behaviour may vary."
   ]
 }

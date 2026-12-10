@@ -104,7 +104,10 @@
       "mood": "disaster",
       "in": "cut",
       "lines": [
-        "*TEN SECONDS.*",
+        {
+          "text": "*TEN SECONDS.*",
+          "capStart": -1
+        },
         "*ONE UNIVERSE.*",
         "I had to decide",
         "who *disappeared.*"
@@ -125,8 +128,21 @@
             },
             {
               "do": "tremble",
-              "at": "ONE UNIVERSE.",
-              "dur": 0.8,
+              "at": 0,
+              "dur": 0.55,
+              "sfx": false
+            },
+            {
+              "do": "point",
+              "at": "I had to decide",
+              "dur": 0.75,
+              "dir": "forward",
+              "sfx": false
+            },
+            {
+              "do": "tremble",
+              "at": "who disappeared.",
+              "dur": 0.55,
               "sfx": false
             }
           ]
@@ -137,37 +153,39 @@
           "from": {
             "pos": [
               0,
-              7,
+              6.0,
               26
             ],
             "look": [
               0,
               12,
-              -15
+              -18
             ],
-            "fov": 55
+            "fov": 57
           },
           "to": {
             "pos": [
               0,
-              6,
+              6.5,
               22
             ],
             "look": [
               0,
               12,
-              -15
+              -18
             ],
-            "fov": 55
+            "fov": 53
           }
         },
-        "move": "static"
+        "ease": "out",
+        "handheld": true
       },
       "fx": [
         {
           "countdown": {
             "from": 10,
-            "rate": 1,
+            "zeroAt": 23.23,
+            "global": true,
             "label": "MULTIVERSE COLLAPSE"
           }
         },
@@ -227,8 +245,10 @@
       "fx": [
         {
           "countdown": {
-            "from": 7,
-            "rate": 0.5
+            "from": 10,
+            "zeroAt": 23.23,
+            "global": true,
+            "label": "MULTIVERSE COLLAPSE"
           }
         },
         {
@@ -281,8 +301,10 @@
       "fx": [
         {
           "countdown": {
-            "from": 6,
-            "rate": 0.5
+            "from": 10,
+            "zeroAt": 23.23,
+            "global": true,
+            "label": "MULTIVERSE COLLAPSE"
           }
         },
         {
@@ -382,8 +404,10 @@
       "fx": [
         {
           "countdown": {
-            "from": 5,
-            "rate": 0.5
+            "from": 10,
+            "zeroAt": 23.23,
+            "global": true,
+            "label": "MULTIVERSE COLLAPSE"
           }
         },
         {
@@ -447,8 +471,10 @@
       "fx": [
         {
           "countdown": {
-            "from": 4,
-            "rate": 0.5
+            "from": 10,
+            "zeroAt": 23.23,
+            "global": true,
+            "label": "MULTIVERSE COLLAPSE"
           }
         },
         {
@@ -517,8 +543,10 @@
       "fx": [
         {
           "countdown": {
-            "from": 3,
-            "rate": 0.5
+            "from": 10,
+            "zeroAt": 23.23,
+            "global": true,
+            "label": "MULTIVERSE COLLAPSE"
           }
         },
         {
@@ -573,8 +601,10 @@
       "fx": [
         {
           "countdown": {
-            "from": 2,
-            "rate": 0.25
+            "from": 10,
+            "zeroAt": 23.23,
+            "global": true,
+            "label": "MULTIVERSE COLLAPSE"
           }
         },
         {
@@ -634,8 +664,10 @@
       "fx": [
         {
           "countdown": {
-            "from": 2,
-            "rate": 0.25
+            "from": 10,
+            "zeroAt": 23.23,
+            "global": true,
+            "label": "MULTIVERSE COLLAPSE"
           }
         },
         {
@@ -714,8 +746,10 @@
       "fx": [
         {
           "countdown": {
-            "from": 2,
-            "rate": 0.25
+            "from": 10,
+            "zeroAt": 23.23,
+            "global": true,
+            "label": "MULTIVERSE COLLAPSE"
           }
         },
         {
@@ -821,8 +855,10 @@
         },
         {
           "countdown": {
-            "from": 2,
-            "rate": 0.5
+            "from": 10,
+            "zeroAt": 23.23,
+            "global": true,
+            "label": "MULTIVERSE COLLAPSE"
           }
         },
         {
@@ -877,8 +913,10 @@
       "fx": [
         {
           "countdown": {
-            "from": 1,
-            "rate": 0.5
+            "from": 10,
+            "zeroAt": 23.23,
+            "global": true,
+            "label": "MULTIVERSE COLLAPSE"
           }
         },
         {
@@ -938,10 +976,11 @@
       "fx": [
         {
           "countdown": {
-            "from": 1,
-            "rate": 1
-          },
-          "at": "hit zero.-0.9"
+            "from": 10,
+            "zeroAt": 23.23,
+            "global": true,
+            "label": "MULTIVERSE COLLAPSE"
+          }
         },
         {
           "shake": 0.14,
@@ -1054,7 +1093,8 @@
             "from": 10,
             "value": 10,
             "label": "CYCLE RESTARTED"
-          }
+          },
+          "at": "reset."
         },
         {
           "sfx": "impact",
@@ -1066,7 +1106,8 @@
     {
       "set": "multiverse_city",
       "mood": "disaster",
-      "in": "cut",
+      "in": "glitch",
+      "matchEnd": true,
       "lines": [
         "*TEN SECONDS.*"
       ],
@@ -1092,31 +1133,31 @@
           "from": {
             "pos": [
               0,
-              7,
+              6.0,
               26
             ],
             "look": [
               0,
               12,
-              -15
+              -18
             ],
-            "fov": 55
+            "fov": 57
           },
           "to": {
             "pos": [
               0,
-              7,
+              6.0,
               26
             ],
             "look": [
               0,
               12,
-              -15
+              -18
             ],
-            "fov": 55
+            "fov": 57
           }
         },
-        "move": "static"
+        "handheld": true
       },
       "fx": [
         {

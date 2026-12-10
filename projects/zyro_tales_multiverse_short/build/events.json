@@ -12,291 +12,231 @@
   "why": "sfx"
  },
  {
-  "t": 1,
-  "sfx": "tick",
-  "gain": 0.16,
-  "why": "countdown"
- },
- {
-  "t": 1.047,
+  "t": 0.797,
   "sfx": "impact",
   "gain": 0.38500000000000006,
   "why": "shake"
  },
  {
-  "t": 2,
+  "t": 2.323,
   "sfx": "tick",
   "gain": 0.16,
   "why": "countdown"
  },
  {
-  "t": 3,
-  "sfx": "tick",
-  "gain": 0.16,
-  "why": "countdown"
- },
- {
-  "t": 4,
-  "sfx": "tick",
-  "gain": 0.16,
-  "why": "countdown"
- },
- {
-  "t": 4.499,
+  "t": 4.249,
   "sfx": "whoosh",
   "gain": 0.8,
   "why": "transition"
  },
  {
-  "t": 4.499,
-  "sfx": "tick",
-  "gain": 0.16,
-  "why": "countdown"
- },
- {
-  "t": 4.499,
+  "t": 4.249,
   "sfx": "riser",
   "gain": 0.2,
   "why": "sfx"
  },
  {
-  "t": 6.03,
-  "sfx": "whoosh",
-  "gain": 0.8,
-  "why": "transition"
- },
- {
-  "t": 6.03,
+  "t": 4.646,
   "sfx": "tick",
   "gain": 0.16,
   "why": "countdown"
  },
  {
-  "t": 6.787,
+  "t": 5.78,
+  "sfx": "whoosh",
+  "gain": 0.8,
+  "why": "transition"
+ },
+ {
+  "t": 6.537,
   "sfx": "sparkle",
   "gain": 0.2,
   "why": "sfx"
  },
  {
-  "t": 7.527,
-  "sfx": "whoosh",
-  "gain": 0.8,
-  "why": "transition"
- },
- {
-  "t": 7.527,
+  "t": 6.969,
   "sfx": "tick",
   "gain": 0.16,
   "why": "countdown"
  },
  {
-  "t": 7.527,
+  "t": 7.277,
+  "sfx": "whoosh",
+  "gain": 0.8,
+  "why": "transition"
+ },
+ {
+  "t": 7.277,
   "sfx": "day_chime",
   "gain": 0.14,
   "why": "sfx"
  },
  {
-  "t": 9.527,
+  "t": 9.292,
   "sfx": "tick",
   "gain": 0.16,
   "why": "countdown"
  },
  {
-  "t": 9.98,
+  "t": 9.73,
   "sfx": "whoosh",
   "gain": 0.8,
   "why": "transition"
  },
  {
-  "t": 9.98,
-  "sfx": "tick",
-  "gain": 0.16,
-  "why": "countdown"
- },
- {
-  "t": 9.98,
+  "t": 9.73,
   "sfx": "whoosh_long",
   "gain": 0.16,
   "why": "sfx"
  },
  {
-  "t": 11.977,
+  "t": 11.615,
   "sfx": "tick",
   "gain": 0.16,
   "why": "countdown"
  },
  {
-  "t": 12.95,
+  "t": 12.7,
   "sfx": "sparkle",
   "gain": 0.22400000000000003,
   "why": "sparkle"
  },
  {
-  "t": 12.95,
+  "t": 12.7,
   "sfx": "whoosh",
   "gain": 1,
   "why": "whip"
  },
  {
-  "t": 13.199,
-  "sfx": "tick",
-  "gain": 0.16,
-  "why": "countdown"
- },
- {
-  "t": 13.707,
+  "t": 13.457,
   "sfx": "sparkle",
   "gain": 0.17600000000000002,
   "why": "glint"
  },
  {
-  "t": 14.481,
+  "t": 13.938,
   "sfx": "tick",
   "gain": 0.16,
   "why": "countdown"
  },
  {
-  "t": 15.23,
+  "t": 14.98,
   "sfx": "night_hit",
   "gain": 0.12,
   "why": "sfx"
  },
  {
-  "t": 17.08,
-  "sfx": "glitch",
-  "gain": 0.8,
-  "why": "transition"
- },
- {
-  "t": 17.08,
+  "t": 16.261,
   "sfx": "tick",
   "gain": 0.16,
   "why": "countdown"
  },
  {
-  "t": 17.982,
+  "t": 16.83,
+  "sfx": "glitch",
+  "gain": 0.8,
+  "why": "transition"
+ },
+ {
+  "t": 17.732,
   "sfx": "alert",
   "gain": 0.24,
   "why": "sfx"
  },
  {
-  "t": 18.646,
+  "t": 18.396,
   "sfx": "alert",
   "gain": 0.45,
   "why": "warning"
  },
  {
-  "t": 18.646,
+  "t": 18.584,
   "sfx": "tick",
   "gain": 0.16,
   "why": "countdown"
  },
  {
-  "t": 20.646,
-  "sfx": "tick",
-  "gain": 0.16,
-  "why": "countdown"
- },
- {
-  "t": 20.689,
+  "t": 20.439,
   "sfx": "impact",
   "gain": 0.25200000000000006,
   "why": "shake"
  },
  {
-  "t": 21.792,
-  "sfx": "glitch",
-  "gain": 0.8,
-  "why": "transition"
- },
- {
-  "t": 21.792,
+  "t": 20.907,
   "sfx": "tick",
   "gain": 0.16,
   "why": "countdown"
  },
  {
-  "t": 21.792,
+  "t": 21.542,
+  "sfx": "glitch",
+  "gain": 0.8,
+  "why": "transition"
+ },
+ {
+  "t": 21.542,
   "sfx": "swish",
   "gain": 0.196,
   "why": "punch"
  },
  {
-  "t": 22.294,
-  "sfx": "tick",
-  "gain": 0.16,
-  "why": "countdown"
- },
- {
-  "t": 23.194,
+  "t": 22.944,
   "sfx": "impact",
   "gain": 0.7350000000000001,
   "why": "shake"
  },
  {
-  "t": 23.294,
+  "t": 23.23,
   "sfx": "impact",
   "gain": 0.5,
   "why": "countdown"
  },
  {
-  "t": 23.85,
+  "t": 23.6,
   "sfx": "thud",
   "gain": 0.28,
   "why": "sfx"
  },
  {
-  "t": 25.192,
+  "t": 24.942,
   "sfx": "glitch",
   "gain": 0.8,
   "why": "transition"
  },
  {
-  "t": 25.192,
-  "sfx": "tick",
-  "gain": 0.16,
-  "why": "countdown"
- },
- {
-  "t": 25.662,
+  "t": 25.412,
   "sfx": "glitch",
   "gain": 0.55,
   "why": "resetFlash"
  },
  {
-  "t": 25.742,
+  "t": 25.412,
+  "sfx": "tick",
+  "gain": 0.2,
+  "why": "countdown"
+ },
+ {
+  "t": 25.492,
   "sfx": "impact",
   "gain": 0.45,
   "why": "sfx"
  },
  {
-  "t": 26.102,
+  "t": 25.852,
+  "sfx": "glitch",
+  "gain": 0.8,
+  "why": "transition"
+ },
+ {
+  "t": 25.852,
   "sfx": "tick",
-  "gain": 0.16,
+  "gain": 0.2,
   "why": "countdown"
  },
  {
-  "t": 26.102,
+  "t": 25.852,
   "sfx": "whoosh_long",
   "gain": 0.18,
   "why": "sfx"
- },
- {
-  "t": 27.102,
-  "sfx": "tick",
-  "gain": 0.16,
-  "why": "countdown"
- },
- {
-  "t": 28.102,
-  "sfx": "tick",
-  "gain": 0.16,
-  "why": "countdown"
- },
- {
-  "t": 29.102,
-  "sfx": "tick",
-  "gain": 0.16,
-  "why": "countdown"
  }
 ]

@@ -10,10 +10,10 @@ function panel(ctx, x, y, w, h, r, fill, stroke, lw = 4) {
 export function drawCountdown(ctx, W, H, t, t0, from = 10, o = {}) {
   const age = t - t0; if (age < 0) return;
   const rate = o.rate ?? 1;
-  const raw = Math.max(0, from - age * rate);
+  const raw = o.zeroAt != null ? Math.max(0, from * (1 - t / o.zeroAt)) : Math.max(0, from - age * rate);
   const value = o.value != null ? o.value : Math.ceil(raw - 1e-6);
   const frac = o.value != null ? 0 : raw - Math.floor(raw);
-  const pulse = o.value != null ? 1 : 1 + .055 * Math.exp(-frac * 9);
+  const pulse = o.value != null ? 1.055 : 1 + .055 * Math.exp(-frac * 9);
   const w = Math.min(W * .42, 390), h = 150, x = W / 2 - w / 2, y = H * .105;
   ctx.save();
   ctx.shadowColor = value <= 3 ? 'rgba(255,45,75,.65)' : 'rgba(255,75,95,.4)'; ctx.shadowBlur = 28;
@@ -24,6 +24,10 @@ export function drawCountdown(ctx, W, H, t, t0, from = 10, o = {}) {
   ctx.font = `900 ${Math.round(W * .072)}px ${FONT}`; ctx.lineWidth = 10; ctx.strokeStyle = '#2a0610'; ctx.strokeText(`00:${String(value).padStart(2, '0')}`, 0, 0);
   ctx.fillStyle = value <= 3 ? '#ff3b5c' : '#ff667f'; ctx.fillText(`00:${String(value).padStart(2, '0')}`, 0, 0);
   ctx.restore();
+  // A continuously draining track makes the timer legible even during slow-motion beats.
+  const progress = o.value != null ? 1 : clamp(raw / Math.max(1, from), 0, 1);
+  panel(ctx, x + 24, y + h - 20, w - 48, 6, 3, 'rgba(255,255,255,.12)', 'rgba(255,255,255,.06)', 1);
+  if (progress > 0) panel(ctx, x + 24, y + h - 20, (w - 48) * progress, 6, 3, value <= 3 ? '#ff3b5c' : '#ff667f', value <= 3 ? '#ff3b5c' : '#ff667f', 1);
 }
 
 export function drawWarning(ctx, W, H, t, t0, dur = 3, o = {}) {

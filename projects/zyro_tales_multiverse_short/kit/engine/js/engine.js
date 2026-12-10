@@ -69,7 +69,7 @@ SHOTS.forEach((s, si) => {
 const DURATION = SHOTS[SHOTS.length - 1].end;
 const FRAMES = Math.round(DURATION * FPS);
 // caption windows: from line start (or shot start for a shot's first line) to the next line / shot end
-SHOTS.forEach(s => s.lines_.forEach((l, k) => { l.capStart = l.start; l.capEnd = k < s.lines_.length - 1 ? s.lines_[k + 1].start : s.end; }));
+SHOTS.forEach(s => s.lines_.forEach((l, k) => { l.capStart = l.capStart ?? l.start; l.capEnd = k < s.lines_.length - 1 ? s.lines_[k + 1].start : s.end; }));
 
 // time reference resolver (relative to a shot)
 function T(ref, shot, def) {
@@ -422,24 +422,25 @@ let lastShot = null;
 const bulbs = new Map();
 function stageFrame(t) {
   const sh = SHOTS.find(s => t >= s.start && t < s.end) || SHOTS[SHOTS.length - 1];
+  const vt = sh.matchEnd ? t - sh.end + 1 / FPS : t;
   if (lastShot !== sh) {
     for (const s of SHOTS) { s.set.group.visible = false; s.props.forEach(p => p.pr.obj.visible = false); }
     for (const c of Object.values(CAST)) c.root.visible = false; for (const c of NPCS) c.root.visible = false;
     for (const b of bulbs.values()) b.obj.visible = false; for (const p of HELD) p.obj.visible = false;
     sh.set.group.visible = true; lastShot = sh;
   }
-  for (const A of Object.values(sh.actors)) { evalActor(A, t, sh); A.nowT = t; }
+  for (const A of Object.values(sh.actors)) { evalActor(A, vt, sh); A.nowT = vt; }
   // NPCs: hide all then show the ones in use (walkers + crowd)
   for (const c of NPCS) c.root.visible = false;
-  if (sh.walkers) evalWalkers(sh.walkers, t, sh.set, sh.crowd ? sh.crowd.members.length : 0);
-  if (sh.crowd) evalCrowd(sh.crowd, t);
-  for (const p of sh.props) { let pos = p.pos.clone(); if (p.mv) { const k = E.inout(inv(p.mv.t0, p.mv.t0 + p.mv.dur, t)); pos.lerp(p.mv.to, k); } p.pr.obj.position.copy(pos); p.pr.obj.rotation.y = deg(p.yaw); p.pr.obj.visible = true; p.pr.update?.(t); }
-  sh.set.update?.(t);
-  for (const A of Object.values(sh.actors)) A.held?.update?.(t);
+  if (sh.walkers) evalWalkers(sh.walkers, vt, sh.set, sh.crowd ? sh.crowd.members.length : 0);
+  if (sh.crowd) evalCrowd(sh.crowd, vt);
+  for (const p of sh.props) { let pos = p.pos.clone(); if (p.mv) { const k = E.inout(inv(p.mv.t0, p.mv.t0 + p.mv.dur, vt)); pos.lerp(p.mv.to, k); } p.pr.obj.position.copy(pos); p.pr.obj.rotation.y = deg(p.yaw); p.pr.obj.visible = true; p.pr.update?.(vt); }
+  sh.set.update?.(vt);
+  for (const A of Object.values(sh.actors)) A.held?.update?.(vt);
   // 3D bulbs
   for (const f of sh.fx) if (f.bulb) { const key = sh.si + ':' + f.bulb + ':' + f._t; if (!bulbs.has(key)) { const b = makeProp('bulb'); scene.add(b.obj); bulbs.set(key, b); } const b = bulbs.get(key); const A = sh.actors[f.bulb]; if (!A) { warn(`bulb target ${f.bulb} missing`); continue; } const on = t >= f._t; b.obj.visible = on; if (on) { const hp = A.c.neck.localToWorld(V(0, 2.1, 0)); const k = inv(f._t, f._t + .45, t); b.obj.position.copy(hp); b.obj.position.y += .25 * Math.sin((t - f._t) * 9) * (1 - inv(f._t, f._t + .6, t)); b.obj.scale.setScalar(Math.max(.001, E.elastic(k) * .72)); b.obj.rotation.z = .25 * Math.sin((t - f._t) * 14) * (1 - inv(f._t, f._t + .6, t)); } }
   setMood(moodAt(sh, t), sh.set);
-  const F = cameraFor(sh, t);
+  const F = cameraFor(sh, vt);
   scene.updateMatrixWorld(true);
   return { sh, F };
 }
@@ -483,7 +484,7 @@ function frame(i) {
   }
   for (const f of sh.fx) if (f.stamp != null) OV.drawStamp(ctx, W2, H2, t, f._t, typeof f.stamp === 'string' ? { text: f.stamp } : f.stamp);
   for (const f of sh.fx) if (f.sign != null) { const o = typeof f.sign === 'string' ? { text: f.sign } : f.sign; const until = f.until != null ? T(f.until, sh) : 1e9; if (t < until) OV.drawSign(ctx, W2, H2, t, f.instant ? f._t - 1 : f._t, o); }
-  for (const f of sh.fx) if (f.countdown) MV.drawCountdown(ctx, W2, H2, t, f._t, f.countdown.from ?? 10, f.countdown);
+  for (const f of sh.fx) if (f.countdown) MV.drawCountdown(ctx, W2, H2, t, f.countdown.global ? 0 : f._t, f.countdown.from ?? 10, f.countdown);
   for (const f of sh.fx) if (f.warning) MV.drawWarning(ctx, W2, H2, t, f._t, f.warning.dur ?? 3, f.warning);
   for (const f of sh.fx) if (f.resetFlash) MV.drawResetFlash(ctx, W2, H2, t, f._t, f.resetFlash.dur ?? .35);
   // captions
@@ -514,7 +515,13 @@ function events() {
       if (f.sign != null && !f.instant) pick(f, 'pop'); if (f.stamp != null) pick(f, 'stamp'); if (f.bulb) pick(f, 'ding'); if (f.sparkle || f.glint) pick(f, 'sparkle', .8);
       if (f.icon) pick(f, { zzz: 'snore', exclaim: 'alert', question: 'boop', heart: 'pop_small', anger: 'grr' }[f.icon] || 'pop_small', .8);
       if (f.say != null) pick(f, 'blip', .5); if (f.title) pick(f, (f.style || f.title.style) === 'banner' ? 'pop' : 'whoosh', .8);
-      if (f.countdown) { const from = f.countdown.from ?? 10, rate = f.countdown.rate ?? 1; const until = f.countdown.until ? T(f.countdown.until, sh) : sh.end; for (let v = from; v >= 0; v--) { const tt = f._t + (from - v) / Math.max(.01, rate); if (tt <= until + .001) add(tt, v === 0 ? 'impact' : 'tick', v === 0 ? .5 : .16, 'countdown'); } }
+      if (f.countdown) {
+        const from = f.countdown.from ?? 10, rate = f.countdown.rate ?? 1;
+        if (f.countdown.global && sh.si !== 0) continue;
+        const until = f.countdown.global ? (f.countdown.zeroAt ?? DURATION) : (f.countdown.until ? T(f.countdown.until, sh) : sh.end);
+        if (f.countdown.value != null) { if (f._t <= until + .001) add(f._t, 'tick', .2, 'countdown'); continue; }
+        for (let v = from; v >= 0; v--) { const tt = f.countdown.zeroAt != null ? f.countdown.zeroAt * (1 - v / from) : f._t + (from - v) / Math.max(.01, rate); if (tt <= until + .001) add(tt, v === 0 ? 'impact' : 'tick', v === 0 ? .5 : .16, 'countdown'); }
+      }
       if (f.warning) pick(f, 'alert', .45);
       if (f.resetFlash) pick(f, 'glitch', .55);
       if (f.flash) pick(f, 'flash'); if (f.sfx && !['mood', 'flicker', 'punch', 'shake', 'sign', 'stamp', 'bulb', 'sparkle', 'glint', 'icon', 'say', 'title', 'flash', 'countdown', 'warning', 'resetFlash'].some(k => f[k] != null)) add(f._t, f.sfx, f.gain ?? 1, 'sfx');

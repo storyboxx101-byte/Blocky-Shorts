@@ -1,7 +1,7 @@
 {
  "fps": 30,
- "frames": 900,
- "duration": 30,
+ "frames": 795,
+ "duration": 26.5,
  "width": 1080,
  "height": 1920,
  "renderWidth": 270,
@@ -11,7 +11,7 @@
   {
    "i": 0,
    "start": 0,
-   "end": 4.499,
+   "end": 4.249,
    "set": "multiverse_city",
    "lines": [
     "*TEN SECONDS.*",
@@ -22,8 +22,8 @@
   },
   {
    "i": 1,
-   "start": 4.499,
-   "end": 6.03,
+   "start": 4.249,
+   "end": 5.78,
    "set": "multiverse_city",
    "lines": [
     "*Three worlds.*",
@@ -32,8 +32,8 @@
   },
   {
    "i": 2,
-   "start": 6.03,
-   "end": 7.527,
+   "start": 5.78,
+   "end": 7.277,
    "set": "golden_city",
    "lines": [
     "One was full",
@@ -42,8 +42,8 @@
   },
   {
    "i": 3,
-   "start": 7.527,
-   "end": 9.98,
+   "start": 7.277,
+   "end": 9.73,
    "set": "friends_world",
    "lines": [
     "Another held",
@@ -52,8 +52,8 @@
   },
   {
    "i": 4,
-   "start": 9.98,
-   "end": 11.977,
+   "start": 9.73,
+   "end": 11.727,
    "set": "forgotten_world",
    "lines": [
     "But the last one",
@@ -62,8 +62,8 @@
   },
   {
    "i": 5,
-   "start": 11.977,
-   "end": 13.199,
+   "start": 11.727,
+   "end": 12.949,
    "set": "forgotten_world",
    "lines": [
     "Until I saw",
@@ -72,8 +72,8 @@
   },
   {
    "i": 6,
-   "start": 13.199,
-   "end": 14.481,
+   "start": 12.949,
+   "end": 14.231,
    "set": "forgotten_world",
    "lines": [
     "*My first*",
@@ -82,8 +82,8 @@
   },
   {
    "i": 7,
-   "start": 14.481,
-   "end": 17.08,
+   "start": 14.231,
+   "end": 16.83,
    "set": "forgotten_world",
    "lines": [
     "The one who",
@@ -92,8 +92,8 @@
   },
   {
    "i": 8,
-   "start": 17.08,
-   "end": 18.646,
+   "start": 16.83,
+   "end": 18.396,
    "set": "system_void",
    "lines": [
     "Then the system",
@@ -102,8 +102,8 @@
   },
   {
    "i": 9,
-   "start": 18.646,
-   "end": 21.792,
+   "start": 18.396,
+   "end": 21.542,
    "set": "system_void",
    "lines": [
     "'Save this world,",
@@ -113,8 +113,8 @@
   },
   {
    "i": 10,
-   "start": 21.792,
-   "end": 22.5,
+   "start": 21.542,
+   "end": 22.25,
    "set": "multiverse_city",
    "lines": [
     "I *couldn't choose.*"
@@ -122,8 +122,8 @@
   },
   {
    "i": 11,
-   "start": 22.5,
-   "end": 23.85,
+   "start": 22.25,
+   "end": 23.6,
    "set": "multiverse_city",
    "lines": [
     "The countdown",
@@ -132,8 +132,8 @@
   },
   {
    "i": 12,
-   "start": 23.85,
-   "end": 25.192,
+   "start": 23.6,
+   "end": 24.942,
    "set": "void",
    "lines": [
     "But instead",
@@ -142,8 +142,8 @@
   },
   {
    "i": 13,
-   "start": 25.192,
-   "end": 26.102,
+   "start": 24.942,
+   "end": 25.852,
    "set": "system_void",
    "lines": [
     "The screen",
@@ -152,8 +152,8 @@
   },
   {
    "i": 14,
-   "start": 26.102,
-   "end": 30,
+   "start": 25.852,
+   "end": 26.5,
    "set": "multiverse_city",
    "lines": [
     "*TEN SECONDS.*"
@@ -163,158 +163,158 @@
  "lines": [
   {
    "text": "*TEN SECONDS.*",
-   "start": 0.29,
-   "end": 1.047
+   "start": 0.04,
+   "end": 0.797
   },
   {
    "text": "*ONE UNIVERSE.*",
-   "start": 1.047,
-   "end": 2.037
+   "start": 0.797,
+   "end": 1.787
   },
   {
    "text": "I had to decide",
-   "start": 2.037,
-   "end": 3.259
+   "start": 1.787,
+   "end": 3.009
   },
   {
    "text": "who *disappeared.*",
-   "start": 3.259,
-   "end": 4.499
+   "start": 3.009,
+   "end": 4.249
   },
   {
    "text": "*Three worlds.*",
-   "start": 4.499,
-   "end": 5.04
+   "start": 4.249,
+   "end": 4.79
   },
   {
    "text": "One *survivor.*",
-   "start": 5.04,
-   "end": 6.03
+   "start": 4.79,
+   "end": 5.78
   },
   {
    "text": "One was full",
-   "start": 6.03,
-   "end": 6.787
+   "start": 5.78,
+   "end": 6.537
   },
   {
    "text": "of *riches.*",
-   "start": 6.787,
-   "end": 7.527
+   "start": 6.537,
+   "end": 7.277
   },
   {
    "text": "Another held",
-   "start": 7.527,
-   "end": 8.517
+   "start": 7.277,
+   "end": 8.267
   },
   {
    "text": "everyone I *loved.*",
-   "start": 8.517,
-   "end": 9.98
+   "start": 8.267,
+   "end": 9.73
   },
   {
    "text": "But the last one",
-   "start": 9.98,
-   "end": 10.987
+   "start": 9.73,
+   "end": 10.737
   },
   {
    "text": "looked *empty.*",
-   "start": 10.987,
-   "end": 11.977
+   "start": 10.737,
+   "end": 11.727
   },
   {
    "text": "Until I saw",
-   "start": 11.977,
-   "end": 12.95
+   "start": 11.727,
+   "end": 12.7
   },
   {
    "text": "*him.*",
-   "start": 12.95,
-   "end": 13.199
+   "start": 12.7,
+   "end": 12.949
   },
   {
    "text": "*My first*",
-   "start": 13.199,
-   "end": 13.707
+   "start": 12.949,
+   "end": 13.457
   },
   {
    "text": "*Roblox friend.*",
-   "start": 13.707,
-   "end": 14.481
+   "start": 13.457,
+   "end": 14.231
   },
   {
    "text": "The one who",
-   "start": 14.481,
-   "end": 15.23
+   "start": 14.231,
+   "end": 14.98
   },
   {
    "text": "*vanished* years ago.",
-   "start": 15.23,
-   "end": 16.71
+   "start": 14.98,
+   "end": 16.46
   },
   {
    "text": "Then the system",
-   "start": 17.08,
-   "end": 17.982
+   "start": 16.83,
+   "end": 17.732
   },
   {
    "text": "*warned me:*",
-   "start": 17.982,
-   "end": 18.646
+   "start": 17.732,
+   "end": 18.396
   },
   {
    "text": "'Save this world,",
-   "start": 18.646,
-   "end": 19.347
+   "start": 18.396,
+   "end": 19.097
   },
   {
    "text": "and everyone you love",
-   "start": 19.347,
-   "end": 20.689
+   "start": 19.097,
+   "end": 20.439
   },
   {
    "text": "will *disappear.*'",
-   "start": 20.689,
-   "end": 21.792
+   "start": 20.439,
+   "end": 21.542
   },
   {
    "text": "I *couldn't choose.*",
-   "start": 21.792,
-   "end": 22.5
+   "start": 21.542,
+   "end": 22.25
   },
   {
    "text": "The countdown",
-   "start": 22.5,
-   "end": 23.194
+   "start": 22.25,
+   "end": 22.944
   },
   {
    "text": "hit *zero.*",
-   "start": 23.194,
-   "end": 23.85
+   "start": 22.944,
+   "end": 23.6
   },
   {
    "text": "But instead",
-   "start": 23.85,
-   "end": 24.528
+   "start": 23.6,
+   "end": 24.278
   },
   {
    "text": "of *ending…*",
-   "start": 24.528,
-   "end": 25.192
+   "start": 24.278,
+   "end": 24.942
   },
   {
    "text": "The screen",
-   "start": 25.192,
-   "end": 25.662
+   "start": 24.942,
+   "end": 25.412
   },
   {
    "text": "*reset.*",
-   "start": 25.662,
-   "end": 26.102
+   "start": 25.412,
+   "end": 25.852
   },
   {
    "text": "*TEN SECONDS.*",
-   "start": 26.102,
-   "end": 26.78
+   "start": 25.852,
+   "end": 26.496
   }
  ],
  "warnings": [],

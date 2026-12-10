@@ -93,40 +93,57 @@ export const MULTIVERSE_SETS = {
   multiverse_city(opts = {}) {
     const g = new THREE.Group(); const r = rng(212);
     const ground = mesh(new THREE.PlaneGeometry(260, 260), M('#07101b', { metalness: .45, roughness: .32 }), false, true); ground.rotation.x = -Math.PI / 2; ground.position.y = -.15; g.add(ground);
-    // Layered skyline.
-    for (let i = 0; i < 26; i++) {
-      const side = i % 2 ? -1 : 1; const x = side * (10 + r() * 42), z = -12 - r() * 62; const w = 4 + r() * 6, d = 4 + r() * 6, h = 12 + r() * 30;
-      tower(g, x, z, w, d, h, i % 3 ? '#142b43' : '#2b2140', i % 4 ? '#67d9ff' : '#ffb65c', i + 11);
+    // A centred luminous boulevard gives the opening a strong vanishing point.
+    box(9, .08, 110, M('#0c1c2b', { metalness: .55, roughness: .28 }), 0, -.08, -35, g);
+    for (const x of [-4.4, 4.4]) addGlowStrip(g, .07, .035, 105, '#48d9ff', x, .01, -35, 2.0);
+    for (let z = 4; z > -85; z -= 8) box(8.6, .025, .05, M('#18384b', { emissive: '#12384b', emissiveIntensity: .45 }), 0, .01, z, g);
+    // Deliberately mirrored skyline: every hero tower has an identical twin.
+    const pairs = [
+      [11.5, -7, 6.0, 7.0, 34], [17.5, -18, 5.5, 6.0, 27], [24, -29, 7.0, 8.0, 38],
+      [31, -41, 6.0, 7.0, 30], [13.5, -44, 5.0, 6.0, 22], [29, -10, 5.0, 6.0, 19],
+      [37, -24, 7.5, 8.0, 33], [42, -52, 6.5, 7.5, 27],
+    ];
+    pairs.forEach(([x, z, w, d, h], i) => {
+      for (const side of [-1, 1]) tower(g, side * x, z, w, d, h, i % 3 ? '#142b43' : '#2b2140', i % 4 ? '#67d9ff' : '#ffb65c', i + 11);
+    });
+    // Parallel elevated rails replace the old horizontal bars that crossed the portals.
+    for (const x of [-6.4, 6.4]) {
+      box(3.0, .42, 92, M('#182838', { metalness: .65, roughness: .3 }), x, 6.2, -38, g);
+      addGlowStrip(g, .10, .06, 92, '#48d9ff', x + (x < 0 ? 1.35 : -1.35), 6.48, -38, 2.1);
+      for (let z = 2; z > -82; z -= 12) box(.35, 6.0, .35, M('#334b5e', { metalness: .6 }), x, 3.0, z, g);
     }
-    // Elevated roads and light rails.
-    for (const y of [5.5, 10.5]) { box(120, .45, 3.2, M('#182838', { metalness: .65, roughness: .3 }), 0, y, -18, g); addGlowStrip(g, 120, .06, .12, '#48d9ff', 0, y + .28, -16.5, 2.1); }
-    for (let x = -50; x <= 50; x += 12) { box(.35, 3.2, .35, M('#334b5e', { metalness: .6 }), x, 2.7, -18, g); }
-    // Foreground hero platform.
+    // Foreground hero platform and symmetrical framing lights.
     cyl(5.2, 5.8, .5, M('#172635', { metalness: .7, roughness: .28 }), 0, .05, 8, g, 48);
     const platformRing = mesh(new THREE.TorusGeometry(4.7, .07, 8, 64), glow('#ff3b55', 2.0)); platformRing.rotation.x = Math.PI / 2; platformRing.position.set(0, .34, 8); g.add(platformRing);
-    // Three universes overhead.
+    for (const x of [-5.6, 5.6]) { box(.16, 3.8, .16, glow('#ff3b55', 1.8), x, 1.9, 9.5, g); sph(.24, glow('#ff6b7f', 2.4), x, 3.9, 9.5, g, 10); }
+    // Three universes overhead, perfectly balanced around the central portal.
     const portals = [
-      portal(g, -15, 22, -31, 7.2, '#ffb347', 31),
-      portal(g, 0, 27, -39, 8.3, '#4bd7ff', 32),
-      portal(g, 15, 22, -31, 7.2, '#7be36c', 33),
+      portal(g, -14, 22, -32, 6.8, '#ffb347', 31),
+      portal(g, 0, 27, -41, 8.0, '#4bd7ff', 32),
+      portal(g, 14, 22, -32, 6.8, '#7be36c', 33),
     ];
-    energyLink(g, new THREE.Vector3(-15, 22, -31), new THREE.Vector3(0, 27, -39), '#ff4d6d');
-    energyLink(g, new THREE.Vector3(0, 27, -39), new THREE.Vector3(15, 22, -31), '#ff4d6d');
-    energyLink(g, new THREE.Vector3(-15, 22, -31), new THREE.Vector3(15, 22, -31), '#ff4d6d');
-    // Cracks in the sky.
-    const crackPts = []; for (let i = 0; i < 18; i++) { const x = -38 + r() * 76, y = 30 + r() * 28; crackPts.push(x, y, -58, x + (r() - .5) * 12, y + (r() - .5) * 10, -58); }
+    energyLink(g, new THREE.Vector3(-14, 22, -32), new THREE.Vector3(0, 27, -41), '#ff4d6d');
+    energyLink(g, new THREE.Vector3(0, 27, -41), new THREE.Vector3(14, 22, -32), '#ff4d6d');
+    energyLink(g, new THREE.Vector3(-14, 22, -32), new THREE.Vector3(14, 22, -32), '#ff4d6d');
+    const beamMat = new THREE.MeshBasicMaterial({ color: '#67ddff', transparent: true, opacity: .10, blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.DoubleSide });
+    const beam = mesh(new THREE.CylinderGeometry(.18, 1.1, 31, 16, 1, true), beamMat); beam.position.set(0, 15.5, -30); g.add(beam);
+    // Mirrored fracture lines and debris keep the centre corridor clear.
+    const crackPts = [];
+    for (let i = 0; i < 9; i++) { const x = 7 + r() * 31, y = 30 + r() * 25, dx = (r() - .5) * 9, dy = (r() - .5) * 8; for (const side of [-1, 1]) crackPts.push(side * x, y, -58, side * (x + dx), y + dy, -58); }
     const cg = new THREE.BufferGeometry(); cg.setAttribute('position', new THREE.Float32BufferAttribute(crackPts, 3)); const cracks = new THREE.LineSegments(cg, new THREE.LineBasicMaterial({ color: '#ff3b6b', transparent: true, opacity: .75 })); g.add(cracks);
-    // Floating debris.
-    const debris = []; for (let i = 0; i < 24; i++) { const m = box(.4 + r() * 1.6, .25 + r() * .8, .4 + r() * 1.4, M(i % 3 ? '#334455' : '#5b3040', { metalness: .4, roughness: .6 }), (r() - .5) * 60, 8 + r() * 26, -12 - r() * 40, g); m.rotation.set(r() * 3, r() * 3, r() * 3); debris.push({ m, y: m.position.y, ph: r() * 6 }); }
+    const debris = [];
+    for (let i = 0; i < 12; i++) { const x = 9 + r() * 34, y = 8 + r() * 25, z = -12 - r() * 40, w = .4 + r() * 1.4, h = .25 + r() * .7, d = .4 + r() * 1.2, ph = r() * 6; for (const side of [-1, 1]) { const m = box(w, h, d, M(i % 3 ? '#334455' : '#5b3040', { metalness: .4, roughness: .6 }), side * x, y, z, g); m.rotation.set(r() * 3, r() * 3, r() * 3); debris.push({ m, y, ph }); } }
     const redLight = new THREE.PointLight('#ff2f55', 45, 70, 1.4); redLight.position.set(0, 18, -18); g.add(redLight);
     const blueLight = new THREE.PointLight('#39cfff', 34, 60, 1.4); blueLight.position.set(-16, 16, -20); g.add(blueLight);
+    const blueLight2 = new THREE.PointLight('#39cfff', 34, 60, 1.4); blueLight2.position.set(16, 16, -20); g.add(blueLight2);
     return {
       group: g, interior: false, spots: { center: { pos: [0, 0, 8] }, left: { pos: [-3.2, 0, 8] }, right: { pos: [3.2, 0, 8] }, overlook: { pos: [0, 0, 2] } },
       update(t) {
-        portals.forEach((p, i) => { p.userData.ring.rotation.z = t * (.12 + i * .03); p.userData.ring2.rotation.z = -t * .22; p.userData.particles.rotation.z = t * .08; p.userData.diskMat.opacity = .11 + .05 * Math.sin(t * 2.4 + i); });
-        debris.forEach(d => { d.m.position.y = d.y + Math.sin(t * .7 + d.ph) * .7; d.m.rotation.x += .0015; d.m.rotation.y += .002; });
-        cracks.material.opacity = .45 + .35 * Math.abs(Math.sin(t * 3.1));
-        redLight.intensity = 38 + 12 * Math.sin(t * 5.2);
+        portals.forEach((p, i) => { p.userData.ring.rotation.z = t * (.16 + i * .04); p.userData.ring2.rotation.z = -t * .28; p.userData.particles.rotation.z = t * .11; p.userData.diskMat.opacity = .11 + .05 * Math.sin(t * 2.8 + i); });
+        debris.forEach(d => { d.m.position.y = d.y + Math.sin(t * .9 + d.ph) * .8; d.m.rotation.x += .002; d.m.rotation.y += .0025; });
+        cracks.material.opacity = .45 + .35 * Math.abs(Math.sin(t * 3.4));
+        beamMat.opacity = .07 + .05 * Math.abs(Math.sin(t * 2.1));
+        redLight.intensity = 38 + 14 * Math.sin(t * 5.2);
       },
       setMood() {},
     };
