@@ -1,0 +1,613 @@
+{
+ "source": "energy",
+ "lines": [
+  {
+   "text": "*TEN SECONDS.*",
+   "start": 0.29,
+   "end": 1.047
+  },
+  {
+   "text": "*ONE UNIVERSE.*",
+   "start": 1.047,
+   "end": 2.037
+  },
+  {
+   "text": "I had to decide",
+   "start": 2.037,
+   "end": 3.259
+  },
+  {
+   "text": "who *disappeared.*",
+   "start": 3.259,
+   "end": 4.499
+  },
+  {
+   "text": "*Three worlds.*",
+   "start": 4.499,
+   "end": 5.04
+  },
+  {
+   "text": "One *survivor.*",
+   "start": 5.04,
+   "end": 6.03
+  },
+  {
+   "text": "One was full",
+   "start": 6.03,
+   "end": 6.787
+  },
+  {
+   "text": "of *riches.*",
+   "start": 6.787,
+   "end": 7.527
+  },
+  {
+   "text": "Another held",
+   "start": 7.527,
+   "end": 8.517
+  },
+  {
+   "text": "everyone I *loved.*",
+   "start": 8.517,
+   "end": 9.98
+  },
+  {
+   "text": "But the last one",
+   "start": 9.98,
+   "end": 10.987
+  },
+  {
+   "text": "looked *empty.*",
+   "start": 10.987,
+   "end": 11.977
+  },
+  {
+   "text": "Until I saw",
+   "start": 11.977,
+   "end": 12.95
+  },
+  {
+   "text": "*him.*",
+   "start": 12.95,
+   "end": 13.199
+  },
+  {
+   "text": "My first",
+   "start": 13.199,
+   "end": 13.707
+  },
+  {
+   "text": "*Roblox friend.*",
+   "start": 13.707,
+   "end": 14.481
+  },
+  {
+   "text": "The one who",
+   "start": 14.481,
+   "end": 15.23
+  },
+  {
+   "text": "*vanished* years ago.",
+   "start": 15.23,
+   "end": 16.71
+  },
+  {
+   "text": "Then the system",
+   "start": 17.08,
+   "end": 17.982
+  },
+  {
+   "text": "*warned me:*",
+   "start": 17.982,
+   "end": 18.646
+  },
+  {
+   "text": "'Save this world,",
+   "start": 18.646,
+   "end": 19.347
+  },
+  {
+   "text": "and everyone you love",
+   "start": 19.347,
+   "end": 20.689
+  },
+  {
+   "text": "will *disappear.*'",
+   "start": 20.689,
+   "end": 21.792
+  },
+  {
+   "text": "I *couldn't choose.*",
+   "start": 21.792,
+   "end": 22.5
+  },
+  {
+   "text": "The countdown",
+   "start": 22.5,
+   "end": 23.194
+  },
+  {
+   "text": "hit *zero.*",
+   "start": 23.194,
+   "end": 23.85
+  },
+  {
+   "text": "But instead",
+   "start": 23.85,
+   "end": 24.528
+  },
+  {
+   "text": "of *ending\u2026*",
+   "start": 24.528,
+   "end": 25.192
+  },
+  {
+   "text": "The screen",
+   "start": 25.192,
+   "end": 25.662
+  },
+  {
+   "text": "*reset.*",
+   "start": 25.662,
+   "end": 26.102
+  },
+  {
+   "text": "*TEN SECONDS.*",
+   "start": 26.102,
+   "end": 26.78
+  }
+ ],
+ "total": 30.0,
+ "words": [
+  {
+   "w": "TEN",
+   "start": 0.29,
+   "end": 0.54,
+   "line": 0
+  },
+  {
+   "w": "SECONDS.",
+   "start": 0.54,
+   "end": 1.047,
+   "line": 0
+  },
+  {
+   "w": "ONE",
+   "start": 1.047,
+   "end": 1.297,
+   "line": 1
+  },
+  {
+   "w": "UNIVERSE.",
+   "start": 1.297,
+   "end": 2.037,
+   "line": 1
+  },
+  {
+   "w": "I",
+   "start": 2.037,
+   "end": 2.27,
+   "line": 2
+  },
+  {
+   "w": "had",
+   "start": 2.27,
+   "end": 2.519,
+   "line": 2
+  },
+  {
+   "w": "to",
+   "start": 2.519,
+   "end": 2.76,
+   "line": 2
+  },
+  {
+   "w": "decide",
+   "start": 2.76,
+   "end": 3.259,
+   "line": 2
+  },
+  {
+   "w": "who",
+   "start": 3.259,
+   "end": 3.509,
+   "line": 3
+  },
+  {
+   "w": "disappeared.",
+   "start": 3.509,
+   "end": 4.499,
+   "line": 3
+  },
+  {
+   "w": "Three",
+   "start": 4.499,
+   "end": 4.765,
+   "line": 4
+  },
+  {
+   "w": "worlds.",
+   "start": 4.765,
+   "end": 5.04,
+   "line": 4
+  },
+  {
+   "w": "One",
+   "start": 5.04,
+   "end": 5.289,
+   "line": 5
+  },
+  {
+   "w": "survivor.",
+   "start": 5.289,
+   "end": 6.03,
+   "line": 5
+  },
+  {
+   "w": "One",
+   "start": 6.03,
+   "end": 6.279,
+   "line": 6
+  },
+  {
+   "w": "was",
+   "start": 6.279,
+   "end": 6.529,
+   "line": 6
+  },
+  {
+   "w": "full",
+   "start": 6.529,
+   "end": 6.787,
+   "line": 6
+  },
+  {
+   "w": "of",
+   "start": 6.787,
+   "end": 7.028,
+   "line": 7
+  },
+  {
+   "w": "riches.",
+   "start": 7.028,
+   "end": 7.527,
+   "line": 7
+  },
+  {
+   "w": "Another",
+   "start": 7.527,
+   "end": 8.259,
+   "line": 8
+  },
+  {
+   "w": "held",
+   "start": 8.259,
+   "end": 8.517,
+   "line": 8
+  },
+  {
+   "w": "everyone",
+   "start": 8.517,
+   "end": 9.257,
+   "line": 9
+  },
+  {
+   "w": "I",
+   "start": 9.257,
+   "end": 9.49,
+   "line": 9
+  },
+  {
+   "w": "loved.",
+   "start": 9.49,
+   "end": 9.98,
+   "line": 9
+  },
+  {
+   "w": "But",
+   "start": 9.98,
+   "end": 10.23,
+   "line": 10
+  },
+  {
+   "w": "the",
+   "start": 10.23,
+   "end": 10.48,
+   "line": 10
+  },
+  {
+   "w": "last",
+   "start": 10.48,
+   "end": 10.738,
+   "line": 10
+  },
+  {
+   "w": "one",
+   "start": 10.738,
+   "end": 10.987,
+   "line": 10
+  },
+  {
+   "w": "looked",
+   "start": 10.987,
+   "end": 11.486,
+   "line": 11
+  },
+  {
+   "w": "empty.",
+   "start": 11.486,
+   "end": 11.977,
+   "line": 11
+  },
+  {
+   "w": "Until",
+   "start": 11.977,
+   "end": 12.468,
+   "line": 12
+  },
+  {
+   "w": "I",
+   "start": 12.468,
+   "end": 12.7,
+   "line": 12
+  },
+  {
+   "w": "saw",
+   "start": 12.7,
+   "end": 12.95,
+   "line": 12
+  },
+  {
+   "w": "him.",
+   "start": 12.95,
+   "end": 13.199,
+   "line": 13
+  },
+  {
+   "w": "My",
+   "start": 13.199,
+   "end": 13.441,
+   "line": 14
+  },
+  {
+   "w": "first",
+   "start": 13.441,
+   "end": 13.707,
+   "line": 14
+  },
+  {
+   "w": "Roblox",
+   "start": 13.707,
+   "end": 14.206,
+   "line": 15
+  },
+  {
+   "w": "friend.",
+   "start": 14.206,
+   "end": 14.481,
+   "line": 15
+  },
+  {
+   "w": "The",
+   "start": 14.481,
+   "end": 14.73,
+   "line": 16
+  },
+  {
+   "w": "one",
+   "start": 14.73,
+   "end": 14.98,
+   "line": 16
+  },
+  {
+   "w": "who",
+   "start": 14.98,
+   "end": 15.23,
+   "line": 16
+  },
+  {
+   "w": "vanished",
+   "start": 15.23,
+   "end": 15.97,
+   "line": 17
+  },
+  {
+   "w": "years",
+   "start": 15.97,
+   "end": 16.236,
+   "line": 17
+  },
+  {
+   "w": "ago.",
+   "start": 16.236,
+   "end": 16.71,
+   "line": 17
+  },
+  {
+   "w": "Then",
+   "start": 17.08,
+   "end": 17.311,
+   "line": 18
+  },
+  {
+   "w": "the",
+   "start": 17.311,
+   "end": 17.535,
+   "line": 18
+  },
+  {
+   "w": "system",
+   "start": 17.535,
+   "end": 17.982,
+   "line": 18
+  },
+  {
+   "w": "warned",
+   "start": 17.982,
+   "end": 18.429,
+   "line": 19
+  },
+  {
+   "w": "me",
+   "start": 18.429,
+   "end": 18.646,
+   "line": 19
+  },
+  {
+   "w": "'Save",
+   "start": 18.646,
+   "end": 18.877,
+   "line": 20
+  },
+  {
+   "w": "this",
+   "start": 18.877,
+   "end": 19.108,
+   "line": 20
+  },
+  {
+   "w": "world,",
+   "start": 19.108,
+   "end": 19.347,
+   "line": 20
+  },
+  {
+   "w": "and",
+   "start": 19.347,
+   "end": 19.57,
+   "line": 21
+  },
+  {
+   "w": "everyone",
+   "start": 19.57,
+   "end": 20.234,
+   "line": 21
+  },
+  {
+   "w": "you",
+   "start": 20.234,
+   "end": 20.457,
+   "line": 21
+  },
+  {
+   "w": "love",
+   "start": 20.457,
+   "end": 20.689,
+   "line": 21
+  },
+  {
+   "w": "will",
+   "start": 20.689,
+   "end": 20.92,
+   "line": 22
+  },
+  {
+   "w": "disappear.",
+   "start": 20.92,
+   "end": 21.591,
+   "line": 22
+  },
+  {
+   "w": "'",
+   "start": 21.591,
+   "end": 21.792,
+   "line": 22
+  },
+  {
+   "w": "I",
+   "start": 21.792,
+   "end": 22.0,
+   "line": 23
+  },
+  {
+   "w": "couldn't",
+   "start": 22.0,
+   "end": 22.254,
+   "line": 23
+  },
+  {
+   "w": "choose.",
+   "start": 22.254,
+   "end": 22.5,
+   "line": 23
+  },
+  {
+   "w": "The",
+   "start": 22.5,
+   "end": 22.724,
+   "line": 24
+  },
+  {
+   "w": "countdown",
+   "start": 22.724,
+   "end": 23.194,
+   "line": 24
+  },
+  {
+   "w": "hit",
+   "start": 23.194,
+   "end": 23.418,
+   "line": 25
+  },
+  {
+   "w": "zero.",
+   "start": 23.418,
+   "end": 23.85,
+   "line": 25
+  },
+  {
+   "w": "But",
+   "start": 23.85,
+   "end": 24.074,
+   "line": 26
+  },
+  {
+   "w": "instead",
+   "start": 24.074,
+   "end": 24.528,
+   "line": 26
+  },
+  {
+   "w": "of",
+   "start": 24.528,
+   "end": 24.745,
+   "line": 27
+  },
+  {
+   "w": "ending\u2026",
+   "start": 24.745,
+   "end": 25.192,
+   "line": 27
+  },
+  {
+   "w": "The",
+   "start": 25.192,
+   "end": 25.415,
+   "line": 28
+  },
+  {
+   "w": "screen",
+   "start": 25.415,
+   "end": 25.662,
+   "line": 28
+  },
+  {
+   "w": "reset.",
+   "start": 25.662,
+   "end": 26.102,
+   "line": 29
+  },
+  {
+   "w": "TEN",
+   "start": 26.102,
+   "end": 26.325,
+   "line": 30
+  },
+  {
+   "w": "SECONDS.",
+   "start": 26.325,
+   "end": 26.78,
+   "line": 30
+  }
+ ]
+}

@@ -1,0 +1,302 @@
+[
+ {
+  "t": 0,
+  "sfx": "tick",
+  "gain": 0.16,
+  "why": "countdown"
+ },
+ {
+  "t": 0,
+  "sfx": "whoosh_long",
+  "gain": 0.28,
+  "why": "sfx"
+ },
+ {
+  "t": 1,
+  "sfx": "tick",
+  "gain": 0.16,
+  "why": "countdown"
+ },
+ {
+  "t": 1.047,
+  "sfx": "impact",
+  "gain": 0.38500000000000006,
+  "why": "shake"
+ },
+ {
+  "t": 2,
+  "sfx": "tick",
+  "gain": 0.16,
+  "why": "countdown"
+ },
+ {
+  "t": 3,
+  "sfx": "tick",
+  "gain": 0.16,
+  "why": "countdown"
+ },
+ {
+  "t": 4,
+  "sfx": "tick",
+  "gain": 0.16,
+  "why": "countdown"
+ },
+ {
+  "t": 4.499,
+  "sfx": "whoosh",
+  "gain": 0.8,
+  "why": "transition"
+ },
+ {
+  "t": 4.499,
+  "sfx": "tick",
+  "gain": 0.16,
+  "why": "countdown"
+ },
+ {
+  "t": 4.499,
+  "sfx": "riser",
+  "gain": 0.2,
+  "why": "sfx"
+ },
+ {
+  "t": 6.03,
+  "sfx": "whoosh",
+  "gain": 0.8,
+  "why": "transition"
+ },
+ {
+  "t": 6.03,
+  "sfx": "tick",
+  "gain": 0.16,
+  "why": "countdown"
+ },
+ {
+  "t": 6.787,
+  "sfx": "sparkle",
+  "gain": 0.2,
+  "why": "sfx"
+ },
+ {
+  "t": 7.527,
+  "sfx": "whoosh",
+  "gain": 0.8,
+  "why": "transition"
+ },
+ {
+  "t": 7.527,
+  "sfx": "tick",
+  "gain": 0.16,
+  "why": "countdown"
+ },
+ {
+  "t": 7.527,
+  "sfx": "day_chime",
+  "gain": 0.14,
+  "why": "sfx"
+ },
+ {
+  "t": 9.527,
+  "sfx": "tick",
+  "gain": 0.16,
+  "why": "countdown"
+ },
+ {
+  "t": 9.98,
+  "sfx": "whoosh",
+  "gain": 0.8,
+  "why": "transition"
+ },
+ {
+  "t": 9.98,
+  "sfx": "tick",
+  "gain": 0.16,
+  "why": "countdown"
+ },
+ {
+  "t": 9.98,
+  "sfx": "whoosh_long",
+  "gain": 0.16,
+  "why": "sfx"
+ },
+ {
+  "t": 11.977,
+  "sfx": "tick",
+  "gain": 0.16,
+  "why": "countdown"
+ },
+ {
+  "t": 12.95,
+  "sfx": "sparkle",
+  "gain": 0.22400000000000003,
+  "why": "sparkle"
+ },
+ {
+  "t": 12.95,
+  "sfx": "whoosh",
+  "gain": 1,
+  "why": "whip"
+ },
+ {
+  "t": 13.199,
+  "sfx": "tick",
+  "gain": 0.16,
+  "why": "countdown"
+ },
+ {
+  "t": 13.707,
+  "sfx": "sparkle",
+  "gain": 0.17600000000000002,
+  "why": "glint"
+ },
+ {
+  "t": 14.481,
+  "sfx": "tick",
+  "gain": 0.16,
+  "why": "countdown"
+ },
+ {
+  "t": 15.23,
+  "sfx": "night_hit",
+  "gain": 0.12,
+  "why": "sfx"
+ },
+ {
+  "t": 17.08,
+  "sfx": "glitch",
+  "gain": 0.8,
+  "why": "transition"
+ },
+ {
+  "t": 17.08,
+  "sfx": "tick",
+  "gain": 0.16,
+  "why": "countdown"
+ },
+ {
+  "t": 17.982,
+  "sfx": "alert",
+  "gain": 0.24,
+  "why": "sfx"
+ },
+ {
+  "t": 18.646,
+  "sfx": "alert",
+  "gain": 0.45,
+  "why": "warning"
+ },
+ {
+  "t": 18.646,
+  "sfx": "tick",
+  "gain": 0.16,
+  "why": "countdown"
+ },
+ {
+  "t": 20.646,
+  "sfx": "tick",
+  "gain": 0.16,
+  "why": "countdown"
+ },
+ {
+  "t": 20.689,
+  "sfx": "impact",
+  "gain": 0.25200000000000006,
+  "why": "shake"
+ },
+ {
+  "t": 21.792,
+  "sfx": "glitch",
+  "gain": 0.8,
+  "why": "transition"
+ },
+ {
+  "t": 21.792,
+  "sfx": "tick",
+  "gain": 0.16,
+  "why": "countdown"
+ },
+ {
+  "t": 21.792,
+  "sfx": "swish",
+  "gain": 0.196,
+  "why": "punch"
+ },
+ {
+  "t": 22.294,
+  "sfx": "tick",
+  "gain": 0.16,
+  "why": "countdown"
+ },
+ {
+  "t": 23.194,
+  "sfx": "impact",
+  "gain": 0.7350000000000001,
+  "why": "shake"
+ },
+ {
+  "t": 23.294,
+  "sfx": "impact",
+  "gain": 0.5,
+  "why": "countdown"
+ },
+ {
+  "t": 23.85,
+  "sfx": "thud",
+  "gain": 0.28,
+  "why": "sfx"
+ },
+ {
+  "t": 25.192,
+  "sfx": "glitch",
+  "gain": 0.8,
+  "why": "transition"
+ },
+ {
+  "t": 25.192,
+  "sfx": "tick",
+  "gain": 0.16,
+  "why": "countdown"
+ },
+ {
+  "t": 25.662,
+  "sfx": "glitch",
+  "gain": 0.55,
+  "why": "resetFlash"
+ },
+ {
+  "t": 25.742,
+  "sfx": "impact",
+  "gain": 0.45,
+  "why": "sfx"
+ },
+ {
+  "t": 26.102,
+  "sfx": "tick",
+  "gain": 0.16,
+  "why": "countdown"
+ },
+ {
+  "t": 26.102,
+  "sfx": "whoosh_long",
+  "gain": 0.18,
+  "why": "sfx"
+ },
+ {
+  "t": 27.102,
+  "sfx": "tick",
+  "gain": 0.16,
+  "why": "countdown"
+ },
+ {
+  "t": 28.102,
+  "sfx": "tick",
+  "gain": 0.16,
+  "why": "countdown"
+ },
+ {
+  "t": 29.102,
+  "sfx": "tick",
+  "gain": 0.16,
+  "why": "countdown"
+ }
+]

@@ -1,0 +1,11 @@
+__pycache__/
+build/frames/
+build/preview/
+build/qa/
+build/mix.wav
+build/mix_raw.wav
+audio/vo_timed.wav
+audio/music_loop.wav
+audio/music_scored.wav
+audio/voice_reference.mp3
+out/

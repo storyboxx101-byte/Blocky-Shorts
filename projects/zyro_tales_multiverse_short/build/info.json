@@ -1,0 +1,527 @@
+{
+ "fps": 30,
+ "frames": 900,
+ "duration": 30,
+ "width": 1080,
+ "height": 1920,
+ "renderWidth": 270,
+ "renderHeight": 480,
+ "timing": "energy",
+ "shots": [
+  {
+   "i": 0,
+   "start": 0,
+   "end": 4.499,
+   "set": "multiverse_city",
+   "lines": [
+    "*TEN SECONDS.*",
+    "*ONE UNIVERSE.*",
+    "I had to decide",
+    "who *disappeared.*"
+   ]
+  },
+  {
+   "i": 1,
+   "start": 4.499,
+   "end": 6.03,
+   "set": "multiverse_city",
+   "lines": [
+    "*Three worlds.*",
+    "One *survivor.*"
+   ]
+  },
+  {
+   "i": 2,
+   "start": 6.03,
+   "end": 7.527,
+   "set": "golden_city",
+   "lines": [
+    "One was full",
+    "of *riches.*"
+   ]
+  },
+  {
+   "i": 3,
+   "start": 7.527,
+   "end": 9.98,
+   "set": "friends_world",
+   "lines": [
+    "Another held",
+    "everyone I *loved.*"
+   ]
+  },
+  {
+   "i": 4,
+   "start": 9.98,
+   "end": 11.977,
+   "set": "forgotten_world",
+   "lines": [
+    "But the last one",
+    "looked *empty.*"
+   ]
+  },
+  {
+   "i": 5,
+   "start": 11.977,
+   "end": 13.199,
+   "set": "forgotten_world",
+   "lines": [
+    "Until I saw",
+    "*him.*"
+   ]
+  },
+  {
+   "i": 6,
+   "start": 13.199,
+   "end": 14.481,
+   "set": "forgotten_world",
+   "lines": [
+    "*My first*",
+    "*Roblox friend.*"
+   ]
+  },
+  {
+   "i": 7,
+   "start": 14.481,
+   "end": 17.08,
+   "set": "forgotten_world",
+   "lines": [
+    "The one who",
+    "*vanished* years ago."
+   ]
+  },
+  {
+   "i": 8,
+   "start": 17.08,
+   "end": 18.646,
+   "set": "system_void",
+   "lines": [
+    "Then the system",
+    "*warned me:*"
+   ]
+  },
+  {
+   "i": 9,
+   "start": 18.646,
+   "end": 21.792,
+   "set": "system_void",
+   "lines": [
+    "'Save this world,",
+    "and everyone you love",
+    "will *disappear.*'"
+   ]
+  },
+  {
+   "i": 10,
+   "start": 21.792,
+   "end": 22.5,
+   "set": "multiverse_city",
+   "lines": [
+    "I *couldn't choose.*"
+   ]
+  },
+  {
+   "i": 11,
+   "start": 22.5,
+   "end": 23.85,
+   "set": "multiverse_city",
+   "lines": [
+    "The countdown",
+    "hit *zero.*"
+   ]
+  },
+  {
+   "i": 12,
+   "start": 23.85,
+   "end": 25.192,
+   "set": "void",
+   "lines": [
+    "But instead",
+    "of *ending…*"
+   ]
+  },
+  {
+   "i": 13,
+   "start": 25.192,
+   "end": 26.102,
+   "set": "system_void",
+   "lines": [
+    "The screen",
+    "*reset.*"
+   ]
+  },
+  {
+   "i": 14,
+   "start": 26.102,
+   "end": 30,
+   "set": "multiverse_city",
+   "lines": [
+    "*TEN SECONDS.*"
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "text": "*TEN SECONDS.*",
+   "start": 0.29,
+   "end": 1.047
+  },
+  {
+   "text": "*ONE UNIVERSE.*",
+   "start": 1.047,
+   "end": 2.037
+  },
+  {
+   "text": "I had to decide",
+   "start": 2.037,
+   "end": 3.259
+  },
+  {
+   "text": "who *disappeared.*",
+   "start": 3.259,
+   "end": 4.499
+  },
+  {
+   "text": "*Three worlds.*",
+   "start": 4.499,
+   "end": 5.04
+  },
+  {
+   "text": "One *survivor.*",
+   "start": 5.04,
+   "end": 6.03
+  },
+  {
+   "text": "One was full",
+   "start": 6.03,
+   "end": 6.787
+  },
+  {
+   "text": "of *riches.*",
+   "start": 6.787,
+   "end": 7.527
+  },
+  {
+   "text": "Another held",
+   "start": 7.527,
+   "end": 8.517
+  },
+  {
+   "text": "everyone I *loved.*",
+   "start": 8.517,
+   "end": 9.98
+  },
+  {
+   "text": "But the last one",
+   "start": 9.98,
+   "end": 10.987
+  },
+  {
+   "text": "looked *empty.*",
+   "start": 10.987,
+   "end": 11.977
+  },
+  {
+   "text": "Until I saw",
+   "start": 11.977,
+   "end": 12.95
+  },
+  {
+   "text": "*him.*",
+   "start": 12.95,
+   "end": 13.199
+  },
+  {
+   "text": "*My first*",
+   "start": 13.199,
+   "end": 13.707
+  },
+  {
+   "text": "*Roblox friend.*",
+   "start": 13.707,
+   "end": 14.481
+  },
+  {
+   "text": "The one who",
+   "start": 14.481,
+   "end": 15.23
+  },
+  {
+   "text": "*vanished* years ago.",
+   "start": 15.23,
+   "end": 16.71
+  },
+  {
+   "text": "Then the system",
+   "start": 17.08,
+   "end": 17.982
+  },
+  {
+   "text": "*warned me:*",
+   "start": 17.982,
+   "end": 18.646
+  },
+  {
+   "text": "'Save this world,",
+   "start": 18.646,
+   "end": 19.347
+  },
+  {
+   "text": "and everyone you love",
+   "start": 19.347,
+   "end": 20.689
+  },
+  {
+   "text": "will *disappear.*'",
+   "start": 20.689,
+   "end": 21.792
+  },
+  {
+   "text": "I *couldn't choose.*",
+   "start": 21.792,
+   "end": 22.5
+  },
+  {
+   "text": "The countdown",
+   "start": 22.5,
+   "end": 23.194
+  },
+  {
+   "text": "hit *zero.*",
+   "start": 23.194,
+   "end": 23.85
+  },
+  {
+   "text": "But instead",
+   "start": 23.85,
+   "end": 24.528
+  },
+  {
+   "text": "of *ending…*",
+   "start": 24.528,
+   "end": 25.192
+  },
+  {
+   "text": "The screen",
+   "start": 25.192,
+   "end": 25.662
+  },
+  {
+   "text": "*reset.*",
+   "start": 25.662,
+   "end": 26.102
+  },
+  {
+   "text": "*TEN SECONDS.*",
+   "start": 26.102,
+   "end": 26.78
+  }
+ ],
+ "warnings": [],
+ "library": {
+  "sets": [
+   "plaza",
+   "street",
+   "living_room",
+   "bedroom",
+   "classroom",
+   "office",
+   "farm",
+   "clinic",
+   "kitchen_dining",
+   "garage",
+   "apartment",
+   "memory_exchange",
+   "childhood_kitchen",
+   "void",
+   "studio",
+   "multiverse_city",
+   "golden_city",
+   "friends_world",
+   "forgotten_world",
+   "system_void"
+  ],
+  "props": [
+   "bulb",
+   "phone",
+   "book",
+   "paper",
+   "cup",
+   "pizza",
+   "trophy",
+   "money",
+   "gavel",
+   "mic",
+   "balloon",
+   "cake",
+   "alarm",
+   "laptop",
+   "sign",
+   "box",
+   "ball",
+   "car",
+   "chicken",
+   "rooster",
+   "dog",
+   "cat",
+   "tv",
+   "table",
+   "chair",
+   "podium",
+   "bed",
+   "controller",
+   "plate",
+   "breakfast",
+   "pan",
+   "spatula",
+   "spray",
+   "broom",
+   "laundry",
+   "power_switch",
+   "frame",
+   "family_photo",
+   "bills",
+   "wallet",
+   "payment_screen",
+   "data_panel",
+   "memory_glass",
+   "scanner_ring",
+   "facility_sign",
+   "tree",
+   "rock",
+   "sword",
+   "selection_console",
+   "holo_world",
+   "energy_shard"
+  ],
+  "actions": [
+   "clap",
+   "wave",
+   "point",
+   "cheer",
+   "jump",
+   "dance",
+   "bow",
+   "slam",
+   "facepalm",
+   "shrug",
+   "think",
+   "yawn",
+   "stretch",
+   "tremble",
+   "shake",
+   "scared",
+   "cry",
+   "laugh",
+   "nod",
+   "headshake",
+   "look",
+   "talk",
+   "hold",
+   "show",
+   "fall",
+   "faint",
+   "spin",
+   "panic",
+   "salute",
+   "flex",
+   "type",
+   "eat",
+   "sneak",
+   "kneel",
+   "hug",
+   "sleepstand",
+   "clean",
+   "cook",
+   "flip",
+   "thumb",
+   "press",
+   "whisper",
+   "pose"
+  ],
+  "expressions": [
+   "smile",
+   "grin",
+   "happy",
+   "laugh",
+   "smirk",
+   "surprised",
+   "shock",
+   "scared",
+   "sad",
+   "cry",
+   "angry",
+   "furious",
+   "sleepy",
+   "asleep",
+   "yawn",
+   "strain",
+   "sus",
+   "love",
+   "dead",
+   "wink",
+   "nervous",
+   "blank",
+   "evil",
+   "cool",
+   "disgust",
+   "proud",
+   "dizzy",
+   "cringe",
+   "talk",
+   "innocent",
+   "worried",
+   "roboticHappy"
+  ],
+  "presets": [
+   "kid",
+   "girl",
+   "boy",
+   "dad",
+   "mom",
+   "grandma",
+   "grandpa",
+   "teacher",
+   "mayor",
+   "boss",
+   "worker",
+   "chef",
+   "doctor",
+   "dentist",
+   "cop",
+   "farmer",
+   "gamer",
+   "noob",
+   "king",
+   "robot",
+   "villain"
+  ],
+  "icons": [
+   "exclaim",
+   "question",
+   "interrobang",
+   "zzz",
+   "anger",
+   "heart",
+   "sweat",
+   "dots",
+   "note",
+   "dollar",
+   "star",
+   "skull",
+   "check",
+   "cross",
+   "fire",
+   "bulb",
+   "clap",
+   "sleep",
+   "yawn",
+   "sneeze",
+   "laugh",
+   "face",
+   "phone",
+   "clock",
+   "stop"
+  ]
+ }
+}
