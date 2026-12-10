@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Synthesize the original underscore and three project-specific sound effects."""
+"""Synthesize the scene-aligned underscore and four project-specific sound effects."""
 from pathlib import Path
 import math
 import wave
@@ -104,58 +104,66 @@ def whale(dur=4.5, f0=180, f1=92):
 def make_music():
     buf = np.zeros((N, 2), dtype=np.float32)
 
-    # I. Impossible map — warm sand, patient plucks.
-    add(buf, pad([73.42, 110.0, 146.83], 37, 2.5, 3.0), 0, .20, -.15)
-    for at, f, pan in [(2.0,293.66,-.25),(7.5,349.23,.2),(13.0,440.0,-.1),(19.0,523.25,.25),(25.0,440.0,-.2),(31.0,349.23,.15)]:
+    # I. Impossible map (0–25.3) — warm sand, patient plucks, wide establishing ambience.
+    add(buf, pad([73.42, 110.0, 146.83], 28, 2.0, 3.0), 0, .20, -.15)
+    for at, f, pan in [(1.8,293.66,-.25),(6.7,349.23,.2),(12.2,440.0,-.1),(18.8,523.25,.25),(24.7,440.0,-.2)]:
         add(buf, pluck(f, 3.2, .35), at, .12, pan)
 
-    # II. Descent — the harmony begins to lose its footing.
-    add(buf, pad([73.42, 77.78, 110.0], 27, 2.0, 3.0), 34, .18, .1)
-    for at, f in [(36.5,146.83),(42.0,155.56),(49.0,130.81),(55.0,110.0)]:
+    # II. Descent (25.3–60.2) — harmony loses its footing; low pulse arrives with the well.
+    add(buf, pad([73.42, 77.78, 110.0], 36, 2.0, 3.0), 25.3, .18, .1)
+    for at, f in [(33.5,146.83),(40.6,155.56),(49.1,130.81),(55.2,110.0)]:
         add(buf, pluck(f, 3.8, .25), at, .10, -.2)
+    for at in [33.45, 40.6, 49.12, 55.24]:
+        add(buf, pulse(55.0, .8), at, .08, 0)
 
-    # III. The ocean — wide suspended chords and distant bells.
-    add(buf, pad([146.83, 220.0, 329.63, 392.0], 28, 2.4, 3.5, .18), 59, .22, -.1)
-    for at, f, pan in [(60.5,587.33,-.25),(67.0,659.25,.25),(74.0,523.25,-.1),(81.0,440.0,.2)]:
+    # III. Ocean reveal (60.2–81.1) — suspended chords open with the first view.
+    add(buf, pad([146.83, 220.0, 329.63, 392.0], 24, 2.0, 3.2, .18), 60.2, .23, -.1)
+    for at, f, pan in [(61.0,587.33,-.25),(67.8,659.25,.25),(74.0,523.25,-.1),(80.0,440.0,.2)]:
         add(buf, bell(f, 4.8), at, .085, pan)
-    add(buf, whale(5.0, 165, 105), 61.0, .035, .1)
+    add(buf, whale(5.0, 165, 105), 61.0, .04, .1)
 
-    # IV. Drowned city — a quiet, mysterious arpeggio.
-    add(buf, pad([146.83, 174.61, 220.0, 329.63], 38, 2.5, 3.5, .12), 84, .20, .12)
+    # IV. Drowned city (81.1–105.2) — intimate, mysterious arpeggio under the ruins.
+    add(buf, pad([146.83, 174.61, 220.0, 329.63], 27, 2.2, 3.2, .12), 81.1, .20, .12)
     notes = [293.66,349.23,440.0,523.25,440.0,349.23]
-    for j, at in enumerate(np.arange(86, 120, 2.0)):
+    for j, at in enumerate(np.arange(82.0, 104.5, 1.8)):
         add(buf, pluck(notes[j % len(notes)], 2.5, .28), float(at), .055, -.25 if j % 2 else .25)
 
-    # V. Sura — airy, celestial, with slow whale-like calls.
-    add(buf, pad([293.66, 440.0, 659.25, 880.0], 38, 3.0, 4.0, .35), 120, .17, -.1)
-    for at, f0, f1, pan in [(122.0,210,120,-.2),(132.0,175,105,.2),(143.0,230,125,-.1),(153.0,190,100,.15)]:
-        add(buf, whale(5.5, f0, f1), at, .045, pan)
-    for at, f in [(125.0,880.0),(136.0,1046.5),(148.0,783.99)]:
-        add(buf, bell(f, 5.0), at, .045, .2)
+    # V. Sura (105.2–135.1) — celestial pad and whale calls land on the creature shots.
+    add(buf, pad([293.66, 440.0, 659.25, 880.0], 32, 2.6, 3.6, .35), 105.2, .18, -.1)
+    for at, f0, f1, pan in [(105.3,210,120,-.2),(118.0,175,105,.2),(123.1,230,125,-.1),(132.3,190,100,.15)]:
+        add(buf, whale(5.5, f0, f1), at, .05, pan)
+    for at, f in [(106.9,880.0),(118.03,1046.5),(132.32,783.99)]:
+        add(buf, bell(f, 5.0), at, .05, .2)
 
-    # VI. The machine — low pulse and metal enter.
-    add(buf, pad([73.42, 77.78, 146.83], 30, 1.2, 2.0), 155, .24, 0)
-    for j, at in enumerate(np.arange(156.5, 184, 1.0)):
+    # VI. Machine (135.1–159.2) — low pulse, metal, and a restrained rise into awakening.
+    add(buf, pad([73.42, 77.78, 146.83], 26, 1.0, 2.0), 135.1, .24, 0)
+    for j, at in enumerate(np.arange(135.2, 159.0, .8)):
         add(buf, pulse(73.42 if j % 4 else 55.0), float(at), .11 if j % 4 else .16, 0)
         if j % 2:
-            add(buf, bell(1174.66, .8), float(at + .5), .018, .35 if j % 4 else -.35)
+            add(buf, bell(1174.66, .8), float(at + .4), .018, .35 if j % 4 else -.35)
+    add(buf, pulse(41.2, 1.6), 143.98, .20, 0)
+    add(buf, bell(587.33, 2.2), 146.46, .035, -.2)
 
-    # VII. Rescue and awakening — urgency, then release.
-    add(buf, pad([73.42, 110.0, 146.83, 220.0], 21, .8, 2.0), 183, .24, 0)
-    for j, at in enumerate(np.arange(184, 202.5, .5)):
+    # VII. Rescue, shell, and answer (159.2–195.2) — urgency resolves into Sura's motif.
+    add(buf, pad([73.42, 110.0, 146.83, 220.0], 24, .8, 2.0), 159.2, .23, 0)
+    for j, at in enumerate(np.arange(159.3, 187.0, .5)):
         add(buf, pulse(73.42 if j % 2 else 55.0, .4), float(at), .09 if j % 2 else .14, 0)
-    add(buf, whale(5.0, 260, 130), 187.0, .05, -.1)
-    add(buf, bell(1318.5, 5.0), 191.0, .05, .25)
+    add(buf, whale(5.0, 260, 130), 159.2, .05, -.1)
+    add(buf, bell(1318.5, 5.0), 184.29, .05, .25)
+    add(buf, pad([293.66, 440.0, 659.25], 10, .8, 2.5, .25), 187.27, .16, .1)
+    add(buf, whale(6.0, 240, 120), 191.03, .06, .15)
 
-    # VIII. The ocean breathes again — D major suspension.
-    add(buf, pad([146.83, 220.0, 293.66, 369.99], 25, 2.0, 3.5, .18), 202, .22, -.1)
-    for at, f, pan in [(204.0,587.33,-.2),(209.0,739.99,.2),(215.0,880.0,-.1),(220.0,587.33,.15)]:
+    # VIII. The ocean breathes again (195.2–225.4) — D-major suspension and gentle bells.
+    add(buf, pad([146.83, 220.0, 293.66, 369.99], 30, 1.8, 3.2, .18), 195.2, .22, -.1)
+    for at, f, pan in [(196.0,587.33,-.2),(202.0,739.99,.2),(209.0,880.0,-.1),(216.0,587.33,.15),(222.0,739.99,.2)]:
         add(buf, bell(f, 5.5), at, .06, pan)
 
-    # IX. What sleeps beneath — the final question.
-    add(buf, pad([55.0, 73.42, 77.78], 29, 2.5, 3.0), 221, .22, 0)
-    add(buf, whale(6.0, 110, 48), 240.0, .06, 0)
-    add(buf, bell(1760.0, 4.0), 246.27, .035, .25)
+    # IX. What sleeps beneath (225.4–250) — narrow low register, then the eye reveal.
+    add(buf, pad([55.0, 73.42, 77.78], 25, 2.0, 3.0), 225.4, .22, 0)
+    add(buf, whale(6.0, 110, 48), 239.0, .06, 0)
+    add(buf, bell(1760.0, 4.0), 245.13, .035, .25)
+    add(buf, pulse(36.71, 2.4), 246.27, .22, 0)
+    add(buf, pad([220.0, 329.63, 440.0], 3.7, .12, 1.2, .3), 246.27, .16, 0)
 
     # Very gentle global fades; no hard starts or ends.
     buf[:int(2 * SR)] *= np.linspace(0, 1, int(2 * SR), dtype=np.float32)[:, None]

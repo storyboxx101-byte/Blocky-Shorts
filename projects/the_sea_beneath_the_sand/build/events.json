@@ -72,12 +72,6 @@
   "why": "shake"
  },
  {
-  "t": 143.983,
-  "sfx": "impact",
-  "gain": 0.7,
-  "why": "sfx"
- },
- {
   "t": 146.462,
   "sfx": "riser",
   "gain": 0.35,
@@ -94,12 +88,6 @@
   "sfx": "impact",
   "gain": 0.9,
   "why": "shake"
- },
- {
-  "t": 153.412,
-  "sfx": "impact",
-  "gain": 0.8,
-  "why": "sfx"
  },
  {
   "t": 154.404,
@@ -132,12 +120,6 @@
   "why": "pulse"
  },
  {
-  "t": 184.288,
-  "sfx": "shell_ring",
-  "gain": 0.8,
-  "why": "sfx"
- },
- {
   "t": 184.768,
   "sfx": "impact",
   "gain": 0.9,
@@ -168,12 +150,6 @@
   "why": "shake"
  },
  {
-  "t": 199.17,
-  "sfx": "impact",
-  "gain": 0.6,
-  "why": "sfx"
- },
- {
   "t": 201.84,
   "sfx": "riser",
   "gain": 0.25,
@@ -192,9 +168,33 @@
   "why": "glint"
  },
  {
+  "t": 241.792,
+  "sfx": "shell_ring",
+  "gain": 0.35,
+  "why": "pulse"
+ },
+ {
   "t": 245.132,
   "sfx": "night_hit",
+  "gain": 0.3,
+  "why": "sfx"
+ },
+ {
+  "t": 245.132,
+  "sfx": "shell_ring",
+  "gain": 0.25,
+  "why": "pulse"
+ },
+ {
+  "t": 246.274,
+  "sfx": "sparkle",
   "gain": 0.4,
+  "why": "glint"
+ },
+ {
+  "t": 246.274,
+  "sfx": "song_wave",
+  "gain": 0.75,
   "why": "sfx"
  }
 ]

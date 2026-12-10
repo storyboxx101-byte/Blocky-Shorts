@@ -251,6 +251,7 @@ function evalActor(A, t, sh) {
   blend(P, (BASES[bs.b] || BASES.idle)(t, A.ph, bs.o || {}), 1);
   if (moving) blend(P, (BASES[moving.kind === 'run' ? 'run' : 'walk'])(t, A.ph), clamp(Math.min((t - moving.t0) / .12, (moving.t1 - t) / .12)) || 1);
   if (moving?.kind === 'sneak') blend(P, ACTIONS.sneak(t - moving.t0, 0, {}), 1);
+  if (!moving && bs.b === 'idle' && !A.acts.some(a => t >= a.t0 && t <= a.t0 + a.dur)) blend(P, ACTIONS.scan(t, 0, { ph: A.ph }), .28);
   let faceOverride = null, talk = false;
   for (const a of A.acts) {
     const lt = t - a.t0; if (lt < 0 || (lt > a.dur + a.fade && !a.hold)) continue;
@@ -389,12 +390,12 @@ let curSunDir = V(14, 26, 18).normalize(); let curMood = null, curSetForMood = n
 const MOODS = {
   day: { top: '#1548d6', hor: '#8cc3ff', bot: '#6aa8f0', fog: ['#a6cdff', 70, 320], hemi: ['#d4e8ff', '#77705e', 1.7], sun: ['#fff2d8', 3.3, [14, 26, 18]], stars: 0, clouds: 1, bloom: [.28, .95], exp: 1.0 },
   sunset: { top: '#2e2a78', hor: '#ff9a5c', bot: '#d97a50', fog: ['#f0a070', 60, 260], hemi: ['#ffd2b0', '#5a4050', 1.25], sun: ['#ffb070', 2.8, [-22, 10, 14]], stars: 0, clouds: 1, bloom: [.4, .85], exp: 1.0 },
-  night: { top: '#010208', hor: '#0a1636', bot: '#050b1e', fog: ['#060c22', 30, 200], hemi: ['#2a3f8a', '#0a0d18', .9], sun: ['#7f9cff', .55, [-10, 26, 12]], stars: 1, clouds: 0, bloom: [.55, .72], exp: 1.05 },
+  night: { top: '#08101f', hor: '#1d3157', bot: '#101c34', fog: ['#162744', 34, 220], hemi: ['#7899df', '#222b3b', 1.55], sun: ['#b8c9ff', 1.0, [-10, 26, 12]], stars: 1, clouds: 0, bloom: [.48, .76], exp: 1.26 },
   desert: { top: '#3f78b8', hor: '#f6c978', bot: '#d99a4d', fog: ['#e7bd7b', 80, 330], hemi: ['#fff0c9', '#9b6536', 1.65], sun: ['#ffe2a1', 3.4, [-18, 28, 16]], stars: 0, clouds: 0, bloom: [.22, .9], exp: 1.02 },
   workshop: { top: '#2a1c12', hor: '#6b472b', bot: '#2c1d13', fog: ['#5b3d26', 25, 120], hemi: ['#f4d6a2', '#3a2417', .85], sun: ['#ffd28a', 1.5, [12, 22, 10]], stars: 0, clouds: 0, bloom: [.25, .85], exp: 1.0 },
-  cavern: { top: '#01050b', hor: '#08202d', bot: '#02080e', fog: ['#071a26', 22, 150], hemi: ['#4b8fa8', '#07111a', .65], sun: ['#69cfe5', .55, [-8, 20, 10]], stars: 0, clouds: 0, bloom: [.48, .72], exp: 1.04 },
-  ocean: { top: '#020b14', hor: '#0b4057', bot: '#031722', fog: ['#082c3d', 30, 180], hemi: ['#59b7c9', '#03121c', .8], sun: ['#83e5ef', 1.0, [-10, 26, 12]], stars: 0, clouds: 0, bloom: [.5, .76], exp: 1.05 },
-  deep: { top: '#000208', hor: '#02111d', bot: '#00040a', fog: ['#020b14', 15, 110], hemi: ['#17495d', '#01050a', .35], sun: ['#3fb9cc', .3, [-6, 18, 8]], stars: 0, clouds: 0, bloom: [.42, .68], exp: .96 },
+  cavern: { top: '#051822', hor: '#124252', bot: '#071a25', fog: ['#103543', 26, 170], hemi: ['#8ed3df', '#142732', 1.10], sun: ['#9aecf5', .9, [-8, 20, 10]], stars: 0, clouds: 0, bloom: [.42, .76], exp: 1.22 },
+  ocean: { top: '#03131f', hor: '#0e4b63', bot: '#051e2b', fog: ['#0b3548', 30, 180], hemi: ['#70c8d6', '#061a25', .95], sun: ['#96edf4', 1.1, [-10, 26, 12]], stars: 0, clouds: 0, bloom: [.46, .78], exp: 1.12 },
+  deep: { top: '#030a14', hor: '#082a40', bot: '#020a13', fog: ['#061d2e', 18, 125], hemi: ['#3f8ca3', '#061521', .70], sun: ['#6ce3ee', .55, [-6, 18, 8]], stars: 0, clouds: 0, bloom: [.44, .72], exp: 1.12 },
   machine: { top: '#0d0710', hor: '#3d1d28', bot: '#10080d', fog: ['#24131b', 25, 170], hemi: ['#b06b78', '#160a12', .95], sun: ['#ff9a86', 1.25, [-10, 22, 12]], stars: 0, clouds: 0, bloom: [.55, .7], exp: 1.08 },
   awakening: { top: '#274f77', hor: '#ffc06a', bot: '#c57b3d', fog: ['#d9a05f', 65, 280], hemi: ['#ffe1aa', '#7b4b2d', 1.4], sun: ['#ffd28a', 2.8, [-18, 24, 14]], stars: 0, clouds: 0, bloom: [.4, .82], exp: 1.03 },
 };
@@ -408,7 +409,7 @@ function setMood(mood, set) {
   stars.visible = !!m.stars && !set.noSky; moon.visible = mood === 'night' && !set.noSky; clouds.visible = !!m.clouds && !set.noSky; clouds.userData.mat.emissive.set(mood === 'sunset' ? '#ffb090' : '#dfe9ff');
   sky.visible = !set.noSky; scene.fog.far = set.noSky ? 2000 : m.fog[2]; scene.background = set.noSky ? null : null;
   bloom.strength = m.bloom[0]; bloom.threshold = m.bloom[1]; renderer.toneMappingExposure = m.exp;
-  camLight.intensity = ['night', 'cavern', 'ocean', 'deep', 'machine', 'workshop'].includes(mood) ? (set.interior ? (mood === 'machine' ? 11 : 8) : 5) : 0;
+  camLight.intensity = ['night', 'cavern', 'ocean', 'deep', 'machine', 'workshop'].includes(mood) ? (set.interior ? (mood === 'machine' ? 12 : mood === 'cavern' ? 10 : 9) : mood === 'night' ? 9 : 6) : 0;
   const nl = set.nightLight; if (mood === 'night' && nl) { nightFill.position.set(...nl.pos); nightFill.color.set(nl.color); nightFill.intensity = nl.intensity; } else nightFill.intensity = 0;
   set.setMood?.(mood);
 }
@@ -483,7 +484,7 @@ function frame(i) {
     const A = f.on ? sh.actors[f.on] : null;
     if (f.burst) { const B = sh.actors[f.burst]; if (B) OV.drawBurst(ctx, t, f._t, scr(handsOf(B))); }
     if (f.sparkle) { const B = sh.actors[f.sparkle]; const p = B ? headOf(B).add(V(0, f.sparkle && sh.fx.some(x => x.bulb === f.sparkle) ? 1.4 : .2, 0)) : toV(f.sparkle); OV.drawSparkles(ctx, t, f._t, scr(p)); }
-    if (f.glint) { const B = sh.actors[f.glint]; const p = B ? B.c.neck.localToWorld(V(.5, .9, .7)) : toV(f.glint); OV.drawGlint(ctx, t, f._t, scr(p)); }
+    if (f.glint) { const B = sh.actors[f.glint]; const p = B ? B.c.neck.localToWorld(V(f.gx ?? .5, f.gy ?? .9, f.gz ?? .7)) : toV(f.glint); OV.drawGlint(ctx, t, f._t, scr(p), f); }
     if (f.icon && A) OV.drawFloatIcon(ctx, t, f._t, f.dur ?? 1.2, scr(headOf(A)), f.icon, f.size || 90);
     if (f.icon && !A && f.pos) OV.drawFloatIcon(ctx, t, f._t, f.dur ?? 1.2, { x: f.pos[0] * W2, y: f.pos[1] * H2 }, f.icon, f.size || 110);
     if (f.say != null && A) OV.drawBubble(ctx, W2, H2, t, f._t, f.dur ?? 1.4, scr(headOf(A)), f.say, f);

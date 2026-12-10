@@ -18,7 +18,7 @@ export function blend(base, over, w) {
 }
 // ---------- base loops: f(time, phase, opts) -> partial pose
 export const BASES = {
-  idle: (t, ph) => { const b = Math.sin(t * 2.1 + ph); return { up: [.02 * b, 0, .01 * Math.sin(t * .9 + ph)], aL: [0, 0, .07 + .02 * b], aR: [0, 0, -.07 - .02 * b], neck: [0, .07 * Math.sin(t * .8 + ph * 2), 0] }; },
+  idle: (t, ph) => { const b = Math.sin(t * 1.9 + ph), s = Math.sin(t * .62 + ph * 1.9), br = Math.sin(t * 1.25 + ph); return { up: [.035 * b, 0, .018 * s], neck: [.025 * br, .10 * s, .02 * s], aL: [.04 * b, 0, .08 + .035 * b], aR: [-.03 * b, 0, -.08 - .03 * b], body: [.01 * b, .025 * s, .012 * b], hipDY: .015 * Math.abs(b) }; },
   walk: (t, ph, o = {}) => { const f = (o.cadence || 1.7), s = Math.sin((t * f + ph) * Math.PI * 2), a = o.amp || .62; return { lL: a * s, lR: -a * s, aL: [-a * .9 * s, 0, .06], aR: [a * .9 * s, 0, -.06], hipDY: .08 * Math.abs(Math.cos((t * f + ph) * Math.PI * 2)), up: [.05, .05 * s, 0] }; },
   run: (t, ph) => { const s = Math.sin((t * 2.8 + ph) * Math.PI * 2); return { lL: 1.0 * s, lR: -1.0 * s, aL: [-1.1 * s, 0, .1], aR: [1.1 * s, 0, -.1], hipDY: .18 * Math.abs(Math.cos((t * 2.8 + ph) * Math.PI * 2)), up: [.25, .08 * s, 0] }; },
   sit: (t, ph, o = {}) => ({ ...BASES.idle(t, ph), lL: -Math.PI / 2, lR: -Math.PI / 2, hipY: (o.seat ?? 1.35) + .5, up: [-(o.recline || 0) + .02 * Math.sin(t * 2.1 + ph), 0, 0] }),
@@ -32,7 +32,7 @@ const pulse = (u, a = .15, b = .85) => Math.min(inv(0, a, u), 1 - inv(b, 1, u));
 export const ACTIONS = {
   clap: (lt, u, p) => { const rate = p.rate || 4.5, high = !!p.high; const g = .5 + .5 * Math.cos(2 * Math.PI * rate * Math.max(0, lt - .1)); const yaw = lerp(.22, .6, g); const x = high ? -2.55 : -1.38; return { aL: [x, -yaw, 0], aR: [x, yaw, 0] }; },
   wave: (lt, u, p) => { const s = Math.sin(lt * 12); const arm = p.arm === 'L' ? 'aL' : 'aR', sg = p.arm === 'L' ? 1 : -1; return { [arm]: [-2.75, 0, sg * (.35 + .3 * s)], neck: [0, 0, sg * .08] }; },
-  point: (lt, u, p) => { const arm = p.arm === 'L' ? 'aL' : 'aR'; const d = p.dir || 'forward'; const v = { forward: [-1.55, 0, 0], up: [-2.9, 0, 0], left: [-1.5, .9, 0], right: [-1.5, -.9, 0], side: [0, 0, (p.arm === 'L' ? 1 : -1) * 1.5] }[d] || [-1.55, 0, 0]; return { [arm]: v, up: [0, d === 'left' ? .15 : d === 'right' ? -.15 : 0, 0] }; },
+  point: (lt, u, p) => { const arm = p.arm === 'L' ? 'aL' : 'aR'; const d = p.dir || 'forward'; const v = { forward: [-1.55, 0, 0], down: [-.25, 0, 0], up: [-2.9, 0, 0], left: [-1.5, .9, 0], right: [-1.5, -.9, 0], side: [0, 0, (p.arm === 'L' ? 1 : -1) * 1.5] }[d] || [-1.55, 0, 0]; return { [arm]: v, up: [d === 'down' ? .18 : 0, d === 'left' ? .15 : d === 'right' ? -.15 : 0, 0], neck: [d === 'down' ? .24 : 0, 0, 0] }; },
   cheer: (lt) => { const b = Math.abs(Math.sin(lt * 9)); return { aL: [-2.9, 0, .35 + .15 * b], aR: [-2.9, 0, -.35 - .15 * b], hipDY: .35 * b, neck: [-.15, 0, 0] }; },
   jump: (lt, u) => { const h = Math.sin(Math.PI * u); return { hipDY: 2.2 * h, lL: -.5 * h, lR: -.3 * h, aL: [-2.6 * h, 0, .3], aR: [-2.6 * h, 0, -.3] }; },
   dance: (lt) => { const s = Math.sin(lt * 8), c = Math.cos(lt * 8); return { aL: [-1.6 + .9 * s, 0, .4], aR: [-1.6 - .9 * s, 0, -.4], up: [0, .25 * c, .12 * s], hipDY: .15 * Math.abs(s), lL: .25 * s, lR: -.25 * s, neck: [0, -.2 * c, .1 * s] }; },
@@ -54,6 +54,7 @@ export const ACTIONS = {
   nod: (lt) => ({ neck: [.22 * Math.sin(lt * 9), 0, 0] }),
   headshake: (lt) => ({ neck: [0, .35 * Math.sin(lt * 10), 0] }),
   look: (lt, u, p) => ({ neck: [p.down || 0, p.yaw ?? .5, 0], up: [0, (p.yaw ?? .5) * .3, 0] }),
+  scan: (lt, u, p) => { const s = Math.sin(lt * 1.55 + (p.ph || 0)), c = Math.cos(lt * .82); return { neck: [.035 * c, .30 * s, .03 * c], up: [0, .09 * s, 0], body: [0, .025 * s, .01 * c] }; },
   talk: (lt, u, p) => { const s = Math.sin(lt * 5.3), c = Math.sin(lt * 3.1 + 1); return { aR: [-.9 - .35 * s, .25, -.1], aL: [-.35 + .2 * c, 0, .15], neck: [.04 * Math.sin(lt * 7), .1 * c, 0], _talk: true }; },
   hold: (lt, u, p) => { const arm = p.arm === 'L' ? 'aL' : 'aR'; return { [arm]: [p.up ? -2.7 : -1.0, 0, 0] }; },
   show: (lt, u, p) => ({ aR: [-1.7, .35, 0], aL: [-1.7, -.35, 0] }), // hold item out with both hands
@@ -75,6 +76,9 @@ export const ACTIONS = {
   thumb: () => ({ aR: [-1.65, -.35, -.25], aL: [0, 0, .08], neck: [0, -.12, 0] }),
   press: () => ({ aR: [-1.55, .1, 0], aL: [-.7, -.3, .2], up: [.22, 0, 0], neck: [.25, 0, 0] }),
   whisper: (lt) => ({ aR: [-.8 + .08 * Math.sin(lt * 5), .2, -.08], aL: [0, 0, .08], neck: [.08, .05 * Math.sin(lt * 3), 0], _talk: true }),
+  breathe: (lt, u) => { const k = Math.sin(Math.PI * clamp(u)); return { up: [-.09 * k, 0, 0], aL: [-.2 * k, 0, .18 * k], aR: [-.2 * k, 0, -.18 * k], neck: [.07 * k, 0, 0], hipDY: .025 * k }; },
+  recoil: (lt, u) => { const k = Math.sin(Math.PI * clamp(Math.min(1, u * 1.7))); return { up: [-.24 * k, 0, 0], aL: [-1.9 * k, -.5 * k, .35 * k], aR: [-1.9 * k, .5 * k, -.35 * k], lL: -.2 * k, lR: .25 * k, neck: [-.18 * k, 0, 0] }; },
+  reach: (lt, u) => { const k = Math.sin(Math.PI * clamp(u)); return { aR: [-2.45 * k, -.15 * k, -.15 * k], aL: [-1.2 * k, .25 * k, .25 * k], up: [-.1 * k, -.12 * k, 0], neck: [.08 * k, -.16 * k, 0] }; },
   pose: (lt, u, p) => p.pose || {}, // raw custom pose
 };
 export const ACTION_NAMES = Object.keys(ACTIONS);
