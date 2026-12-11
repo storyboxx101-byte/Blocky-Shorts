@@ -1,0 +1,1178 @@
+{
+  "title": "Zyro Tales — I Had 10 Seconds to Save the Multiverse",
+  "logline": "Given ten seconds to save one of three colliding universes, Zyro finds his missing friend in the forgotten world and refuses to choose — only for the countdown to reset.",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "lead": 0,
+  "tail": 0,
+  "seed": 101,
+  "style": {
+    "caption": {
+      "size": 64,
+      "y": 0.7,
+      "anim": "pop",
+      "uppercase": true,
+      "color": "#ffffff",
+      "highlight": "#ffd84d",
+      "stroke": 14,
+      "strokeColor": "#000000"
+    },
+    "captions": true,
+    "saturate": 1.08,
+    "contrast": 1.07,
+    "brightness": 1.0,
+    "vignette": 0.38,
+    "progress": false,
+    "cutSfx": false,
+    "blurSamples": 8
+  },
+  "cast": {
+    "zyro": {
+      "preset": "boy",
+      "skin": "#e9b98f",
+      "shirt": "#c62828",
+      "shirtDesign": "hoodie",
+      "accent": "#7f1d1d",
+      "pants": "#202733",
+      "shoes": "#111418",
+      "sleeves": "long",
+      "hair": "spiky",
+      "hairColor": "#141414",
+      "backpack": "#111418",
+      "scale": 1.0,
+      "expr": "nervous"
+    },
+    "friend": {
+      "preset": "boy",
+      "skin": "#d9b08c",
+      "shirt": "#557a95",
+      "shirtDesign": "hoodie",
+      "accent": "#3c5568",
+      "pants": "#262b31",
+      "shoes": "#15181c",
+      "sleeves": "long",
+      "hair": "short",
+      "hairColor": "#3a2a1e",
+      "scale": 1.04,
+      "expr": "sad"
+    },
+    "mom": {
+      "preset": "mom",
+      "skin": "#f1c9a5",
+      "shirt": "#e7a65d",
+      "shirtDesign": "plain",
+      "pants": "#3f5465",
+      "shoes": "#f2f2f2",
+      "sleeves": "long",
+      "hair": "bob",
+      "hairColor": "#5a3a1e",
+      "scale": 1.02,
+      "expr": "smile"
+    },
+    "dad": {
+      "preset": "dad",
+      "skin": "#e9b98f",
+      "shirt": "#3a78b8",
+      "shirtDesign": "plain",
+      "pants": "#34343c",
+      "shoes": "#f7f7f2",
+      "sleeves": "long",
+      "hair": "short",
+      "hairColor": "#2a1a0e",
+      "scale": 1.06,
+      "expr": "smile"
+    },
+    "mara": {
+      "preset": "girl",
+      "skin": "#f1c9a5",
+      "shirt": "#7ab86b",
+      "shirtDesign": "stripe",
+      "accent": "#fff1c8",
+      "pants": "#4a5d8a",
+      "shoes": "#ffffff",
+      "sleeves": "long",
+      "hair": "pony",
+      "hairColor": "#6b3d1e",
+      "scale": 0.96,
+      "expr": "happy"
+    }
+  },
+  "shots": [
+    {
+      "set": "multiverse_city",
+      "mood": "disaster",
+      "in": "cut",
+      "lines": [
+        {
+          "text": "*TEN SECONDS.*",
+          "capStart": -1
+        },
+        "*ONE UNIVERSE.*",
+        "I had to decide",
+        "who *disappeared.*"
+      ],
+      "cast": {
+        "zyro": {
+          "spot": "center",
+          "face": "front",
+          "expr": "nervous",
+          "do": [
+            {
+              "do": "look",
+              "at": 0,
+              "dur": 1.1,
+              "yaw": 0,
+              "down": -0.28,
+              "sfx": false
+            },
+            {
+              "do": "tremble",
+              "at": 0,
+              "dur": 0.55,
+              "sfx": false
+            },
+            {
+              "do": "point",
+              "at": "I had to decide",
+              "dur": 0.75,
+              "dir": "forward",
+              "sfx": false
+            },
+            {
+              "do": "tremble",
+              "at": "who disappeared.",
+              "dur": 0.55,
+              "sfx": false
+            }
+          ]
+        }
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [
+              0,
+              6.0,
+              26
+            ],
+            "look": [
+              0,
+              12,
+              -18
+            ],
+            "fov": 57
+          },
+          "to": {
+            "pos": [
+              0,
+              6.5,
+              22
+            ],
+            "look": [
+              0,
+              12,
+              -18
+            ],
+            "fov": 53
+          }
+        },
+        "ease": "out",
+        "handheld": true
+      },
+      "fx": [
+        {
+          "countdown": {
+            "from": 10,
+            "zeroAt": 23.23,
+            "global": true,
+            "label": "MULTIVERSE COLLAPSE"
+          }
+        },
+        {
+          "sfx": "whoosh_long",
+          "at": 0,
+          "gain": 0.28
+        },
+        {
+          "shake": 0.1,
+          "at": "ONE UNIVERSE.",
+          "dur": 0.3,
+          "gain": 0.55
+        }
+      ]
+    },
+    {
+      "set": "multiverse_city",
+      "mood": "disaster",
+      "in": "whip",
+      "lines": [
+        "*Three worlds.*",
+        "One *survivor.*"
+      ],
+      "cast": {},
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [
+              -12,
+              20,
+              8
+            ],
+            "look": [
+              0,
+              23,
+              -32
+            ],
+            "fov": 52
+          },
+          "to": {
+            "pos": [
+              12,
+              18,
+              8
+            ],
+            "look": [
+              0,
+              23,
+              -32
+            ],
+            "fov": 52
+          }
+        },
+        "move": "static"
+      },
+      "fx": [
+        {
+          "countdown": {
+            "from": 10,
+            "zeroAt": 23.23,
+            "global": true,
+            "label": "MULTIVERSE COLLAPSE"
+          }
+        },
+        {
+          "sfx": "riser",
+          "at": 0,
+          "gain": 0.2
+        }
+      ]
+    },
+    {
+      "set": "golden_city",
+      "mood": "golden",
+      "in": "whip",
+      "lines": [
+        "One was full",
+        "of *riches.*"
+      ],
+      "cast": {},
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [
+              0,
+              9,
+              28
+            ],
+            "look": [
+              0,
+              14,
+              -22
+            ],
+            "fov": 54
+          },
+          "to": {
+            "pos": [
+              7,
+              8,
+              22
+            ],
+            "look": [
+              0,
+              12,
+              -22
+            ],
+            "fov": 54
+          }
+        },
+        "move": "static"
+      },
+      "fx": [
+        {
+          "countdown": {
+            "from": 10,
+            "zeroAt": 23.23,
+            "global": true,
+            "label": "MULTIVERSE COLLAPSE"
+          }
+        },
+        {
+          "sfx": "sparkle",
+          "at": "riches.",
+          "gain": 0.2
+        }
+      ]
+    },
+    {
+      "set": "friends_world",
+      "mood": "friends",
+      "in": "whip",
+      "lines": [
+        "Another held",
+        "everyone I *loved.*"
+      ],
+      "cast": {
+        "mom": {
+          "at": [
+            -3.2,
+            0,
+            7.5
+          ],
+          "face": "front",
+          "expr": "smile",
+          "do": [
+            {
+              "do": "wave",
+              "at": 0,
+              "dur": 1.1,
+              "sfx": false
+            }
+          ]
+        },
+        "dad": {
+          "at": [
+            3.2,
+            0,
+            7.5
+          ],
+          "face": "front",
+          "expr": "smile",
+          "do": [
+            {
+              "do": "nod",
+              "at": 0.2,
+              "dur": 0.6,
+              "sfx": false
+            }
+          ]
+        },
+        "mara": {
+          "at": [
+            0,
+            0,
+            6.8
+          ],
+          "face": "front",
+          "expr": "happy",
+          "do": [
+            {
+              "do": "wave",
+              "at": 0.1,
+              "dur": 1.0,
+              "sfx": false
+            }
+          ]
+        }
+      },
+      "extras": {
+        "crowd": {
+          "n": 6,
+          "rows": 1,
+          "center": [
+            0,
+            0,
+            1.5
+          ],
+          "yaw": 180,
+          "spacing": 2.6,
+          "expr": "smile"
+        }
+      },
+      "camera": {
+        "on": [
+          "mom",
+          "dad",
+          "mara"
+        ],
+        "shot": "full",
+        "angle": "eye",
+        "from": "front",
+        "move": "push",
+        "amount": 0.18
+      },
+      "fx": [
+        {
+          "countdown": {
+            "from": 10,
+            "zeroAt": 23.23,
+            "global": true,
+            "label": "MULTIVERSE COLLAPSE"
+          }
+        },
+        {
+          "sfx": "day_chime",
+          "at": 0,
+          "gain": 0.14
+        }
+      ]
+    },
+    {
+      "set": "forgotten_world",
+      "mood": "forgotten",
+      "in": "whip",
+      "lines": [
+        "But the last one",
+        "looked *empty.*"
+      ],
+      "cast": {
+        "zyro": {
+          "spot": "center",
+          "face": "friend",
+          "expr": "surprised"
+        },
+        "friend": {
+          "spot": "friend",
+          "face": "zyro",
+          "expr": "sad"
+        }
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [
+              0,
+              8,
+              22
+            ],
+            "look": [
+              0,
+              5,
+              -18
+            ],
+            "fov": 55
+          },
+          "to": {
+            "pos": [
+              0,
+              6,
+              16
+            ],
+            "look": [
+              0,
+              4,
+              -18
+            ],
+            "fov": 55
+          }
+        },
+        "move": "static"
+      },
+      "fx": [
+        {
+          "countdown": {
+            "from": 10,
+            "zeroAt": 23.23,
+            "global": true,
+            "label": "MULTIVERSE COLLAPSE"
+          }
+        },
+        {
+          "sfx": "whoosh_long",
+          "at": 0,
+          "gain": 0.16
+        }
+      ]
+    },
+    {
+      "set": "forgotten_world",
+      "mood": "forgotten",
+      "in": "cut",
+      "lines": [
+        "Until I saw",
+        "*him.*"
+      ],
+      "cast": {
+        "zyro": {
+          "at": [
+            0,
+            0,
+            3
+          ],
+          "face": "friend",
+          "expr": "surprised",
+          "do": [
+            {
+              "do": "walk",
+              "at": 0,
+              "to": [
+                0,
+                0,
+                -1
+              ],
+              "dur": 1.25,
+              "face": "friend",
+              "sfx": false
+            },
+            {
+              "expr": "shock",
+              "at": "him."
+            }
+          ]
+        },
+        "friend": {
+          "spot": "friend",
+          "face": "zyro",
+          "expr": "sad"
+        }
+      },
+      "camera": {
+        "on": "zyro",
+        "shot": "medium",
+        "angle": "eye",
+        "from": "front-right",
+        "move": "push",
+        "amount": 0.2,
+        "whip": {
+          "to": "friend",
+          "at": "him.",
+          "dur": 0.28,
+          "shot": "medium"
+        }
+      },
+      "fx": [
+        {
+          "countdown": {
+            "from": 10,
+            "zeroAt": 23.23,
+            "global": true,
+            "label": "MULTIVERSE COLLAPSE"
+          }
+        },
+        {
+          "sparkle": "friend",
+          "at": "him.",
+          "gain": 0.28
+        }
+      ]
+    },
+    {
+      "set": "forgotten_world",
+      "mood": "forgotten",
+      "in": "cut",
+      "lines": [
+        "*My first*",
+        "*Roblox friend.*"
+      ],
+      "cast": {
+        "zyro": {
+          "at": [
+            0,
+            0,
+            -1
+          ],
+          "face": "friend",
+          "expr": "shock",
+          "do": [
+            {
+              "do": "look",
+              "at": 0,
+              "dur": 1.0,
+              "yaw": -0.12,
+              "down": 0.02,
+              "sfx": false
+            }
+          ]
+        },
+        "friend": {
+          "spot": "friend",
+          "face": "zyro",
+          "expr": "sad"
+        }
+      },
+      "camera": {
+        "on": "zyro",
+        "shot": "close",
+        "angle": "eye",
+        "from": "front-left",
+        "move": "orbit-right",
+        "amount": 0.12
+      },
+      "fx": [
+        {
+          "countdown": {
+            "from": 10,
+            "zeroAt": 23.23,
+            "global": true,
+            "label": "MULTIVERSE COLLAPSE"
+          }
+        },
+        {
+          "glint": "zyro",
+          "at": "Roblox friend.",
+          "gain": 0.22
+        }
+      ]
+    },
+    {
+      "set": "forgotten_world",
+      "mood": "forgotten",
+      "in": "cut",
+      "lines": [
+        "The one who",
+        "*vanished* years ago."
+      ],
+      "cast": {
+        "friend": {
+          "spot": "friend",
+          "face": "front",
+          "expr": "sad",
+          "do": [
+            {
+              "do": "look",
+              "at": 0,
+              "dur": 0.9,
+              "down": -0.22,
+              "sfx": false
+            },
+            {
+              "do": "nod",
+              "at": "vanished",
+              "dur": 0.55,
+              "sfx": false
+            }
+          ]
+        },
+        "zyro": {
+          "at": [
+            0,
+            0,
+            -5
+          ],
+          "face": "friend",
+          "expr": "shock"
+        }
+      },
+      "camera": {
+        "on": "friend",
+        "shot": "close",
+        "angle": "eye",
+        "from": "front-right",
+        "move": "push",
+        "amount": 0.16
+      },
+      "fx": [
+        {
+          "countdown": {
+            "from": 10,
+            "zeroAt": 23.23,
+            "global": true,
+            "label": "MULTIVERSE COLLAPSE"
+          }
+        },
+        {
+          "sfx": "night_hit",
+          "at": "vanished",
+          "gain": 0.12
+        }
+      ]
+    },
+    {
+      "set": "system_void",
+      "mood": "night",
+      "in": "glitch",
+      "lines": [
+        "Then the system",
+        "*warned me:*"
+      ],
+      "cast": {
+        "zyro": {
+          "spot": "center",
+          "face": "front",
+          "expr": "nervous",
+          "do": [
+            {
+              "do": "point",
+              "at": "warned me:",
+              "dur": 0.7,
+              "dir": "forward",
+              "sfx": false
+            }
+          ]
+        }
+      },
+      "props": [
+        {
+          "type": "selection_console",
+          "at": [
+            0,
+            0,
+            1
+          ],
+          "yaw": 0
+        }
+      ],
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [
+              4,
+              4.2,
+              13
+            ],
+            "look": [
+              0,
+              2.7,
+              0
+            ],
+            "fov": 50
+          },
+          "to": {
+            "pos": [
+              3.2,
+              4.0,
+              11
+            ],
+            "look": [
+              0,
+              2.6,
+              0
+            ],
+            "fov": 50
+          }
+        },
+        "move": "static"
+      },
+      "fx": [
+        {
+          "countdown": {
+            "from": 10,
+            "zeroAt": 23.23,
+            "global": true,
+            "label": "MULTIVERSE COLLAPSE"
+          }
+        },
+        {
+          "sfx": "alert",
+          "at": "warned me:",
+          "gain": 0.24
+        }
+      ]
+    },
+    {
+      "set": "system_void",
+      "mood": "night",
+      "in": "cut",
+      "lines": [
+        "'Save this world,",
+        "and everyone you love",
+        "will *disappear.*'"
+      ],
+      "cast": {
+        "zyro": {
+          "spot": "center",
+          "face": "front",
+          "expr": "scared",
+          "do": [
+            {
+              "do": "tremble",
+              "at": "disappear.",
+              "dur": 0.7,
+              "sfx": false
+            }
+          ]
+        }
+      },
+      "props": [
+        {
+          "type": "selection_console",
+          "at": [
+            0,
+            0,
+            1
+          ],
+          "yaw": 0
+        },
+        {
+          "type": "holo_world",
+          "kind": "gold",
+          "at": [
+            -4.4,
+            0,
+            -3.2
+          ],
+          "yaw": 18,
+          "scale": 0.9
+        },
+        {
+          "type": "holo_world",
+          "kind": "friends",
+          "at": [
+            4.4,
+            0,
+            -3.2
+          ],
+          "yaw": -18,
+          "scale": 0.9
+        }
+      ],
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [
+              0,
+              4.4,
+              13
+            ],
+            "look": [
+              0,
+              2.4,
+              -1
+            ],
+            "fov": 52
+          },
+          "to": {
+            "pos": [
+              0,
+              4.1,
+              11
+            ],
+            "look": [
+              0,
+              2.4,
+              -1
+            ],
+            "fov": 52
+          }
+        },
+        "move": "static"
+      },
+      "fx": [
+        {
+          "warning": {
+            "dur": 3.2
+          }
+        },
+        {
+          "countdown": {
+            "from": 10,
+            "zeroAt": 23.23,
+            "global": true,
+            "label": "MULTIVERSE COLLAPSE"
+          }
+        },
+        {
+          "shake": 0.08,
+          "at": "disappear.",
+          "dur": 0.32,
+          "gain": 0.45
+        }
+      ]
+    },
+    {
+      "set": "multiverse_city",
+      "mood": "disaster",
+      "in": "glitch",
+      "lines": [
+        "I *couldn't choose.*"
+      ],
+      "cast": {
+        "zyro": {
+          "spot": "center",
+          "face": "front",
+          "expr": "scared",
+          "do": [
+            {
+              "do": "point",
+              "at": 0,
+              "dur": 0.65,
+              "dir": "forward",
+              "sfx": false
+            },
+            {
+              "do": "headshake",
+              "at": "couldn't choose.+0.15",
+              "dur": 0.65,
+              "sfx": false
+            },
+            {
+              "expr": "sad",
+              "at": "couldn't choose.+0.45"
+            }
+          ]
+        }
+      },
+      "camera": {
+        "on": "zyro",
+        "shot": "close",
+        "angle": "low",
+        "from": "front",
+        "move": "push",
+        "amount": 0.14
+      },
+      "fx": [
+        {
+          "countdown": {
+            "from": 10,
+            "zeroAt": 23.23,
+            "global": true,
+            "label": "MULTIVERSE COLLAPSE"
+          }
+        },
+        {
+          "punch": 0.1,
+          "at": "couldn't choose.",
+          "gain": 0.28
+        }
+      ]
+    },
+    {
+      "set": "multiverse_city",
+      "mood": "disaster",
+      "in": "cut",
+      "lines": [
+        "The countdown",
+        "hit *zero.*"
+      ],
+      "cast": {
+        "zyro": {
+          "spot": "center",
+          "face": "front",
+          "expr": "shock",
+          "do": [
+            {
+              "do": "tremble",
+              "at": 0,
+              "dur": 1.0,
+              "sfx": false
+            }
+          ]
+        }
+      },
+      "props": [
+        {
+          "type": "selection_console",
+          "at": [
+            0,
+            0,
+            3.2
+          ],
+          "yaw": 0,
+          "scale": 0.72
+        }
+      ],
+      "camera": {
+        "on": [
+          0,
+          2.0,
+          3.2
+        ],
+        "shot": "close",
+        "angle": "eye",
+        "from": "front-right",
+        "move": "push",
+        "amount": 0.1
+      },
+      "fx": [
+        {
+          "countdown": {
+            "from": 10,
+            "zeroAt": 23.23,
+            "global": true,
+            "label": "MULTIVERSE COLLAPSE"
+          }
+        },
+        {
+          "shake": 0.14,
+          "at": "zero.",
+          "dur": 0.4,
+          "gain": 0.75
+        },
+        {
+          "fade": "out",
+          "at": "zero.+0.12",
+          "dur": 0.35
+        }
+      ]
+    },
+    {
+      "set": "void",
+      "mood": "night",
+      "in": "cut",
+      "lines": [
+        "But instead",
+        "of *ending…*"
+      ],
+      "cast": {},
+      "camera": {
+        "on": "center",
+        "shot": "wide",
+        "angle": "eye",
+        "from": "front",
+        "move": "static"
+      },
+      "fx": [
+        {
+          "sfx": "thud",
+          "at": 0,
+          "gain": 0.28
+        },
+        {
+          "fade": "in",
+          "at": 0.15,
+          "dur": 0.35
+        }
+      ]
+    },
+    {
+      "set": "system_void",
+      "mood": "night",
+      "in": "glitch",
+      "lines": [
+        "The screen",
+        "*reset.*"
+      ],
+      "cast": {
+        "zyro": {
+          "spot": "center",
+          "face": "front",
+          "expr": "shock"
+        }
+      },
+      "props": [
+        {
+          "type": "selection_console",
+          "at": [
+            0,
+            0,
+            1
+          ],
+          "yaw": 0
+        }
+      ],
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [
+              0,
+              4.4,
+              13
+            ],
+            "look": [
+              0,
+              2.4,
+              0
+            ],
+            "fov": 52
+          },
+          "to": {
+            "pos": [
+              0,
+              4.1,
+              11
+            ],
+            "look": [
+              0,
+              2.4,
+              0
+            ],
+            "fov": 52
+          }
+        },
+        "move": "static"
+      },
+      "fx": [
+        {
+          "resetFlash": {
+            "dur": 0.42
+          },
+          "at": "reset."
+        },
+        {
+          "countdown": {
+            "from": 10,
+            "value": 10,
+            "label": "CYCLE RESTARTED"
+          },
+          "at": "reset."
+        },
+        {
+          "sfx": "impact",
+          "at": "reset.+0.08",
+          "gain": 0.45
+        }
+      ]
+    },
+    {
+      "set": "multiverse_city",
+      "mood": "disaster",
+      "in": "glitch",
+      "matchEnd": true,
+      "lines": [
+        "*TEN SECONDS.*"
+      ],
+      "cast": {
+        "zyro": {
+          "spot": "center",
+          "face": "front",
+          "expr": "nervous",
+          "do": [
+            {
+              "do": "look",
+              "at": 0,
+              "dur": 1.1,
+              "yaw": 0,
+              "down": -0.28,
+              "sfx": false
+            }
+          ]
+        }
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [
+              0,
+              6.0,
+              26
+            ],
+            "look": [
+              0,
+              12,
+              -18
+            ],
+            "fov": 57
+          },
+          "to": {
+            "pos": [
+              0,
+              6.0,
+              26
+            ],
+            "look": [
+              0,
+              12,
+              -18
+            ],
+            "fov": 57
+          }
+        },
+        "handheld": true
+      },
+      "fx": [
+        {
+          "countdown": {
+            "from": 10,
+            "value": 10,
+            "label": "MULTIVERSE COLLAPSE"
+          }
+        },
+        {
+          "sfx": "whoosh_long",
+          "at": 0,
+          "gain": 0.18
+        }
+      ]
+    }
+  ]
+}

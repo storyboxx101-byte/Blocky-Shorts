@@ -1,0 +1,1855 @@
+{
+  "audio": "audio/zyro_shadow_mix.wav",
+  "width": 1080,
+  "height": 1920,
+  "endHoldFrames": 32,
+  "scale": 1,
+  "names": [],
+  "sfx": [],
+  "shots": [
+    {
+      "id": "01_town_shadows_move_in_step",
+      "cue": 0,
+      "set": "nightField",
+      "look": "NIGHT_TOWN",
+      "setParams": {
+        "ground": {
+          "dark": "#101723",
+          "light": "#344052",
+          "straw": "#788193",
+          "strawCount": 160,
+          "repeat": 30
+        },
+        "houses": {
+          "z": -28,
+          "count": 12,
+          "spanX": 82,
+          "wall": "#182131",
+          "roof": "#0e1622",
+          "window": "#d7d4cb",
+          "windowGain": 1.25,
+          "lit": 0.38,
+          "height": [
+            8,
+            14
+          ]
+        }
+      },
+      "shadow": {
+        "focus": [
+          0,
+          3,
+          -5
+        ],
+        "extent": 42
+      },
+      "actors": [
+        {
+          "character": "eli",
+          "pos": [
+            -1.5,
+            -3
+          ],
+          "yaw": 0,
+          "path": [
+            {
+              "u": 0,
+              "pos": [
+                -1.5,
+                -5
+              ]
+            },
+            {
+              "u": 1,
+              "pos": [
+                -1.1,
+                0
+              ]
+            }
+          ],
+          "clips": [
+            {
+              "clip": "walk",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "neutralTalk"
+            }
+          ],
+          "contactShadow": 0.82
+        },
+        {
+          "character": "townie",
+          "pos": [
+            -5.2,
+            -11
+          ],
+          "yaw": 24,
+          "path": [
+            {
+              "u": 0,
+              "pos": [
+                -6,
+                -12
+              ]
+            },
+            {
+              "u": 1,
+              "pos": [
+                -3.7,
+                -9
+              ]
+            }
+          ],
+          "clips": [
+            {
+              "clip": "walk",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "blank"
+            }
+          ],
+          "contactShadow": 0.76
+        },
+        {
+          "character": "townieTwo",
+          "pos": [
+            4.5,
+            -12
+          ],
+          "yaw": -18,
+          "path": [
+            {
+              "u": 0,
+              "pos": [
+                4.7,
+                -13
+              ]
+            },
+            {
+              "u": 1,
+              "pos": [
+                3.4,
+                -8.5
+              ]
+            }
+          ],
+          "clips": [
+            {
+              "clip": "walk",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "blank"
+            }
+          ],
+          "contactShadow": 0.76
+        }
+      ],
+      "camera": {
+        "fov": 52,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              0.6,
+              7.2,
+              17.0
+            ],
+            "target": [
+              0,
+              4.0,
+              -4.0
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              -1.3,
+              6.8,
+              14.5
+            ],
+            "target": [
+              0,
+              3.6,
+              -2.8
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      },
+      "motionBlur": "auto"
+    },
+    {
+      "id": "02_mine_moves_without_me",
+      "cue": 8,
+      "set": "shadowRoom",
+      "look": "MIDNIGHT_ROOM",
+      "shadow": {
+        "focus": [
+          -1.5,
+          3,
+          -3
+        ],
+        "extent": 26
+      },
+      "actors": [
+        {
+          "character": "eli",
+          "pos": [
+            -3.0,
+            0.2
+          ],
+          "yaw": 4,
+          "faces": [
+            {
+              "f": 0,
+              "v": "blank"
+            },
+            {
+              "f": 12,
+              "v": "worried"
+            }
+          ],
+          "blink": false,
+          "contactShadow": 0.84
+        }
+      ],
+      "vfx": [
+        {
+          "type": "doorRig",
+          "pos": [
+            2.65,
+            0,
+            -9.75
+          ],
+          "width": 3.7,
+          "height": 8.0,
+          "initialOpen": 0
+        },
+        {
+          "type": "shadowPuppet",
+          "pos": [
+            -3.55,
+            0,
+            -9.55
+          ],
+          "size": 1.38,
+          "yaw": 0,
+          "keys": [
+            {
+              "f": 0,
+              "pos": [
+                -3.55,
+                0,
+                -9.55
+              ]
+            },
+            {
+              "f": 14,
+              "pos": [
+                -3.55,
+                0,
+                -9.55
+              ],
+              "rightPitch": 148,
+              "rightRoll": 40,
+              "yaw": 0
+            },
+            {
+              "f": 22,
+              "pos": [
+                -3.55,
+                0,
+                -9.55
+              ],
+              "rightPitch": 148,
+              "rightRoll": 68,
+              "yaw": 0
+            },
+            {
+              "f": 31,
+              "pos": [
+                -3.35,
+                0,
+                -9.55
+              ],
+              "rightPitch": 148,
+              "rightRoll": 28,
+              "yaw": 0
+            },
+            {
+              "f": 43,
+              "pos": [
+                -3.15,
+                0,
+                -9.55
+              ],
+              "rightPitch": 148,
+              "rightRoll": 63,
+              "yaw": 0
+            },
+            {
+              "f": 50,
+              "pos": [
+                -3.05,
+                0,
+                -9.55
+              ],
+              "rightPitch": 148,
+              "rightRoll": 28,
+              "yaw": 0
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 45,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              0.7,
+              6.5,
+              16.8
+            ],
+            "target": [
+              -1.7,
+              3.25,
+              -3.5
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              -0.3,
+              6.4,
+              15.5
+            ],
+            "target": [
+              -1.7,
+              3.25,
+              -3.6
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "type": "glitch",
+          "word": 11,
+          "gain": -16
+        }
+      ],
+      "motionBlur": "auto"
+    },
+    {
+      "id": "03_shadow_waves_while_eli_is_still",
+      "cue": 15,
+      "set": "shadowRoom",
+      "look": "MIDNIGHT_ROOM",
+      "shadow": {
+        "focus": [
+          -2.2,
+          3,
+          -3
+        ],
+        "extent": 26
+      },
+      "actors": [
+        {
+          "character": "eli",
+          "pos": [
+            -3.0,
+            0.2
+          ],
+          "yaw": 3,
+          "faces": [
+            {
+              "f": 0,
+              "v": "worried"
+            }
+          ],
+          "blink": false,
+          "contactShadow": 0.84
+        }
+      ],
+      "vfx": [
+        {
+          "type": "doorRig",
+          "pos": [
+            2.65,
+            0,
+            -9.75
+          ],
+          "width": 3.7,
+          "height": 8.0,
+          "initialOpen": 0
+        },
+        {
+          "type": "shadowPuppet",
+          "pos": [
+            -3.55,
+            0,
+            -9.55
+          ],
+          "size": 1.38,
+          "yaw": 0,
+          "keys": [
+            {
+              "f": 0,
+              "pos": [
+                -3.55,
+                0,
+                -9.55
+              ]
+            },
+            {
+              "f": 8,
+              "pos": [
+                -3.55,
+                0,
+                -9.55
+              ],
+              "rightPitch": 150,
+              "rightRoll": 28
+            },
+            {
+              "f": 16,
+              "pos": [
+                -3.55,
+                0,
+                -9.55
+              ],
+              "rightPitch": 150,
+              "rightRoll": 72
+            },
+            {
+              "f": 26,
+              "pos": [
+                -3.55,
+                0,
+                -9.55
+              ],
+              "rightPitch": 150,
+              "rightRoll": 26
+            },
+            {
+              "f": 37,
+              "pos": [
+                -3.55,
+                0,
+                -9.55
+              ],
+              "rightPitch": 150,
+              "rightRoll": 72
+            },
+            {
+              "f": 49,
+              "pos": [
+                -3.45,
+                0,
+                -9.55
+              ],
+              "rightPitch": 150,
+              "rightRoll": 24
+            },
+            {
+              "f": 72,
+              "pos": [
+                -3.35,
+                0,
+                -9.55
+              ],
+              "rightPitch": 145,
+              "rightRoll": 22
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 43,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              -0.4,
+              6.9,
+              15.0
+            ],
+            "target": [
+              -2.0,
+              3.25,
+              -3.0
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              -1.0,
+              6.7,
+              13.9
+            ],
+            "target": [
+              -2.0,
+              3.25,
+              -3.0
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      },
+      "motionBlur": "auto"
+    },
+    {
+      "id": "04_the_shadow_points_to_the_door",
+      "cue": 23,
+      "set": "shadowRoom",
+      "look": "MIDNIGHT_ROOM",
+      "shadow": {
+        "focus": [
+          -0.5,
+          3,
+          -5
+        ],
+        "extent": 26
+      },
+      "actors": [
+        {
+          "character": "eli",
+          "pos": [
+            -3.0,
+            0.2
+          ],
+          "yaw": 8,
+          "faces": [
+            {
+              "f": 0,
+              "v": "worried"
+            }
+          ],
+          "look": [
+            0.045,
+            0
+          ],
+          "blink": false,
+          "contactShadow": 0.84
+        }
+      ],
+      "vfx": [
+        {
+          "type": "doorRig",
+          "pos": [
+            2.65,
+            0,
+            -9.75
+          ],
+          "width": 3.7,
+          "height": 8.0,
+          "initialOpen": 0
+        },
+        {
+          "type": "shadowPuppet",
+          "pos": [
+            -3.55,
+            0,
+            -9.55
+          ],
+          "size": 1.38,
+          "keys": [
+            {
+              "f": 0,
+              "pos": [
+                -3.55,
+                0,
+                -9.55
+              ]
+            },
+            {
+              "f": 8,
+              "pos": [
+                -3.35,
+                0,
+                -9.55
+              ],
+              "yaw": 22,
+              "leftPitch": 40,
+              "leftRoll": 12
+            },
+            {
+              "f": 16,
+              "pos": [
+                -3.1,
+                0,
+                -9.55
+              ],
+              "yaw": 38,
+              "leftPitch": 65,
+              "leftRoll": 16
+            },
+            {
+              "f": 32,
+              "pos": [
+                -2.8,
+                0,
+                -9.55
+              ],
+              "yaw": 38,
+              "leftPitch": 65,
+              "leftRoll": 16
+            },
+            {
+              "f": 49,
+              "pos": [
+                -2.8,
+                0,
+                -9.55
+              ],
+              "yaw": 38,
+              "leftPitch": 65,
+              "leftRoll": 16
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 55,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              0.1,
+              7.0,
+              16.2
+            ],
+            "target": [
+              -1.5,
+              3.25,
+              -3.0
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              1.25,
+              6.4,
+              13.4
+            ],
+            "target": [
+              0.65,
+              3.25,
+              -5.6
+            ],
+            "ease": "easeOutQuad"
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "type": "alert",
+          "word": 25,
+          "gain": -18
+        }
+      ],
+      "motionBlur": "auto"
+    },
+    {
+      "id": "05_eli_laughs_then_hears_the_latch",
+      "cue": 30,
+      "set": "shadowRoom",
+      "look": "MIDNIGHT_ROOM",
+      "shadow": {
+        "focus": [
+          -1.5,
+          3,
+          -3
+        ],
+        "extent": 26
+      },
+      "actors": [
+        {
+          "character": "eli",
+          "pos": [
+            -3.0,
+            0.2
+          ],
+          "yaw": 0,
+          "faces": [
+            {
+              "f": 0,
+              "v": "laugh"
+            },
+            {
+              "f": 22,
+              "v": "worried"
+            }
+          ],
+          "look": [
+            0.045,
+            0
+          ],
+          "blink": false,
+          "contactShadow": 0.84
+        }
+      ],
+      "vfx": [
+        {
+          "type": "doorRig",
+          "pos": [
+            2.65,
+            0,
+            -9.75
+          ],
+          "width": 3.7,
+          "height": 8.0,
+          "initialOpen": 0
+        },
+        {
+          "type": "shadowPuppet",
+          "pos": [
+            -3.55,
+            0,
+            -9.55
+          ],
+          "size": 1.38,
+          "keys": [
+            {
+              "f": 0,
+              "pos": [
+                -3.55,
+                0,
+                -9.55
+              ]
+            },
+            {
+              "f": 28,
+              "pos": [
+                -3.55,
+                0,
+                -9.55
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 45,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              -0.6,
+              5.8,
+              14.6
+            ],
+            "target": [
+              -2.0,
+              2.95,
+              -2.6
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              0.0,
+              5.7,
+              13.6
+            ],
+            "target": [
+              -1.3,
+              2.95,
+              -3.1
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "motionBlur": "auto"
+    },
+    {
+      "id": "06_macro_handle_turns",
+      "cue": 34,
+      "set": "shadowRoom",
+      "look": "MIDNIGHT_ROOM",
+      "shadow": {
+        "focus": [
+          4.5,
+          3.5,
+          -9
+        ],
+        "extent": 22
+      },
+      "actors": [],
+      "vfx": [
+        {
+          "type": "doorRig",
+          "pos": [
+            2.65,
+            0,
+            -9.75
+          ],
+          "width": 3.7,
+          "height": 8.0,
+          "initialOpen": 0,
+          "turnAt": 0,
+          "turnDuration": 10,
+          "openAt": 22,
+          "openDuration": 14,
+          "openDegrees": -28
+        }
+      ],
+      "camera": {
+        "fov": 38,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              5.3,
+              4.5,
+              3.8
+            ],
+            "target": [
+              4.75,
+              3.5,
+              -9.75
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              5.25,
+              4.1,
+              2.4
+            ],
+            "target": [
+              4.9,
+              3.5,
+              -9.75
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "type": "tick",
+          "word": 34,
+          "gain": -19
+        }
+      ],
+      "motionBlur": "auto"
+    },
+    {
+      "id": "07_a_second_shadow_slips_under",
+      "cue": 37,
+      "set": "shadowRoom",
+      "look": "MIDNIGHT_ROOM",
+      "shadow": {
+        "focus": [
+          1.0,
+          2.5,
+          -5
+        ],
+        "extent": 25
+      },
+      "actors": [
+        {
+          "character": "eli",
+          "pos": [
+            -3.0,
+            0.2
+          ],
+          "yaw": 12,
+          "faces": [
+            {
+              "f": 0,
+              "v": "nervous"
+            }
+          ],
+          "look": [
+            0.05,
+            0.02
+          ],
+          "blink": false,
+          "contactShadow": 0.84
+        }
+      ],
+      "vfx": [
+        {
+          "type": "doorRig",
+          "pos": [
+            2.65,
+            0,
+            -9.75
+          ],
+          "width": 3.7,
+          "height": 8.0,
+          "initialOpen": -28,
+          "openAt": 36,
+          "openDuration": 28,
+          "openDegrees": -28
+        },
+        {
+          "type": "shadowPuppet",
+          "pos": [
+            -3.55,
+            0,
+            -9.55
+          ],
+          "size": 1.38,
+          "keys": [
+            {
+              "f": 0,
+              "pos": [
+                -3.55,
+                0,
+                -9.55
+              ]
+            },
+            {
+              "f": 76,
+              "pos": [
+                -3.55,
+                0,
+                -9.55
+              ]
+            }
+          ]
+        },
+        {
+          "type": "creepingShadow",
+          "from": [
+            4.7,
+            0.045,
+            -9.25
+          ],
+          "to": [
+            1.0,
+            0.045,
+            -4.55
+          ],
+          "start": 0,
+          "duration": 58,
+          "opacity": 0.96
+        }
+      ],
+      "camera": {
+        "fov": 45,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              0.5,
+              2.8,
+              9.8
+            ],
+            "target": [
+              1.1,
+              0.45,
+              -5.8
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              0.4,
+              3.2,
+              8.1
+            ],
+            "target": [
+              1.5,
+              0.65,
+              -5.0
+            ],
+            "ease": "easeOutQuad"
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "type": "whoosh_long",
+          "word": 41,
+          "gain": -17
+        }
+      ],
+      "motionBlur": "auto"
+    },
+    {
+      "id": "08_her_shadow_rips_free_and_fights",
+      "cue": 43,
+      "set": "shadowRoom",
+      "look": "MIDNIGHT_ROOM",
+      "shadow": {
+        "focus": [
+          0.5,
+          3.5,
+          -4.5
+        ],
+        "extent": 28
+      },
+      "actors": [
+        {
+          "character": "eli",
+          "pos": [
+            -3.15,
+            0.1
+          ],
+          "yaw": 0,
+          "faces": [
+            {
+              "f": 0,
+              "v": "scream"
+            },
+            {
+              "f": 72,
+              "v": "worried"
+            }
+          ],
+          "look": [
+            0.04,
+            0
+          ],
+          "blink": false,
+          "contactShadow": 0.84
+        }
+      ],
+      "vfx": [
+        {
+          "type": "doorRig",
+          "pos": [
+            2.65,
+            0,
+            -9.75
+          ],
+          "width": 3.7,
+          "height": 8.0,
+          "initialOpen": -72
+        },
+        {
+          "type": "shadowPuppet",
+          "pos": [
+            -3.15,
+            0.06,
+            -0.45
+          ],
+          "size": 1.0,
+          "keys": [
+            {
+              "f": 0,
+              "pos": [
+                -3.15,
+                0.06,
+                -0.45
+              ],
+              "scaleY": 0.04,
+              "yaw": 0
+            },
+            {
+              "f": 8,
+              "pos": [
+                -3.15,
+                0.06,
+                -0.48
+              ],
+              "scaleY": 0.23,
+              "yaw": 0,
+              "rightPitch": 20
+            },
+            {
+              "f": 16,
+              "pos": [
+                -3.0,
+                0,
+                -0.8
+              ],
+              "scaleY": 0.88,
+              "yaw": 12,
+              "rightPitch": 148,
+              "rightRoll": 55,
+              "leftPitch": -25,
+              "torsoPitch": -8
+            },
+            {
+              "f": 27,
+              "pos": [
+                -2.3,
+                0,
+                -1.7
+              ],
+              "scaleY": 1,
+              "yaw": 28,
+              "rightPitch": 122,
+              "rightRoll": 42,
+              "leftPitch": -32,
+              "leftRoll": -20,
+              "leftHip": 32,
+              "rightHip": -20,
+              "torsoPitch": -12
+            },
+            {
+              "f": 39,
+              "pos": [
+                -0.1,
+                0,
+                -3.4
+              ],
+              "scaleY": 1,
+              "yaw": 52,
+              "rightPitch": 95,
+              "rightRoll": 30,
+              "leftPitch": -15,
+              "leftRoll": -28,
+              "leftHip": 45,
+              "rightHip": -35,
+              "torsoPitch": -16
+            },
+            {
+              "f": 52,
+              "pos": [
+                2.9,
+                0,
+                -7.55
+              ],
+              "scaleY": 1,
+              "yaw": 82,
+              "rightPitch": 120,
+              "rightRoll": 25,
+              "leftPitch": -45,
+              "leftRoll": -28,
+              "leftHip": 20,
+              "rightHip": -10,
+              "torsoPitch": -10
+            },
+            {
+              "f": 61,
+              "pos": [
+                3.3,
+                0,
+                -7.85
+              ],
+              "scaleY": 1,
+              "yaw": 120,
+              "rightPitch": 88,
+              "rightRoll": 20,
+              "leftPitch": -20,
+              "leftRoll": -40,
+              "torsoPitch": 10
+            },
+            {
+              "f": 71,
+              "pos": [
+                1.0,
+                0,
+                -5.4
+              ],
+              "scaleY": 1,
+              "yaw": 142,
+              "rightPitch": 28,
+              "rightRoll": 55,
+              "leftPitch": 28,
+              "leftRoll": -55,
+              "torsoPitch": 0
+            },
+            {
+              "f": 82,
+              "pos": [
+                0.8,
+                0,
+                -5.2
+              ],
+              "scaleY": 1,
+              "yaw": 142,
+              "rightPitch": 18,
+              "rightRoll": 48,
+              "leftPitch": 18,
+              "leftRoll": -48,
+              "torsoPitch": 0
+            }
+          ]
+        },
+        {
+          "type": "ownerlessEntity",
+          "pos": [
+            4.52,
+            0,
+            -9.72
+          ],
+          "size": 1.0,
+          "keys": [
+            {
+              "f": 0,
+              "pos": [
+                4.8,
+                0,
+                -10.1
+              ],
+              "scaleY": 0.1,
+              "yaw": -8
+            },
+            {
+              "f": 18,
+              "pos": [
+                4.8,
+                0,
+                -10.1
+              ],
+              "scaleY": 0.92,
+              "yaw": -8
+            },
+            {
+              "f": 38,
+              "pos": [
+                4.75,
+                0,
+                -9.55
+              ],
+              "scaleY": 1.0,
+              "yaw": -8
+            },
+            {
+              "f": 58,
+              "pos": [
+                4.75,
+                0,
+                -9.55
+              ],
+              "scaleY": 1.0,
+              "yaw": -8
+            },
+            {
+              "f": 82,
+              "pos": [
+                4.75,
+                0,
+                -9.55
+              ],
+              "scaleY": 1.0,
+              "yaw": -8
+            }
+          ]
+        },
+        {
+          "type": "impactPulse",
+          "pos": [
+            3.25,
+            0.07,
+            -7.7
+          ],
+          "start": 51,
+          "duration": 19,
+          "count": 3
+        }
+      ],
+      "camera": {
+        "fov": 46,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              0.9,
+              4.1,
+              10.6
+            ],
+            "target": [
+              0.1,
+              2.35,
+              -4.0
+            ]
+          },
+          {
+            "u": 0.52,
+            "pos": [
+              1.0,
+              5.6,
+              13.6
+            ],
+            "target": [
+              0.5,
+              2.95,
+              -4.6
+            ],
+            "ease": "easeOutQuad"
+          },
+          {
+            "u": 1,
+            "pos": [
+              -0.4,
+              6.2,
+              13.0
+            ],
+            "target": [
+              0.2,
+              3.05,
+              -3.7
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ],
+        "shake": [
+          {
+            "f0": 49,
+            "f1": 65,
+            "ampDeg": [
+              0.35,
+              0.26
+            ],
+            "mode": "random",
+            "decay": 0.89,
+            "bursts": 2
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "type": "swish",
+          "word": 45,
+          "gain": -15
+        },
+        {
+          "type": "impact",
+          "word": 51,
+          "gain": -13
+        }
+      ],
+      "motionBlur": "auto"
+    },
+    {
+      "id": "09_realization_the_shadow_stands_guard",
+      "cue": 53,
+      "set": "shadowRoom",
+      "look": "MIDNIGHT_ROOM",
+      "shadow": {
+        "focus": [
+          0.3,
+          3.4,
+          -4.8
+        ],
+        "extent": 27
+      },
+      "actors": [
+        {
+          "character": "eli",
+          "pos": [
+            -3.15,
+            0.1
+          ],
+          "yaw": 10,
+          "faces": [
+            {
+              "f": 0,
+              "v": "nervous"
+            },
+            {
+              "f": 17,
+              "v": "worried"
+            }
+          ],
+          "look": [
+            0.045,
+            0
+          ],
+          "blink": false,
+          "contactShadow": 0.84
+        }
+      ],
+      "vfx": [
+        {
+          "type": "doorRig",
+          "pos": [
+            2.65,
+            0,
+            -9.75
+          ],
+          "width": 3.7,
+          "height": 8.0,
+          "initialOpen": -72
+        },
+        {
+          "type": "shadowPuppet",
+          "pos": [
+            0.8,
+            0,
+            -5.2
+          ],
+          "size": 1.0,
+          "yaw": 142,
+          "keys": [
+            {
+              "f": 0,
+              "pos": [
+                0.8,
+                0,
+                -5.2
+              ],
+              "yaw": 142,
+              "rightPitch": 18,
+              "rightRoll": 48,
+              "leftPitch": 18,
+              "leftRoll": -48
+            },
+            {
+              "f": 32,
+              "pos": [
+                0.8,
+                0,
+                -5.2
+              ],
+              "yaw": 142,
+              "rightPitch": 18,
+              "rightRoll": 48,
+              "leftPitch": 18,
+              "leftRoll": -48
+            }
+          ]
+        },
+        {
+          "type": "ownerlessEntity",
+          "pos": [
+            4.75,
+            0,
+            -9.55
+          ],
+          "size": 1.0,
+          "keys": [
+            {
+              "f": 0,
+              "pos": [
+                4.75,
+                0,
+                -9.55
+              ],
+              "scaleY": 1,
+              "yaw": -8
+            },
+            {
+              "f": 32,
+              "pos": [
+                4.75,
+                0,
+                -9.55
+              ],
+              "scaleY": 1,
+              "yaw": -8
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 44,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              0.5,
+              6.1,
+              14.6
+            ],
+            "target": [
+              0.1,
+              3.25,
+              -3.8
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              -0.5,
+              6.0,
+              13.8
+            ],
+            "target": [
+              0.2,
+              3.25,
+              -4.0
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "motionBlur": "auto"
+    },
+    {
+      "id": "10_she_was_protecting_me",
+      "cue": 57,
+      "set": "shadowRoom",
+      "look": "MIDNIGHT_ROOM",
+      "shadow": {
+        "focus": [
+          0.4,
+          3.6,
+          -4.5
+        ],
+        "extent": 27
+      },
+      "actors": [
+        {
+          "character": "eli",
+          "pos": [
+            -3.15,
+            0.1
+          ],
+          "yaw": 12,
+          "faces": [
+            {
+              "f": 0,
+              "v": "worried"
+            }
+          ],
+          "look": [
+            0.045,
+            0
+          ],
+          "blink": false,
+          "contactShadow": 0.84
+        }
+      ],
+      "vfx": [
+        {
+          "type": "doorRig",
+          "pos": [
+            2.65,
+            0,
+            -9.75
+          ],
+          "width": 3.7,
+          "height": 8.0,
+          "initialOpen": -74
+        },
+        {
+          "type": "shadowPuppet",
+          "pos": [
+            0.8,
+            0,
+            -5.2
+          ],
+          "size": 1.0,
+          "yaw": 142,
+          "keys": [
+            {
+              "f": 0,
+              "pos": [
+                0.8,
+                0,
+                -5.2
+              ],
+              "yaw": 142,
+              "rightPitch": 18,
+              "rightRoll": 48,
+              "leftPitch": 18,
+              "leftRoll": -48
+            },
+            {
+              "f": 42,
+              "pos": [
+                0.8,
+                0,
+                -5.2
+              ],
+              "yaw": 142,
+              "rightPitch": 18,
+              "rightRoll": 48,
+              "leftPitch": 18,
+              "leftRoll": -48
+            },
+            {
+              "f": 86,
+              "pos": [
+                0.8,
+                0,
+                -5.2
+              ],
+              "yaw": 142,
+              "rightPitch": 18,
+              "rightRoll": 48,
+              "leftPitch": 18,
+              "leftRoll": -48
+            }
+          ]
+        },
+        {
+          "type": "ownerlessEntity",
+          "pos": [
+            4.75,
+            0,
+            -9.55
+          ],
+          "size": 1.0,
+          "keys": [
+            {
+              "f": 0,
+              "pos": [
+                4.75,
+                0,
+                -9.55
+              ],
+              "scaleY": 0.58,
+              "yaw": -8
+            },
+            {
+              "f": 86,
+              "pos": [
+                4.75,
+                0,
+                -9.55
+              ],
+              "scaleY": 0.68,
+              "yaw": -8
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 44,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              0.4,
+              6.0,
+              14.4
+            ],
+            "target": [
+              0.1,
+              3.25,
+              -4.0
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              0.4,
+              5.6,
+              12.4
+            ],
+            "target": [
+              0.4,
+              3.25,
+              -4.6
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      },
+      "motionBlur": "auto"
+    },
+    {
+      "id": "11_the_thing_has_no_shadow",
+      "cue": 68,
+      "set": "shadowRoom",
+      "look": "MIDNIGHT_ROOM",
+      "shadow": {
+        "focus": [
+          0.4,
+          3.8,
+          -4.5
+        ],
+        "extent": 27
+      },
+      "actors": [
+        {
+          "character": "eli",
+          "pos": [
+            -2.35,
+            0.1
+          ],
+          "yaw": 16,
+          "faces": [
+            {
+              "f": 0,
+              "v": "worried"
+            }
+          ],
+          "look": [
+            0.05,
+            0.01
+          ],
+          "blink": false,
+          "contactShadow": 0.84
+        }
+      ],
+      "vfx": [
+        {
+          "type": "doorRig",
+          "pos": [
+            2.65,
+            0,
+            -9.75
+          ],
+          "width": 3.7,
+          "height": 8.0,
+          "initialOpen": -82
+        },
+        {
+          "type": "shadowPuppet",
+          "pos": [
+            0.8,
+            0,
+            -5.2
+          ],
+          "size": 1.0,
+          "yaw": 142,
+          "keys": [
+            {
+              "f": 0,
+              "pos": [
+                0.8,
+                0,
+                -5.2
+              ],
+              "yaw": 142,
+              "rightPitch": 18,
+              "rightRoll": 48,
+              "leftPitch": 18,
+              "leftRoll": -48
+            },
+            {
+              "f": 121,
+              "pos": [
+                0.8,
+                0,
+                -5.2
+              ],
+              "yaw": 142,
+              "rightPitch": 18,
+              "rightRoll": 48,
+              "leftPitch": 18,
+              "leftRoll": -48
+            }
+          ]
+        },
+        {
+          "type": "ownerlessEntity",
+          "pos": [
+            4.45,
+            0,
+            -9.1
+          ],
+          "size": 1.0,
+          "keys": [
+            {
+              "f": 0,
+              "pos": [
+                4.75,
+                0,
+                -9.55
+              ],
+              "scaleY": 0.92,
+              "yaw": -8
+            },
+            {
+              "f": 10,
+              "pos": [
+                4.75,
+                0,
+                -9.55
+              ],
+              "scaleY": 0.92,
+              "yaw": -8
+            },
+            {
+              "f": 54,
+              "pos": [
+                4.7,
+                0,
+                -8.6
+              ],
+              "scaleY": 1.0,
+              "yaw": -8
+            },
+            {
+              "f": 90,
+              "pos": [
+                4.7,
+                0,
+                -8.6
+              ],
+              "scaleY": 1.0,
+              "yaw": -8
+            },
+            {
+              "f": 121,
+              "pos": [
+                4.7,
+                0,
+                -8.6
+              ],
+              "scaleY": 1.0,
+              "yaw": -8
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 48,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              0.2,
+              7.0,
+              17.4
+            ],
+            "target": [
+              0.5,
+              3.35,
+              -4.0
+            ]
+          },
+          {
+            "u": 0.55,
+            "pos": [
+              0.4,
+              6.5,
+              16.2
+            ],
+            "target": [
+              0.6,
+              3.45,
+              -4.2
+            ],
+            "ease": "easeOutQuad"
+          },
+          {
+            "u": 1,
+            "pos": [
+              0.7,
+              6.1,
+              15.6
+            ],
+            "target": [
+              0.7,
+              3.35,
+              -4.0
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "type": "riser",
+          "at": 0,
+          "lead": 0.58,
+          "gain": -18
+        },
+        {
+          "type": "night_hit",
+          "word": 70,
+          "gain": -16
+        }
+      ],
+      "motionBlur": "auto"
+    }
+  ]
+}

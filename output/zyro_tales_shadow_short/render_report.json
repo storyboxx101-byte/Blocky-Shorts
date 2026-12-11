@@ -1,0 +1,59 @@
+{
+  "project": "Zyro Tales — The Shadow That Stayed",
+  "artifact": "zyro_tales_shadow_short.mp4",
+  "artifact_sha256": "cdea864bb53ad7a84c66bb97a12895f3bd511f37bdec22b836a297041c882132",
+  "artifact_size_bytes": 7000059,
+  "video": {
+    "container": "MP4",
+    "codec": "H.264 High",
+    "resolution": "1080x1920",
+    "frame_rate": 30,
+    "frame_count": 714,
+    "duration_seconds": 23.8,
+    "pixel_format": "4:2:0"
+  },
+  "audio": {
+    "codec": "AAC-LC",
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "decoded_track_duration_seconds": 23.808,
+    "speech_end_seconds": 22.727,
+    "last_sound_above_minus_50_dbfs_seconds": 22.73,
+    "silent_picture_hold_seconds": 1.07,
+    "decoded_peak_dbfs": -3.03,
+    "median_100ms_rms_dbfs": -16.09,
+    "human_listening_performed": false,
+    "human_listening_note": "Not performed in this sandbox. The delivered AAC was decoded, level-checked, and automatically re-transcribed for word-onset alignment."
+  },
+  "story": {
+    "shots": 11,
+    "word_captions": 78,
+    "srt_cues": 10,
+    "sound_effects": 8,
+    "cast_members": 3
+  },
+  "automated_qc": {
+    "typescript_typecheck": "passed",
+    "story_build": "passed",
+    "cast_validation": "passed",
+    "video_decode": "passed",
+    "caption_switches": {
+      "expected": 77,
+      "detected": 77,
+      "exact_frame_matches": 77,
+      "blank_frames_after_first_caption": 0
+    },
+    "shot_cuts": {
+      "expected_count": 10,
+      "largest_picture_change_at_expected_frame_for_all_cuts": true,
+      "cut_frames": [79, 130, 202, 251, 280, 316, 392, 474, 507, 593]
+    },
+    "final_audio_retranscription": {
+      "model": "faster-whisper small, CPU int8, local model",
+      "word_count": 78,
+      "caption_minus_spoken_onset_median_ms": -3,
+      "worst_absolute_offset_ms": 67
+    },
+    "visual_review_contact_sheet": "qc_contact_sheet.jpg"
+  }
+}

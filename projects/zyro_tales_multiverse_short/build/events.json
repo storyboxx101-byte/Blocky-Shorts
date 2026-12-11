@@ -1,0 +1,242 @@
+[
+ {
+  "t": 0,
+  "sfx": "tick",
+  "gain": 0.16,
+  "why": "countdown"
+ },
+ {
+  "t": 0,
+  "sfx": "whoosh_long",
+  "gain": 0.28,
+  "why": "sfx"
+ },
+ {
+  "t": 0.797,
+  "sfx": "impact",
+  "gain": 0.38500000000000006,
+  "why": "shake"
+ },
+ {
+  "t": 2.323,
+  "sfx": "tick",
+  "gain": 0.16,
+  "why": "countdown"
+ },
+ {
+  "t": 4.249,
+  "sfx": "whoosh",
+  "gain": 0.8,
+  "why": "transition"
+ },
+ {
+  "t": 4.249,
+  "sfx": "riser",
+  "gain": 0.2,
+  "why": "sfx"
+ },
+ {
+  "t": 4.646,
+  "sfx": "tick",
+  "gain": 0.16,
+  "why": "countdown"
+ },
+ {
+  "t": 5.78,
+  "sfx": "whoosh",
+  "gain": 0.8,
+  "why": "transition"
+ },
+ {
+  "t": 6.537,
+  "sfx": "sparkle",
+  "gain": 0.2,
+  "why": "sfx"
+ },
+ {
+  "t": 6.969,
+  "sfx": "tick",
+  "gain": 0.16,
+  "why": "countdown"
+ },
+ {
+  "t": 7.277,
+  "sfx": "whoosh",
+  "gain": 0.8,
+  "why": "transition"
+ },
+ {
+  "t": 7.277,
+  "sfx": "day_chime",
+  "gain": 0.14,
+  "why": "sfx"
+ },
+ {
+  "t": 9.292,
+  "sfx": "tick",
+  "gain": 0.16,
+  "why": "countdown"
+ },
+ {
+  "t": 9.73,
+  "sfx": "whoosh",
+  "gain": 0.8,
+  "why": "transition"
+ },
+ {
+  "t": 9.73,
+  "sfx": "whoosh_long",
+  "gain": 0.16,
+  "why": "sfx"
+ },
+ {
+  "t": 11.615,
+  "sfx": "tick",
+  "gain": 0.16,
+  "why": "countdown"
+ },
+ {
+  "t": 12.7,
+  "sfx": "sparkle",
+  "gain": 0.22400000000000003,
+  "why": "sparkle"
+ },
+ {
+  "t": 12.7,
+  "sfx": "whoosh",
+  "gain": 1,
+  "why": "whip"
+ },
+ {
+  "t": 13.457,
+  "sfx": "sparkle",
+  "gain": 0.17600000000000002,
+  "why": "glint"
+ },
+ {
+  "t": 13.938,
+  "sfx": "tick",
+  "gain": 0.16,
+  "why": "countdown"
+ },
+ {
+  "t": 14.98,
+  "sfx": "night_hit",
+  "gain": 0.12,
+  "why": "sfx"
+ },
+ {
+  "t": 16.261,
+  "sfx": "tick",
+  "gain": 0.16,
+  "why": "countdown"
+ },
+ {
+  "t": 16.83,
+  "sfx": "glitch",
+  "gain": 0.8,
+  "why": "transition"
+ },
+ {
+  "t": 17.732,
+  "sfx": "alert",
+  "gain": 0.24,
+  "why": "sfx"
+ },
+ {
+  "t": 18.396,
+  "sfx": "alert",
+  "gain": 0.45,
+  "why": "warning"
+ },
+ {
+  "t": 18.584,
+  "sfx": "tick",
+  "gain": 0.16,
+  "why": "countdown"
+ },
+ {
+  "t": 20.439,
+  "sfx": "impact",
+  "gain": 0.25200000000000006,
+  "why": "shake"
+ },
+ {
+  "t": 20.907,
+  "sfx": "tick",
+  "gain": 0.16,
+  "why": "countdown"
+ },
+ {
+  "t": 21.542,
+  "sfx": "glitch",
+  "gain": 0.8,
+  "why": "transition"
+ },
+ {
+  "t": 21.542,
+  "sfx": "swish",
+  "gain": 0.196,
+  "why": "punch"
+ },
+ {
+  "t": 22.944,
+  "sfx": "impact",
+  "gain": 0.7350000000000001,
+  "why": "shake"
+ },
+ {
+  "t": 23.23,
+  "sfx": "impact",
+  "gain": 0.5,
+  "why": "countdown"
+ },
+ {
+  "t": 23.6,
+  "sfx": "thud",
+  "gain": 0.28,
+  "why": "sfx"
+ },
+ {
+  "t": 24.942,
+  "sfx": "glitch",
+  "gain": 0.8,
+  "why": "transition"
+ },
+ {
+  "t": 25.412,
+  "sfx": "glitch",
+  "gain": 0.55,
+  "why": "resetFlash"
+ },
+ {
+  "t": 25.412,
+  "sfx": "tick",
+  "gain": 0.2,
+  "why": "countdown"
+ },
+ {
+  "t": 25.492,
+  "sfx": "impact",
+  "gain": 0.45,
+  "why": "sfx"
+ },
+ {
+  "t": 25.852,
+  "sfx": "glitch",
+  "gain": 0.8,
+  "why": "transition"
+ },
+ {
+  "t": 25.852,
+  "sfx": "tick",
+  "gain": 0.2,
+  "why": "countdown"
+ },
+ {
+  "t": 25.852,
+  "sfx": "whoosh_long",
+  "gain": 0.18,
+  "why": "sfx"
+ }
+]

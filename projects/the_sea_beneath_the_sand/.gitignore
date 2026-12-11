@@ -1,0 +1,8 @@
+build/frames/
+build/preview/
+build/mix.wav
+build/mix_raw.wav
+audio/*.wav
+references/
+__pycache__/
+*.pyc

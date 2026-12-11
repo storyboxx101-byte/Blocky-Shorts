@@ -1,0 +1,200 @@
+[
+ {
+  "t": 0,
+  "sfx": "wind",
+  "gain": 0.25,
+  "why": "sfx"
+ },
+ {
+  "t": 6.643,
+  "sfx": "sparkle",
+  "gain": 0.16000000000000003,
+  "why": "glint"
+ },
+ {
+  "t": 15.643,
+  "sfx": "shell_ring",
+  "gain": 0.25,
+  "why": "pulse"
+ },
+ {
+  "t": 25.29,
+  "sfx": "night_hit",
+  "gain": 0.18,
+  "why": "sfx"
+ },
+ {
+  "t": 33.45,
+  "sfx": "impact",
+  "gain": 0.25,
+  "why": "sfx"
+ },
+ {
+  "t": 40.6,
+  "sfx": "drip",
+  "gain": 0.3,
+  "why": "sfx"
+ },
+ {
+  "t": 55.24,
+  "sfx": "whoosh_long",
+  "gain": 0.3,
+  "why": "sfx"
+ },
+ {
+  "t": 60.22,
+  "sfx": "song_wave",
+  "gain": 0.22,
+  "why": "sfx"
+ },
+ {
+  "t": 105.242,
+  "sfx": "song_wave",
+  "gain": 0.25,
+  "why": "sfx"
+ },
+ {
+  "t": 106.9,
+  "sfx": "song_wave",
+  "gain": 0.3,
+  "why": "song"
+ },
+ {
+  "t": 118.033,
+  "sfx": "shell_ring",
+  "gain": 0.22,
+  "why": "pulse"
+ },
+ {
+  "t": 143.983,
+  "sfx": "impact",
+  "gain": 0.7840000000000001,
+  "why": "shake"
+ },
+ {
+  "t": 146.462,
+  "sfx": "riser",
+  "gain": 0.35,
+  "why": "sfx"
+ },
+ {
+  "t": 148.429,
+  "sfx": "whoosh_long",
+  "gain": 0.55,
+  "why": "sfx"
+ },
+ {
+  "t": 153.412,
+  "sfx": "impact",
+  "gain": 0.9,
+  "why": "shake"
+ },
+ {
+  "t": 154.404,
+  "sfx": "thud",
+  "gain": 1,
+  "why": "fall"
+ },
+ {
+  "t": 159.202,
+  "sfx": "whoosh_long",
+  "gain": 0.65,
+  "why": "sfx"
+ },
+ {
+  "t": 166.7,
+  "sfx": "shell_ring",
+  "gain": 0.15,
+  "why": "pulse"
+ },
+ {
+  "t": 172.81,
+  "sfx": "shell_ring",
+  "gain": 0.35,
+  "why": "pulse"
+ },
+ {
+  "t": 184.288,
+  "sfx": "shell_ring",
+  "gain": 0.7,
+  "why": "pulse"
+ },
+ {
+  "t": 184.768,
+  "sfx": "impact",
+  "gain": 0.9,
+  "why": "slam"
+ },
+ {
+  "t": 187.27,
+  "sfx": "song_wave",
+  "gain": 0.65,
+  "why": "song"
+ },
+ {
+  "t": 191.03,
+  "sfx": "song_wave",
+  "gain": 0.75,
+  "why": "song"
+ },
+ {
+  "t": 195.2,
+  "sfx": "song_wave",
+  "gain": 0.7,
+  "why": "song"
+ },
+ {
+  "t": 199.17,
+  "sfx": "impact",
+  "gain": 0.63,
+  "why": "shake"
+ },
+ {
+  "t": 201.84,
+  "sfx": "riser",
+  "gain": 0.25,
+  "why": "sfx"
+ },
+ {
+  "t": 205.13,
+  "sfx": "song_wave",
+  "gain": 0.3,
+  "why": "sfx"
+ },
+ {
+  "t": 228.236,
+  "sfx": "sparkle",
+  "gain": 0.2,
+  "why": "glint"
+ },
+ {
+  "t": 241.792,
+  "sfx": "shell_ring",
+  "gain": 0.35,
+  "why": "pulse"
+ },
+ {
+  "t": 245.132,
+  "sfx": "night_hit",
+  "gain": 0.3,
+  "why": "sfx"
+ },
+ {
+  "t": 245.132,
+  "sfx": "shell_ring",
+  "gain": 0.25,
+  "why": "pulse"
+ },
+ {
+  "t": 246.274,
+  "sfx": "sparkle",
+  "gain": 0.4,
+  "why": "glint"
+ },
+ {
+  "t": 246.274,
+  "sfx": "song_wave",
+  "gain": 0.75,
+  "why": "sfx"
+ }
+]
