@@ -1,0 +1,100 @@
+{
+  "title": "Zyro Tales \u2014 The Shadow That Stayed",
+  "created_before_production": true,
+  "format": {
+    "aspect_ratio": "9:16",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "target_duration_seconds": "23\u201330"
+  },
+  "assets": [
+    {
+      "id": "narration",
+      "source": "Roblx-2026-12-11-18-52-In-my-town,-everyone's-shadow-copies-their-movem.mp3",
+      "working_copy": "studio/projects/shadow/audio/narration_source.mp3",
+      "sha256": "b810d1927e509e585f32404c7f2ba5074bf7f61aed563ad327252eb27851163b",
+      "duration_seconds": 22.7266,
+      "use": "Voice track, kept in its original wording, order, speed, and full duration. Only level and mix are changed; no rewrite, re-record, stretch, or trim."
+    },
+    {
+      "id": "dreamcore_music",
+      "source": "ytmp3free.cc_in-this-town-dreamcore-roblox-nostalgia-in-this-world-youtubemp3free.org.mp3",
+      "working_copy": "studio/projects/shadow/audio/dreamcore_source.mp3",
+      "sha256": "5016c4a84161975e5291a52bd3987019c2353fc368966064ed4529c736c8a7d9",
+      "duration_seconds": 182.41,
+      "use": "Dreamcore bed from the start of the supplied track, mixed well under narration and stopped with the source recording."
+    },
+    {
+      "id": "glitch",
+      "source": "blocky-shorts/assets/sfx/glitch.wav",
+      "sha256": "6f8fb80143a6333164b5a538d62e3b1a9a4d06d0548e8aa80e82157f35f622a9",
+      "use": "Brief anomaly cue when the protagonist's shadow first moves independently.",
+      "working_copy": "studio/projects/shadow/sfx/glitch.wav"
+    },
+    {
+      "id": "alert",
+      "source": "blocky-shorts/assets/sfx/alert.wav",
+      "sha256": "f56d7bca0c6757d6414768921049e0a50912de1971f95a99309d8a93d7505795",
+      "use": "Quiet point toward the bedroom door.",
+      "working_copy": "studio/projects/shadow/sfx/alert.wav"
+    },
+    {
+      "id": "tick",
+      "source": "blocky-shorts/assets/sfx/tick.wav",
+      "sha256": "e25d72fd12480dc1ce880a6a6c992ce16561830a42083d9e27727f22f96e96ce",
+      "use": "Subtle latch/handle cue at the onset of the turning handle; no invented door-creak asset.",
+      "working_copy": "studio/projects/shadow/sfx/tick.wav"
+    },
+    {
+      "id": "riser",
+      "source": "blocky-shorts/assets/sfx/riser.wav",
+      "sha256": "7f9b31cc24bb5936d5e9e7f2ef75b3b19ac7caaefe126fb45e9c0bee4d215e84",
+      "use": "Low-level tension lift into the ownerless presence reveal.",
+      "working_copy": "studio/projects/shadow/sfx/riser.wav"
+    },
+    {
+      "id": "whoosh_long",
+      "source": "blocky-shorts/assets/sfx/whoosh_long.wav",
+      "sha256": "730b507c3cfe8dd9098d2a9caa1d20c0c623bfdcda26485ba0cf192c56c863b5",
+      "use": "Soft, synchronized sweep as the second shadow creeps under the door.",
+      "working_copy": "studio/projects/shadow/sfx/whoosh_long.wav"
+    },
+    {
+      "id": "swish",
+      "source": "blocky-shorts/assets/sfx/swish.wav",
+      "sha256": "ea9e5f26864e49ab3c078e22f12d97b435aefd1fa408c33ef96a9a0fa5f7d19c",
+      "use": "Short movement accent as the protagonist's shadow tears free.",
+      "working_copy": "studio/projects/shadow/sfx/swish.wav"
+    },
+    {
+      "id": "impact",
+      "source": "blocky-shorts/assets/sfx/impact.wav",
+      "sha256": "80fe87342eff5a022458ff1311dc85126893b56cacba1ac1032af4cd0f01fc99",
+      "use": "Restrained impact aligned to the protector's attack.",
+      "working_copy": "studio/projects/shadow/sfx/impact.wav"
+    },
+    {
+      "id": "night_hit",
+      "source": "blocky-shorts/assets/sfx/night_hit.wav",
+      "sha256": "d4c79cbddd531fdd52d31f95afe1d0b2c234155bbf7409e81dca1f5ea47bc1f6",
+      "use": "Soft low-frequency punctuation under the final ownerless-entity reveal.",
+      "working_copy": "studio/projects/shadow/sfx/night_hit.wav"
+    },
+    {
+      "id": "caption_font",
+      "source": "studio/public/fonts/Poppins-Bold.ttf",
+      "use": "Template-supplied mobile-readable burned-in word captions; accompanying OFL notice is present."
+    },
+    {
+      "id": "scene_art",
+      "source": "Template Three.js/Remotion engine plus custom block-built shadow-room set and original blocky cast definitions in this project.",
+      "use": "All story visuals are authored geometry and procedural lighting; no external screenshots, avatar references, or downloaded art are used."
+    }
+  ],
+  "exclusions": [
+    "No new voice, music, or externally sourced sound effects.",
+    "No fashion-avatar screenshots or unrelated character assets from image-search/.",
+    "No missing required source asset has been confirmed; the exact narration, Dreamcore bed, template font, and story-appropriate recorded SFX are available."
+  ]
+}

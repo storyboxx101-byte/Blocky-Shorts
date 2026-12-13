@@ -1,0 +1,12 @@
+{
+  "source_file": "Roblx-2026-12-11-18-52-In-my-town,-everyone's-shadow-copies-their-movem.mp3",
+  "source_sha256": "b810d1927e509e585f32404c7f2ba5074bf7f61aed563ad327252eb27851163b",
+  "source_duration_seconds": 22.7265625,
+  "transcription_engine": "faster-whisper with local Whisper small multilingual CTranslate2 int8 weights; language=en, beam_size=5, word_timestamps=true",
+  "language_probability": 1,
+  "speech_end_seconds": 22.727,
+  "word_count": 78,
+  "transcript": "In my town, everyone's shadow copies their movements, but mine started moving on its own. First, it waved while I stood completely still, then it pointed at my bedroom door. I laughed until the handle started turning, a second shadow slowly crept underneath. Suddenly, mine ripped free from my feet and attacked it. That's when I understood. My shadow wasn't trying to escape me, it was protecting me, because the thing entering my room didn't have an owner.",
+  "transcript_check": "Two independent decoding passes (beam 5 and beam 1) produced the same normalized 78-word sequence and language probability 1.0; timing preserved per-word from the beam-5 pass.",
+  "human_listening_check": "Not performed in this sandbox; no audio-listening tool is available. Transcript is cross-checked automatically against the supplied recording."
+}
